@@ -960,11 +960,11 @@ __metadata:
   linkType: hard
 
 "@orchidjs/sifter@npm:^1.1.0":
-  version: 1.1.0
-  resolution: "@orchidjs/sifter@npm:1.1.0"
+  version: 1.2.0
+  resolution: "@orchidjs/sifter@npm:1.2.0"
   dependencies:
     "@orchidjs/unicode-variants": "npm:^1.1.2"
-  checksum: 10/41191453e081932d53726bc15346886cc5305772ba843f9683615ba20111b65d7c4bdb85f322e8d957d630d65c095cc0ba0e0d298994a2d5554e83af5376a172
+  checksum: 10/c30fa42720440b45292388faae270d72ced3a3890e53051d952369fd9c87dc7e10d0c57a6af08d96eed39ad7ac2e14e447e433e254dece4484bd2d26902e6e3b
   languageName: node
   linkType: hard
 
