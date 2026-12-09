@@ -13,7 +13,8 @@
   <div class="col col-auto border-end" id="sidebar">
     <ul class="nav flex-column">
       <% if policy(:settings).index? %>
-        <%= side_menu_link t(".organization"), settings_path, icon: "folder-fill" %>
+        <%= side_menu_link t(".overview"), settings_path, icon: "gear" %>
+        <%= side_menu_link t(".organization"), organization_settings_path, icon: "folder-fill" %>
         <%= side_menu_link t(".libraries"), settings_libraries_path, icon: "boxes" %>
         <%= side_menu_link t("settings.derivatives.heading"), derivatives_settings_path, icon: "box-arrow-up-right" %>
         <%= side_menu_link t(".appearance"), appearance_settings_path, icon: "palette-fill" %>

@@ -1,6 +1,7 @@
 authenticate :user, lambda { |u| u.is_administrator? } do
   resource :settings, only: [:show, :update] do
     collection do
+      get :organization
       get :analysis
       get :derivatives
       get :multiuser
