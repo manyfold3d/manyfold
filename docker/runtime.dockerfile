@@ -6,6 +6,9 @@ COPY . .
 COPY --from=build /usr/src/app/vendor/bundle vendor/bundle
 COPY --from=build /usr/src/app/public/vite public/vite
 
+# Download release notes
+RUN curl "https://api.github.com/repos/manyfold3d/manyfold/releases" -o /usr/src/app/releases.json
+
 # Copy only the dynamic libraries we need from the build image
 # It would be better to statically link the gems during build, if we can
 COPY --from=build \
