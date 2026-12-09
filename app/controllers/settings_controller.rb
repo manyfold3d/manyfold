@@ -3,11 +3,9 @@ class SettingsController < ApplicationController
   before_action { SiteSettings.clear_cache }
 
   def show
-    begin
-      @releases = JSON.load(Rails.root.join("releases.json")) # rubocop:disable Security/JSONLoad
-    rescue Errno::ENOENT
-      @releases = []
-    end
+    @releases = JSON.load(Rails.root.join("releases.json")) # rubocop:disable Security/JSONLoad
+  rescue Errno::ENOENT
+    @releases = []
   end
 
   def update
