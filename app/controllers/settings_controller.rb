@@ -4,7 +4,7 @@ class SettingsController < ApplicationController
 
   def show
     @releases = JSON.load(Rails.root.join("releases.json")) # rubocop:disable Security/JSONLoad
-  rescue Errno::ENOENT
+  rescue Errno::ENOENT, Errno::EACCES
     @releases = []
   end
 
