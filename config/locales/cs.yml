@@ -1004,6 +1004,7 @@ cs:
       moderation_heading:
       moderation_settings_title:
       organization: Organizace
+      overview:
       performance: Výkonnostní dashboard
       pghero: PgHero
       restart_required:

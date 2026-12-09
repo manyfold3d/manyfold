@@ -1004,6 +1004,7 @@ zh-CN:
       moderation_heading: 审核
       moderation_settings_title: 审核设置
       organization: 整理
+      overview:
       performance: 性能仪表板
       pghero: PgHero
       restart_required:

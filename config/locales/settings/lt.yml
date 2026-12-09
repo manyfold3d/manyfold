@@ -173,6 +173,7 @@ lt:
         ignored:
         resolved:
     show:
+      release_notes:
       stats:
       total_file_size:
     tag_settings:

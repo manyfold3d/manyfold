@@ -173,6 +173,7 @@ ja:
         ignored: 報告書は無視されている。
         resolved: 報告書は解決済みとされた。
     show:
+      release_notes:
       stats: 統計
       total_file_size: 全ファイルサイズ
     tag_settings:

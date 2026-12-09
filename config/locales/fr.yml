@@ -1006,6 +1006,7 @@ fr:
       moderation_heading: Modération
       moderation_settings_title:
       organization: Organisation
+      overview:
       performance: Tableau de bord des performances
       pghero: PgHero
       restart_required:

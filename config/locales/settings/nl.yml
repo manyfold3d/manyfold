@@ -173,6 +173,7 @@ nl:
         ignored: De melding is genegeerd.
         resolved: De melding is gemarkeerd als opgelost.
     show:
+      release_notes:
       stats:
       total_file_size:
     tag_settings:

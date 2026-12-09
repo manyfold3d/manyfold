@@ -1004,6 +1004,7 @@ pl:
       moderation_heading:
       moderation_settings_title:
       organization: Organizacja
+      overview:
       performance: Pulpit Wydajności
       pghero: PgHero
       restart_required:

@@ -173,6 +173,7 @@ zh-CN:
         ignored: 该报告被标记为忽略。
         resolved: 该报告被标记为已解决。
     show:
+      release_notes:
       stats: 统计
       total_file_size: 文件总大小
     tag_settings:

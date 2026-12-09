@@ -1014,6 +1014,7 @@ de:
       moderation_heading: Moderation
       moderation_settings_title: Moderationseinstellungen
       organization: Organisation
+      overview:
       performance: Leistungs-Dashboard
       pghero: PgHero
       restart_required: Um die Konfigurationsänderungen zu übernehmen, muss der Server neu gestartet werden!
