@@ -4,7 +4,7 @@ class Components::LinkList < Components::Base
   include Phlex::Rails::Helpers::LinkTo
 
   register_value_helper :policy
-  register_output_helper :sanitize
+  register_value_helper :sanitize
 
   def initialize(links:, icons: true)
     @links = links
