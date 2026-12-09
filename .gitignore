@@ -88,3 +88,6 @@ node_modules
 # Plugins folder
 /plugins/*
 !/plugins/.keep
+
+# Release file - downloaded automatically during docker build
+releases.json

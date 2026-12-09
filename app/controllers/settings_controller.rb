@@ -2,6 +2,12 @@ class SettingsController < ApplicationController
   before_action :check_owner_permission
   before_action { SiteSettings.clear_cache }
 
+  def show
+    @releases = JSON.load(Rails.root.join("releases.json")) # rubocop:disable Security/JSONLoad
+  rescue Errno::ENOENT
+    @releases = []
+  end
+
   def update
     # Save site-wide settings if user is an admin
     update_library_settings(params[:libraries])

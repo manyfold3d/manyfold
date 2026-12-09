@@ -177,6 +177,7 @@ de:
         ignored: Die Meldung wurde ignoriert
         resolved: Die Meldung wurde als Gelöst Markiert
     show:
+      release_notes:
       stats: Statistiken
       total_file_size: Gesamtgröße aller Dateien
     tag_settings:

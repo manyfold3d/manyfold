@@ -173,6 +173,7 @@ pl:
         ignored: Zgłoszenie zostało zignorowane.
         resolved: Zgłoszenie zostało oznaczone jako rozwiązane.
     show:
+      release_notes:
       stats: Statystyki
       total_file_size: Całkowity rozmiar pliku
     tag_settings:

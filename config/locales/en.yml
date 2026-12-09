@@ -962,6 +962,7 @@ en:
       moderation_heading: Moderation
       moderation_settings_title: Moderation Settings
       organization: Organization
+      overview: Overview
       performance: Performance Dashboard
       pghero: PgHero
       restart_required: Server restart required in order to apply configuration changes!

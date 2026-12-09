@@ -173,6 +173,7 @@ ru:
         ignored:
         resolved:
     show:
+      release_notes:
       stats: Статистика
       total_file_size:
     tag_settings:

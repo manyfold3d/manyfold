@@ -173,6 +173,7 @@ cs:
         ignored: Hlášení bylo ignorováno.
         resolved: Hlášení bylo označeno jako vyřešené.
     show:
+      release_notes:
       stats: Statistiky
       total_file_size: Celková velikost souboru
     tag_settings:

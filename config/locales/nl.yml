@@ -1004,6 +1004,7 @@ nl:
       moderation_heading:
       moderation_settings_title:
       organization: Organisatie
+      overview:
       performance: Prestatie Dashboard
       pghero: PgHero
       restart_required:

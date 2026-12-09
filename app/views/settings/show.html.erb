@@ -12,11 +12,26 @@
 
 <hr>
 
-<%= form_with url: settings_path, method: :patch, class: "tabular-form" do |form| %>
+<% if @releases.any? %>
+  <h3><%= t(".release_notes") %></h3>
 
-  <%= render "file_settings", form: form %>
-  <hr>
-  <%= render "tag_settings", form: form %>
-
-  <%= render "submit", form: form %>
+  <div class="accordion" id="releasenotes">
+    <% first = true %>
+    <% @releases.each do |release| %>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#release-<%= release["id"] %>" aria-expanded="<%= first ? "true" : "false" %>" aria-controls="release-<%= release["id"] %>">
+            <%= release["name"] %>
+          </button>
+        </h2>
+        <div id="release-<%= release["id"] %>" class="accordion-collapse collapse <%= first ? "show" : "" %>" data-bs-parent="#releasenotes">
+          <div class="accordion-body">
+            <%= markdownify release["body"] %>
+            <p><small><em>released <%= release["published_at"].to_date %></em></small></p>
+          </div>
+        </div>
+      </div>
+      <% first = false %>
+    <% end %>
+  </div>
 <% end %>
