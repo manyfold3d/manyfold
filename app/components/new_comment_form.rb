@@ -28,7 +28,7 @@ class Components::NewCommentForm < Components::Base
           f.text_area(:comment, class: "form-control", placeholder: translate("components.new_comment_form.placeholder"))
         end
         div(class: "comment-footer") do
-          f.submit t("components.new_comment_form.submit")
+          f.submit translate("components.new_comment_form.submit")
         end
       end
     end
