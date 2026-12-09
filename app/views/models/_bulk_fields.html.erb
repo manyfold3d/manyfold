@@ -1,7 +1,7 @@
 <%= collection_select_input_row form,
       :creator, @creators, :to_param, :name_with_domain,
       include_blank: t("general.no_change"),
-      selected: @new_creator&.id || @default_creator&.id,
+      selected: @new_creator&.to_param || @default_creator&.to_param,
       button: (if policy(:creator).new?
                  {
                    path: new_creator_path,

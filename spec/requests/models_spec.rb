@@ -166,7 +166,7 @@ RSpec.describe "Models", :after_first_run do
           private_model = create(:model, creator: private_creator)
           put "/models/#{private_model.to_param}", params: {
             model: {
-              creator_id: private_creator.id,
+              creator: private_creator.to_param,
               caber_relations_attributes: {"0" => {subject: "role::public", permission: "view"}}
             }
           }
@@ -627,7 +627,7 @@ RSpec.describe "Models", :after_first_run do
               library: library.to_param,
               scan: "1",
               file: files,
-              creator_id: creator.id,
+              creator: creator.to_param,
               collection_ids: [collection.public_id],
               license: "MIT",
               sensitive: "1",
