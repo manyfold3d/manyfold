@@ -1,7 +1,6 @@
 <%= form.fields_for :tag_cloud_settings do |tag_cloud_settings_form| %>
-  <div class="card mb-2">
-    <h3 class="card-header"><%= t(".heading") %></h3>
-    <div class="card-body tabular-form">
+  <%= Card title: t(".heading") do %>
+    <div class="tabular-form">
       <div>
         <%= tag_cloud_settings_form.label :threshold, t(".threshold.label"), class: "col-form-label" %>
       </div>
@@ -30,5 +29,5 @@
         <%= tag_cloud_settings_form.check_box :keypair, checked: tag_cloud_settings["keypair"], class: "form-check-input" %>
       </div>
     </div>
-  </div>
+  <% end %>
 <% end %>
