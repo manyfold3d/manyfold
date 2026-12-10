@@ -5,9 +5,10 @@ class Components::Card < Components::Base
 
   register_value_helper :policy_scope
 
-  def initialize(title:, variant: :secondary)
+  def initialize(title:, variant: :success, footer: nil)
     @title = title
     @variant = variant
+    @footer = footer
   end
 
   def view_template
@@ -15,6 +16,11 @@ class Components::Card < Components::Base
       div(class: "card-header bg-#{@variant} text-bg-#{@variant}") { @title }
       div(class: "card-body") do
         yield
+      end
+      if @footer
+        div(class: "card-footer") do
+          @footer.call
+        end
       end
     end
   end
