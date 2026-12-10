@@ -23,17 +23,11 @@ class AddUploadedFileToModelJob < ApplicationJob
 
   def add_single_file_to_model(model, tus_upload)
     filename = sanitized_filename(tus_upload)
-    # Handle different file types
-    case extension(tus_upload)
-    when *MediaType.indexable_extensions
-      if (existing_file = model.model_files.where(filename: filename).first)
-        existing_file.update(model_attributes(tus_upload).merge(attachment: attachment(tus_upload)))
-        existing_file
-      else
-        model.model_files.create(model_attributes(tus_upload).merge(filename: filename, attachment: attachment(tus_upload)))
-      end
+    if (existing_file = model.model_files.where(filename: filename).first)
+      existing_file.update(model_attributes(tus_upload).merge(attachment: attachment(tus_upload)))
+      existing_file
     else
-      Rails.logger.warn("Ignoring #{tus_upload.inspect}")
+      model.model_files.create(model_attributes(tus_upload).merge(filename: filename, attachment: attachment(tus_upload)))
     end
   end
 
