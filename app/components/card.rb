@@ -5,7 +5,7 @@ class Components::Card < Components::Base
 
   register_value_helper :policy_scope
 
-  def initialize(title:, variant:)
+  def initialize(title:, variant: :secondary)
     @title = title
     @variant = variant
   end
