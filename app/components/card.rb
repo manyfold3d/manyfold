@@ -11,8 +11,8 @@ class Components::Card < Components::Base
   end
 
   def view_template
-    div class: "card mb-4" do
-      div(class: "card-header text-white bg-#{@variant}") { @title }
+    div class: "card border-#{@variant}  mb-4" do
+      div(class: "card-header bg-#{@variant} text-bg-#{@variant}") { @title }
       div(class: "card-body") do
         yield
       end
