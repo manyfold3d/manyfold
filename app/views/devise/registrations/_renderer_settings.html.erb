@@ -1,10 +1,9 @@
 <%= form.fields_for :renderer_settings do |renderer_settings_form| %>
-  <div class="card mb-2">
-    <h3 class="card-header"><%= t(".heading") %></h3>
-    <div class="card-body lead">
+  <%= Card title: t(".heading") do %>
+    <p class="lead">
       <%= t(".description") %>
-    </div>
-    <div class="card-body tabular-form">
+    </p>
+    <div class="tabular-form">
       <div>
         <%= renderer_settings_form.label :auto_load_max_size, t(".auto_load_max_size.label"), class: "col-form-label" %>
       </div>
@@ -69,5 +68,5 @@
         <%= renderer_settings_form.color_field :object_colour, value: renderer_settings["object_colour"], class: "form-control" %>
       </div>
     </div>
-  </div>
+  <% end %>
 <% end %>

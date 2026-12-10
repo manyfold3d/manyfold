@@ -1,5 +1,5 @@
 <% if @filter.any? %>
-  <%= card :secondary, t(".title") do %>
+  <%= Card title: t(".title") do %>
     <% if @filter.filtering_by?(:q) %>
       <div class="row">
         <div class="col-auto"><%= Icon icon: "search", label: t(".search") %></div>
