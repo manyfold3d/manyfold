@@ -151,7 +151,8 @@ RSpec.describe Scan::Model::ParseMetadataJob do
       library.update!(path_template: "{tags}/{modelName}{modelId}")
       described_class.perform_now(model.id)
       model.reload
-      expect(model.tag_list).to include("library 1", "stuff", "tags", "are", "greedy")
+      expect(model.tag_list).to include("library-1", "stuff", "tags", "are", "greedy")
+      expect(model.tag_list).not_to include("library 1")
     end
 
     it "parses creator" do
