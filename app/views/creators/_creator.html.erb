@@ -1,11 +1,6 @@
 <div class="col mb-4">
   <%= turbo_stream_from creator %>
   <div class="card creator-card">
-    <% if creator.remote? %>
-      <div class='card-header'>
-        <%= server_indicator creator %>
-      </div>
-    <% end %>
     <div class="card-body <%= "remote-actor" if creator.remote? %>">
       <div class="row">
         <% if creator.avatar %>

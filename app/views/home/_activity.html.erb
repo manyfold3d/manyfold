@@ -13,7 +13,6 @@
         <%- else %>
           <%= activity.name %>
         <%- end %>
-        <%= server_indicator activity.fedipub_actor %>
         <%= Icon(icon: "explicit", label: Model.human_attribute_name(:sensitive)) if activity.respond_to?(:sensitive) && activity.sensitive %>
         <%= AccessIndicator(object: activity) %>
       </div>

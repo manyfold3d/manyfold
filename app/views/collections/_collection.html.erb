@@ -1,11 +1,6 @@
 <div class="col mb-4">
   <%= turbo_stream_from collection %>
   <div class="card preview-card">
-    <% if collection.remote? %>
-      <div class='card-header position-absolute w-100 top-0 z-3 bg-body-secondary text-secondary-emphasis opacity-75'>
-        <%= server_indicator collection %>
-      </div>
-    <% end %>
     <%= PreviewFrame(object: collection) %>
     <div class="card-body">
       <div class="row">

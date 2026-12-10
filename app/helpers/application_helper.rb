@@ -274,17 +274,6 @@ module ApplicationHelper
     (SecureRandom.base64(32) + "!0aB").chars.shuffle.join
   end
 
-  def server_indicator(object, full_address: false)
-    actor = object.respond_to?(:fedipub_actor) ? object.fedipub_actor : object
-    return if !SiteSettings.federation_enabled? || actor.local?
-    link_to sanitize(actor.profile_url), class: "link-primary link-underline-opacity-0 link-underline-opacity-100-hover" do
-      safe_join([
-        "⁂",
-        sanitize(full_address ? actor.at_address : actor.server)
-      ], " ")
-    end
-  end
-
   def oembed_params
     params.permit(:maxwidth, :maxheight)
   end

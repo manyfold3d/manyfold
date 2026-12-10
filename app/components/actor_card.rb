@@ -11,9 +11,6 @@ class Components::ActorCard < Components::ModelCard
   def view_template
     div class: "col col-3 mb-4" do
       div class: "card preview-card" do
-        div(class: "card-header position-absolute w-100 top-0 z-3 bg-body-secondary text-secondary-emphasis opacity-75") do
-          server_indicator @actor, full_address: true
-        end
         PreviewFrame(object: @actor)
         div(class: "card-body") { info_row }
         actions
