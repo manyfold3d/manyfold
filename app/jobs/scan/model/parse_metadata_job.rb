@@ -158,7 +158,7 @@ class Scan::Model::ParseMetadataJob < ApplicationJob
   def tags_from_path_template(library, path)
     return [] unless library.parse_metadata_from_path && library.path_template
     components = PathParserService.new(library.path_template, path).call
-    tags = components[:tags] ? components[:tags].map { |tag| tag.titleize.downcase } : []
+    tags = components[:tags] ? components[:tags].map { |tag| tag.tr("_", " ").downcase } : []
     tags.delete("@untagged")
     tags
   end
