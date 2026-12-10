@@ -55,7 +55,7 @@ class Components::ModelCard < Components::Base
   end
 
   def credits
-    ul class: "list-unstyled" do
+    ul class: "list-unstyled mb-0" do
       if @actor && !@actor.local
         if (creator = @actor.extensions["attributedTo"])
           li { creator target: creator["url"], name: creator["name"] }
