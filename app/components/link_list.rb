@@ -20,7 +20,7 @@ class Components::LinkList < Components::Base
             Icon(icon: "link-45deg", role: "presentation") if @icons
             whitespace
             link_to(
-              sanitize(link.text) || t("sites.%{site}" % {site: link.site}, default: "%{site}" % {site: link.site}),
+              sanitize(link.text).presence || t("sites.%{site}" % {site: link.site}, default: "%{site}" % {site: link.site}),
               link.url,
               rel: "noreferrer"
             )
