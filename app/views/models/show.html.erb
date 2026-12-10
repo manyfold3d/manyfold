@@ -32,7 +32,7 @@
 
       <%= ImageCarousel(images: @images) %>
 
-      <%= card(:secondary) do %>
+      <%= Card do %>
         <p class="card-text" itemprop="description"><%= markdownify @model.notes %></p>
       <% end if @model.notes.present? %>
 
@@ -156,7 +156,7 @@
 
       <% if policy(:problem).show? %>
         <% if !@model.parents.empty? && policy(@model).merge? %>
-          <%= card :danger, t(".merge.heading") do %>
+          <%= Card variant: :danger, title: t(".merge.heading") do %>
             <p>
               <%= t(".merge.warning") %>
             </p>
