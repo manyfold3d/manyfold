@@ -33,14 +33,14 @@
       <%= image_tag model_model_file_path(@file.model, @file, format: @file.extension, derivative: "render"), style: "width: 100%", alt: @file.name %>
     <% end %>
     <% if @file.notes %>
-      <%= card(:secondary, t(".notes_heading")) do %>
+      <%= Card title: t(".notes_heading") do %>
         <p class="card-text"><%= markdownify @file.notes %></p>
       <% end %>
     <% end %>
   </div>
 
   <div class="col-12 col-md-3">
-    <%= card :secondary, t(".details_heading") do %>
+    <%= Card title: t(".details_heading") do %>
       <% if @file.caption %>
         <p class='lead'><%= @file.caption %></p>
       <% end %>
@@ -98,7 +98,7 @@
     <% end %>
 
     <% if can_print?(@file) || can_slice?(@file) %>
-      <%= card("secondary", t(".print_card.heading")) do %>
+      <%= Card title: t(".print_card.heading") do %>
         <ul class="list-unstyled">
           <%= print_links(@file) if can_print?(@file) %>
           <%= DropdownItem icon: "layers", label: t("model_files.slice.title"), path: slice_model_model_file_path(@model, @file) if can_slice?(@file) %>

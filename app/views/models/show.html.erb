@@ -170,7 +170,7 @@
         <%= render partial: "problems_card", locals: {problems: @model.problems.visible(problem_settings)} %>
       <% end %>
 
-      <%= card :secondary, t(".files_card.heading") do %>
+      <%= Card title: t(".files_card.heading") do %>
         <a href="#files">Top</a>
         <ul>
           <% @groups.each_pair do |group, files| %>
@@ -180,7 +180,7 @@
       <% end %>
 
       <% if policy(@model).upload? %>
-        <%= card :secondary, t(".upload_card.heading") do %>
+        <%= Card title: t(".upload_card.heading") do %>
           <%= form_with url: model_model_files_path(@model), id: "upload-form", class: "d-grid" do |form| %>
 
             <%= content_tag :div, nil, class: "mb-3", data: {
