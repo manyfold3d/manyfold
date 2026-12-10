@@ -1,0 +1,100 @@
+.square-area {
+  aspect-ratio: 1;
+  overflow: hidden;
+}
+
+.preview-card {
+  min-height: 15em;
+  height: 100%;
+  background: none;
+  justify-content: space-between;
+
+  .image-preview {
+    min-width: 100%;
+  }
+
+  iframe {
+    border: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    aspect-ratio: 1;
+  }
+
+  .preview-empty {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    aspect-ratio: 1;
+    font-size: .75rem;
+
+    p {
+      position: absolute;
+      margin: 1em;
+      margin-block-end: 0;
+      text-align: center;
+      z-index: 50;
+      font-weight: 500;
+    }
+
+    &::before,
+    &::after {
+      content: '';
+      position: absolute;
+      top: -20%;
+      left: 50%;
+      width: 1px;
+      height: 140%;
+      background-color: #333;
+      transform: rotate(45deg);
+      border-radius: 1px;
+      opacity: .08;
+    }
+
+    &::after {
+      transform: rotate(-45deg);
+    }
+
+  }
+
+  .card-body {
+    display: flex;
+    flex-direction: column;
+    max-height: fit-content;
+    gap: 0.5rem;
+    justify-content: space-between;
+  }
+
+  .card-title {
+    margin-bottom: 0;
+  }
+
+  .card-body .btn {
+    width: fit-content;
+    height: fit-content;
+  }
+
+  .sensitive {
+    filter: blur(1rem);
+  }
+}
+
+.preview-card {
+  overflow: hidden;
+}
+
+.card-img-top-background {
+  aspect-ratio: 1;
+  background-size: cover;
+  background-position: center;
+  filter: blur(10px) brightness(0.95);
+}
+
+.image-preview {
+  position: absolute;
+  aspect-ratio: 1;
+  object-fit: contain;
+  object-position: center;
+}

@@ -21,28 +21,6 @@
 
 }
 
-.preview-card {
-  overflow: hidden;
-}
-
-.square-area {
-  aspect-ratio: 1;
-  overflow: hidden;
-}
-
-.card-img-top-background {
-  aspect-ratio: 1;
-  background-size: cover;
-  background-position: center;
-  filter: blur(10px) brightness(0.95);
-}
-
-.image-preview {
-  position: absolute;
-  aspect-ratio: 1;
-  object-fit: contain;
-  object-position: center;
-}
 
 .app-icon {
   height: 1.2rem;
