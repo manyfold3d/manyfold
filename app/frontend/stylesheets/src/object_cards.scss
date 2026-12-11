@@ -4,10 +4,6 @@
   background: none;
   justify-content: space-between;
 
-  .image-preview {
-    min-width: 100%;
-  }
-
   iframe {
     border: none;
     padding: 0;
@@ -70,18 +66,4 @@
     width: fit-content;
     height: fit-content;
   }
-}
-
-.card-img-top-background {
-  aspect-ratio: 1;
-  background-size: cover;
-  background-position: center;
-  filter: blur(10px) brightness(0.95);
-}
-
-.image-preview {
-  position: absolute;
-  aspect-ratio: 1;
-  object-fit: contain;
-  object-position: center;
 }

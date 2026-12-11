@@ -31,6 +31,7 @@ $ra-font-path: "@infinizhen/rpg-awesome-continued/fonts" !default;
 @import "driver.js/dist/driver.css";
 
 @import '~/stylesheets/components/comment';
+@import '~/stylesheets/components/contained_image_with_backdrop';
 @import '~/stylesheets/components/preview_frame';
 
 .ts-control {

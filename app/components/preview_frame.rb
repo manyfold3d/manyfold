@@ -49,15 +49,24 @@ class Components::PreviewFrame < Components::Base
 
   def render_local
     if @cover
-      image_with_blurred_background(cover_collection_path(@object), alt: @object.name)
+      ContainedImageWithBackdrop(
+        src: cover_collection_path(@object),
+        alt: @object.name
+      )
     elsif @file.is_image?
-      image_with_blurred_background(model_model_file_path(@file.model, @file, format: @file.extension, derivative: "preview"), alt: @file.name)
+      ContainedImageWithBackdrop(
+        src: model_model_file_path(@file.model, @file, format: @file.extension, derivative: "preview"),
+        alt: @file.name
+      )
     elsif (handler = FileHandlers.handlers_for(environment: :preview_frame, mime_type: @file.mime_type)&.first)
       div class: "card-img-top" do
         render handler.component.new(file: @file, derivative: "preview")
       end
     elsif @file.has_render?
-      image_with_blurred_background(model_model_file_path(@file.model, @file, format: @file.extension, derivative: "render"), alt: @file.name)
+      ContainedImageWithBackdrop(
+        src: model_model_file_path(@file.model, @file, format: @file.extension, derivative: "render"),
+        alt: @file.name
+      )
     elsif @file
       file_icon
     else
@@ -65,19 +74,15 @@ class Components::PreviewFrame < Components::Base
     end
   end
 
-  def image_with_blurred_background(url, alt: nil)
-    div class: "card-img-top card-img-top-background", style: "background-image: url(#{url})"
-    image_tag url, class: "card-img-top image-preview", alt: alt
-  end
-
   def render_remote
     actor = @object.is_a?(Fedipub::Actor) ? @object : @object.fedipub_actor
     preview_data = actor&.extensions&.dig("preview")
     case preview_data&.dig("type")
     when "Image"
-      url = sanitize(preview_data["url"])
-      div class: "card-img-top card-img-top-background", style: "background-image: url(#{url})"
-      image_tag url, class: "card-img-top image-preview", alt: sanitize(preview_data["summary"])
+      ContainedImageWithBackdrop(
+        src: sanitize(preview_data["url"]),
+        alt: sanitize(preview_data["summary"])
+      )
     when "Document"
       div class: "card-img-top" do
         iframe(
