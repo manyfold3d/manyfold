@@ -1,0 +1,18 @@
+// Styles specifically for square preview frames
+.preview-frame {
+
+  // All preview frames are square
+  aspect-ratio: 1;
+
+  // Preview frames shouldn't leak outside their boundaries no matter what we do
+  overflow: clip;
+
+  // Preview frames are the reference for positioning of things inside them
+  position: relative;
+
+  // Sensitive things inside preview frames get blurred out
+  .sensitive {
+    filter: blur(1rem);
+  }
+
+}
