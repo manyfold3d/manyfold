@@ -23,7 +23,7 @@ class Components::FileIcon < Components::Base
           h10
         "
       svg.text x: "50%", y: "80%", fill: "black", dominant_baseline: "middle", text_anchor: "middle", style: "font-size: 8px" do
-        @media_type.to_sym.upcase
+        @media_type&.to_sym&.upcase || "?"
       end
     end
   end
