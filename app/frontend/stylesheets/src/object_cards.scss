@@ -1,0 +1,23 @@
+.preview-card {
+  min-height: 15em;
+  height: 100%;
+  background: none;
+  justify-content: space-between;
+
+  .card-body {
+    display: flex;
+    flex-direction: column;
+    max-height: fit-content;
+    gap: 0.5rem;
+    justify-content: space-between;
+  }
+
+  .card-title {
+    margin-bottom: 0;
+  }
+
+  .card-body .btn {
+    width: fit-content;
+    height: fit-content;
+  }
+}

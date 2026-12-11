@@ -1,7 +1,6 @@
 # frozen_string_literal: true
 
 class Components::PreviewFrame < Components::Base
-  include Phlex::Rails::Helpers::ImageTag
   include Phlex::Rails::Helpers::Sanitize
 
   register_value_helper :policy_scope
@@ -20,12 +19,14 @@ class Components::PreviewFrame < Components::Base
   end
 
   def view_template
-    if @file || @cover
-      render_local
-    elsif remote?
-      render_remote
-    else
-      empty
+    div class: ["preview-frame-component", ("sensitive" if needs_hiding?)] do
+      if @file || @cover
+        render_local
+      elsif remote?
+        render_remote
+      else
+        empty
+      end
     end
   end
 
@@ -45,25 +46,29 @@ class Components::PreviewFrame < Components::Base
 
   def render_local
     if @cover
-      image_with_blurred_background(cover_collection_path(@object), alt: @object.name)
+      ContainedImageWithBackdrop(
+        src: cover_collection_path(@object),
+        alt: @object.name
+      )
     elsif @file.is_image?
-      image_with_blurred_background(model_model_file_path(@file.model, @file, format: @file.extension, derivative: "preview"), alt: @file.name)
+      ContainedImageWithBackdrop(
+        src: model_model_file_path(@file.model, @file, format: @file.extension, derivative: "preview"),
+        alt: @file.name
+      )
     elsif (handler = FileHandlers.handlers_for(environment: :preview_frame, mime_type: @file.mime_type)&.first)
-      div class: "card-img-top #{"sensitive" if needs_hiding?}" do
+      div class: "card-img-top" do
         render handler.component.new(file: @file, derivative: "preview")
       end
     elsif @file.has_render?
-      image_with_blurred_background(model_model_file_path(@file.model, @file, format: @file.extension, derivative: "render"), alt: @file.name)
+      ContainedImageWithBackdrop(
+        src: model_model_file_path(@file.model, @file, format: @file.extension, derivative: "render"),
+        alt: @file.name
+      )
     elsif @file
-      file_icon
+      FileIcon(media_type: @file.mime_type)
     else
       empty
     end
-  end
-
-  def image_with_blurred_background(url, alt: nil)
-    div class: "card-img-top card-img-top-background", style: "background-image: url(#{url})"
-    image_tag url, class: "card-img-top image-preview #{"sensitive" if needs_hiding?}", alt: alt
   end
 
   def render_remote
@@ -71,21 +76,21 @@ class Components::PreviewFrame < Components::Base
     preview_data = actor&.extensions&.dig("preview")
     case preview_data&.dig("type")
     when "Image"
-      url = sanitize(preview_data["url"])
-      div class: "card-img-top card-img-top-background", style: "background-image: url(#{url})"
-      image_tag url, class: "card-img-top image-preview #{"sensitive" if needs_hiding?}", alt: sanitize(preview_data["summary"])
+      ContainedImageWithBackdrop(
+        src: sanitize(preview_data["url"]),
+        alt: sanitize(preview_data["summary"])
+      )
     when "Document"
-      div class: "card-img-top #{"sensitive" if needs_hiding?}" do
-        iframe(
-          scrolling: "no",
-          srcdoc: safe([
-            "<html><body style=\"margin: 0; padding: 0; aspect-ratio: 1\">",
-            preview_data["content"],
-            "</body></html>"
-          ].join),
-          title: sanitize(preview_data["summary"])
-        )
-      end
+      iframe(
+        sandbox: safe("allow-same-origin allow-scripts"),
+        scrolling: "no",
+        srcdoc: safe([
+          "<html><body style=\"margin: 0; padding: 0; aspect-ratio: 1\">",
+          preview_data["content"],
+          "</body></html>"
+        ].join),
+        title: sanitize(preview_data["summary"])
+      )
     else
       empty
     end
@@ -103,36 +108,9 @@ class Components::PreviewFrame < Components::Base
     end
   end
 
-  def file_icon
-    div class: "card-img-top", style: "aspect-ratio: 1" do
-      svg height: "100%", width: "100%", viewBox: "0 0 100 100" do |svg|
-        svg.path stroke: "black", stroke_linecap: "round", stroke_width: "0.5", fill: "white", d: "
-            M60,15
-            h-30
-            q-5,0 -5,5
-            v65
-            q0,5 5,5
-            h40
-            q5,0 5,-5
-            v-55
-            L60,15
-          "
-        svg.path stroke: "black", stroke_linecap: "round", stroke_width: "0.5", fill: "transparent", d: "
-            M60,15
-            v10
-            q0,5 5,5
-            h10
-          "
-        svg.text x: "50%", y: "80%", fill: "black", dominant_baseline: "middle", text_anchor: "middle", style: "font-size: 8px" do
-          @file.extension&.upcase
-        end
-      end
-    end
-  end
-
   def empty
-    div class: "preview-empty" do
-      p { t("components.model_card.no_preview") }
+    div(class: "preview-frame-component-empty") do
+      small { t("components.model_card.no_preview") }
     end
   end
 end

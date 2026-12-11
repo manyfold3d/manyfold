@@ -23,7 +23,7 @@ class Components::ModelCard < Components::Base
       div class: "card preview-card" do
         PreviewFrame(object: @model)
         div(class: "card-body") { info_row }
-        actions
+        div(class: "card-footer") { actions }
       end
     end
   end
@@ -55,7 +55,7 @@ class Components::ModelCard < Components::Base
   end
 
   def credits
-    ul class: "list-unstyled" do
+    ul class: "list-unstyled mb-0" do
       if @actor && !@actor.local
         if (creator = @actor.extensions["attributedTo"])
           li { creator target: creator["url"], name: creator["name"] }
@@ -110,21 +110,19 @@ class Components::ModelCard < Components::Base
   end
 
   def actions
-    div class: "card-footer" do
-      div class: "row" do
-        div class: "col" do
-          open_button
-          whitespace
-          LikeButton(thing: @model, small: true)
-          whitespace
-          StatusBadges model: @model
-        end
-        div class: "col col-auto" do
-          BurgerMenu(small: true) do
-            DropdownItem(icon: "pencil", label: t("components.model_card.edit_button.text"), path: edit_model_path(@model), aria_label: translate("components.model_card.edit_button.label", name: @model.name)) if policy(@model).edit?
-            DropdownItem(icon: "trash", label: t("components.model_card.delete_button.text"), path: model_path(@model), method: :delete, aria_label: translate("components.model_card.delete_button.label", name: @model.name), confirm: translate("models.destroy.confirm")) if policy(@model).destroy?
-            DropdownItem(icon: "flag", label: t("general.report", type: ""), path: new_model_report_path(@model)) if SiteSettings.multiuser_enabled?
-          end
+    div class: "row" do
+      div class: "col" do
+        open_button
+        whitespace
+        LikeButton(thing: @model, small: true)
+        whitespace
+        StatusBadges model: @model
+      end
+      div class: "col col-auto" do
+        BurgerMenu(small: true) do
+          DropdownItem(icon: "pencil", label: t("components.model_card.edit_button.text"), path: edit_model_path(@model), aria_label: translate("components.model_card.edit_button.label", name: @model.name)) if policy(@model).edit?
+          DropdownItem(icon: "trash", label: t("components.model_card.delete_button.text"), path: model_path(@model), method: :delete, aria_label: translate("components.model_card.delete_button.label", name: @model.name), confirm: translate("models.destroy.confirm")) if policy(@model).destroy?
+          DropdownItem(icon: "flag", label: t("general.report", type: ""), path: new_model_report_path(@model)) if SiteSettings.multiuser_enabled?
         end
       end
     end
