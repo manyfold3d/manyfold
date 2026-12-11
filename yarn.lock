@@ -754,9 +754,9 @@ __metadata:
   linkType: hard
 
 "@eslint-community/regexpp@npm:^4.11.0, @eslint-community/regexpp@npm:^4.12.1, @eslint-community/regexpp@npm:^4.12.2":
-  version: 4.12.3
-  resolution: "@eslint-community/regexpp@npm:4.12.3"
-  checksum: 10/b62f4b1fa2365b0def47402915ac650f297c4b9b8e2c0adf2002d353a26d2e9d0ff0be87fae19726c5fd9ba899d49c632a10e91518eebb678783b072cbddac9f
+  version: 4.12.4
+  resolution: "@eslint-community/regexpp@npm:4.12.4"
+  checksum: 10/38ec6d7ab57f8eaea964189d88b3cf377d1729a65bf343807966e93d71219cf06a034776a18381757d803433efc140ee679a9e1081510e766e50204d972982f6
   languageName: node
   linkType: hard
 
