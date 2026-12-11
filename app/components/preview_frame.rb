@@ -81,17 +81,16 @@ class Components::PreviewFrame < Components::Base
         alt: sanitize(preview_data["summary"])
       )
     when "Document"
-      div class: "card-img-top" do
-        iframe(
-          scrolling: "no",
-          srcdoc: safe([
-            "<html><body style=\"margin: 0; padding: 0; aspect-ratio: 1\">",
-            preview_data["content"],
-            "</body></html>"
-          ].join),
-          title: sanitize(preview_data["summary"])
-        )
-      end
+      iframe(
+        sandbox: safe("allow-same-origin allow-scripts"),
+        scrolling: "no",
+        srcdoc: safe([
+          "<html><body style=\"margin: 0; padding: 0; aspect-ratio: 1\">",
+          preview_data["content"],
+          "</body></html>"
+        ].join),
+        title: sanitize(preview_data["summary"])
+      )
     else
       empty
     end
