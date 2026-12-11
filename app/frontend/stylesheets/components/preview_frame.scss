@@ -7,9 +7,6 @@
   // Preview frames shouldn't leak outside their boundaries no matter what we do
   overflow: clip;
 
-  // Preview frames are the reference for positioning of things inside them
-  position: relative;
-
   // Sensitive things inside preview frames get blurred out
   &.sensitive > * {
     filter: blur(1rem);
