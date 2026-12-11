@@ -1,7 +1,6 @@
 # frozen_string_literal: true
 
 class Components::PreviewFrame < Components::Base
-  include Phlex::Rails::Helpers::ImageTag
   include Phlex::Rails::Helpers::Sanitize
 
   register_value_helper :policy_scope
