@@ -65,7 +65,7 @@ class Components::PreviewFrame < Components::Base
         alt: @file.name
       )
     elsif @file
-      file_icon
+      FileIcon(media_type: @file.mime_type)
     else
       empty
     end
@@ -105,12 +105,6 @@ class Components::PreviewFrame < Components::Base
       @file&.model&.sensitive
     else
       false
-    end
-  end
-
-  def file_icon
-    div class: "card-img-top", style: "aspect-ratio: 1" do
-      FileIcon(media_type: @file.mime_type)
     end
   end
 
