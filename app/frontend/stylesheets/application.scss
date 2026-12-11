@@ -13,7 +13,6 @@ $ra-font-path: "@infinizhen/rpg-awesome-continued/fonts" !default;
 
 @import '~/stylesheets/src/layout';
 @import '~/stylesheets/src/libraries';
-@import '~/stylesheets/src/preview_frame';
 @import '~/stylesheets/src/object_cards';
 @import '~/stylesheets/src/models';
 @import '~/stylesheets/src/model_files';
@@ -32,6 +31,7 @@ $ra-font-path: "@infinizhen/rpg-awesome-continued/fonts" !default;
 @import "driver.js/dist/driver.css";
 
 @import '~/stylesheets/components/comment';
+@import '~/stylesheets/components/preview_frame';
 
 .ts-control {
 	padding: 1px;

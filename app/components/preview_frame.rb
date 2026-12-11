@@ -20,7 +20,7 @@ class Components::PreviewFrame < Components::Base
   end
 
   def view_template
-    div class: "preview-frame" do
+    div class: "preview-frame-component" do
       div class: ("sensitive" if needs_hiding?) do
         if @file || @cover
           render_local
