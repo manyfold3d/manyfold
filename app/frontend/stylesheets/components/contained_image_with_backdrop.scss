@@ -1,18 +1,24 @@
 .contained-image-with-backdrop-component {
-
-  div {
-    aspect-ratio: 1;
-    background-size: cover;
-    background-position: center;
-    filter: blur(10px) brightness(0.75);
-  }
+  width: 100%;
+  height: 100%;
+  position: relative;
 
   img {
     width: 100%;
+    height: 100%;
     position: absolute;
     top: 0;
-    aspect-ratio: 1;
-    object-fit: contain;
-    object-position: center;
+
+    &.contained-image-with-backdrop-component-backdrop {
+      object-fit: cover;
+      object-position: center;
+      filter: blur(10px) brightness(0.75);
+      // When https://www.w3.org/TR/css-image-animation-1 becomes available, we should disable animation for the backdrops
+    }
+
+    &.contained-image-with-backdrop-component-original {
+      object-fit: contain;
+      object-position: center;
+    }
   }
 }

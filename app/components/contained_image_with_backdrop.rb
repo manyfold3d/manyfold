@@ -11,8 +11,8 @@ class Components::ContainedImageWithBackdrop < Components::Base
 
   def view_template
     div class: "contained-image-with-backdrop-component" do
-      div style: "background-image: url(#{@src})"
-      img src: @src, alt: @alt
+      img class: "contained-image-with-backdrop-component-backdrop", src: @src, alt: @alt
+      img class: "contained-image-with-backdrop-component-original", src: @src, alt: @alt
     end
   end
 end
