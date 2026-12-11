@@ -15,7 +15,7 @@ module ActivityPub
         "attributedTo" => @object.fedipub_actor.federated_url,
         "published" => @object.created_at,
         "updated" => @object.updated_at,
-        "context" => Rails.application.routes.url_helpers.url_for([@object.commentable, {only_path: false}]),
+        "context" => Amiko.application.routes.url_helpers.url_for([@object.commentable, {only_path: false}]),
         "sensitive" => @object.sensitive,
         "summary" => (@object.sensitive ? "Sensitive Content" : nil), # Adding a summary if sensitive, for Mastodon
         "content" => content,
@@ -46,7 +46,7 @@ module ActivityPub
         {
           type: "Hashtag",
           name: "##{tag.tr(" ", "_").camelize}",
-          href: Rails.application.routes.url_helpers.url_for([@object.commentable.class, {tag: tag}])
+          href: Amiko.application.routes.url_helpers.url_for([@object.commentable.class, {tag: tag}])
         }
       end
     end
@@ -57,7 +57,7 @@ module ActivityPub
 
     def url
       anchor = @object.system ? nil : "comment-#{@object.to_param}"
-      Rails.application.routes.url_helpers.url_for([@object.commentable, {only_path: false, anchor: anchor}.compact])
+      Amiko.application.routes.url_helpers.url_for([@object.commentable, {only_path: false, anchor: anchor}.compact])
     end
 
     def in_reply_to

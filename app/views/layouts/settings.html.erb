@@ -4,7 +4,7 @@
 <% elsif policy(:user).index? %>
   <%= PageTitle title: t(".moderation_settings_title") %>
 <% end %>
-<% if Rails.cache.read("restart_required") %>
+<% if Amiko.cache.read("restart_required") %>
   <div class="alert alert-danger">
     <%= t(".restart_required") %>
   </div>
@@ -54,7 +54,7 @@
       <h5 class="d-none d-lg-inline"><%= t(".tools_heading") %></h5>
       <ul class="nav flex-column">
         <%= side_menu_link t("settings.reporting.heading"), reporting_settings_path, icon: "diagram-3-fill" %>
-        <%= side_menu_link t(".performance"), rails_performance_path, icon: "cpu-fill" unless Rails.env.test? %>
+        <%= side_menu_link t(".performance"), rails_performance_path, icon: "cpu-fill" unless Amiko.env.test? %>
         <%= side_menu_link t(".sidekiq"), sidekiq_web_path, icon: "activity" %>
         <%= side_menu_link t(".pghero"), pg_hero_path, icon: "database-fill" if DatabaseDetector.is_postgres? %>
       </ul>
