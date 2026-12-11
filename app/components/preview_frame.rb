@@ -109,8 +109,8 @@ class Components::PreviewFrame < Components::Base
   end
 
   def empty
-    div class: "preview-empty" do
-      p { t("components.model_card.no_preview") }
+    div(class: "preview-frame-component-empty") do
+      small { t("components.model_card.no_preview") }
     end
   end
 end

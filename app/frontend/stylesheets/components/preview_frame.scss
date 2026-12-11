@@ -17,4 +17,12 @@
     aspect-ratio: 1;
   }
 
+  .preview-frame-component-empty {
+    @extend .bg-warning-subtle;
+    @extend .text-warning;
+    @extend .d-flex;
+    @extend .justify-content-center;
+    @extend .align-items-center;
+    @extend .h-100;
+  }
 }
