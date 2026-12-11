@@ -3,8 +3,18 @@ git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
 ruby file: ".ruby-version"
 
-gem "mosscap", git: "https://codeberg.org/mosscap/mosscap", branch: "basic-rename"
-gem "mosscap-core", git: "https://codeberg.org/mosscap/mosscap-core", branch: "rename-to-mosscap"
+gem "actioncable", "8.1.4"
+gem "actionmailbox", "8.1.4"
+gem "actionmailer", "8.1.4"
+gem "actionpack", "8.1.4"
+gem "actiontext", "8.1.4"
+gem "actionview", "8.1.4"
+gem "activejob", "8.1.4"
+gem "activemodel", "8.1.4"
+gem "activerecord", "8.1.4"
+gem "activestorage", "8.1.4"
+gem "activesupport", "8.1.4"
+gem "mosscap_core", git: "https://codeberg.org/mosscap/mosscap_core", branch: "rename-to-mosscap"
 
 # Enable Mosscap / Rails compatibility for gem resolution
 eval_gemfile(".mosscap-compat/Gemfile")
