@@ -59,7 +59,8 @@
       </div>
     </div>
     <div class="col-md-3" id="sidebar">
-      <%= Card title: t(".model_details"), footer: -> do %>
+      <% title = t(".model_details") %>
+      <%= Card title: title, footer: -> do %>
         <%= DownloadButton(model: @model) %>
         <%= LikeButton(thing: @model) %>
         <div class="float-end">
