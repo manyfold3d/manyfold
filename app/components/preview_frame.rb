@@ -20,12 +20,14 @@ class Components::PreviewFrame < Components::Base
   end
 
   def view_template
-    if @file || @cover
-      render_local
-    elsif remote?
-      render_remote
-    else
-      empty
+    div class: "preview-frame" do
+      if @file || @cover
+        render_local
+      elsif remote?
+        render_remote
+      else
+        empty
+      end
     end
   end
 

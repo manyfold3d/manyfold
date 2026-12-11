@@ -1,6 +1,13 @@
-.square-area {
+.preview-frame {
+
+  // All preview frames are square
   aspect-ratio: 1;
+
+  // Preview frames shouldn't leak outside their boundaries no matter what we do
   overflow: hidden;
+
+  // Preview frames are the reference for positioning of things inside them
+  position: relative;
 }
 
 .preview-card {
@@ -79,10 +86,6 @@
   .sensitive {
     filter: blur(1rem);
   }
-}
-
-.preview-card {
-  overflow: hidden;
 }
 
 .card-img-top-background {
