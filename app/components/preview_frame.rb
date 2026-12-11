@@ -21,12 +21,14 @@ class Components::PreviewFrame < Components::Base
 
   def view_template
     div class: "preview-frame" do
-      if @file || @cover
-        render_local
-      elsif remote?
-        render_remote
-      else
-        empty
+      div class: ("sensitive" if needs_hiding?) do
+        if @file || @cover
+          render_local
+        elsif remote?
+          render_remote
+        else
+          empty
+        end
       end
     end
   end
@@ -51,7 +53,7 @@ class Components::PreviewFrame < Components::Base
     elsif @file.is_image?
       image_with_blurred_background(model_model_file_path(@file.model, @file, format: @file.extension, derivative: "preview"), alt: @file.name)
     elsif (handler = FileHandlers.handlers_for(environment: :preview_frame, mime_type: @file.mime_type)&.first)
-      div class: "card-img-top #{"sensitive" if needs_hiding?}" do
+      div class: "card-img-top" do
         render handler.component.new(file: @file, derivative: "preview")
       end
     elsif @file.has_render?
@@ -65,7 +67,7 @@ class Components::PreviewFrame < Components::Base
 
   def image_with_blurred_background(url, alt: nil)
     div class: "card-img-top card-img-top-background", style: "background-image: url(#{url})"
-    image_tag url, class: "card-img-top image-preview #{"sensitive" if needs_hiding?}", alt: alt
+    image_tag url, class: "card-img-top image-preview", alt: alt
   end
 
   def render_remote
@@ -75,9 +77,9 @@ class Components::PreviewFrame < Components::Base
     when "Image"
       url = sanitize(preview_data["url"])
       div class: "card-img-top card-img-top-background", style: "background-image: url(#{url})"
-      image_tag url, class: "card-img-top image-preview #{"sensitive" if needs_hiding?}", alt: sanitize(preview_data["summary"])
+      image_tag url, class: "card-img-top image-preview", alt: sanitize(preview_data["summary"])
     when "Document"
-      div class: "card-img-top #{"sensitive" if needs_hiding?}" do
+      div class: "card-img-top" do
         iframe(
           scrolling: "no",
           srcdoc: safe([

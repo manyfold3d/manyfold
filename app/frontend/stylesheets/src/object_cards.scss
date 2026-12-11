@@ -8,6 +8,12 @@
 
   // Preview frames are the reference for positioning of things inside them
   position: relative;
+
+  // Sensitive things inside preview frames get blurred out
+  .sensitive {
+    filter: blur(1rem);
+  }
+
 }
 
 .preview-card {
@@ -81,10 +87,6 @@
   .card-body .btn {
     width: fit-content;
     height: fit-content;
-  }
-
-  .sensitive {
-    filter: blur(1rem);
   }
 }
 
