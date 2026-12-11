@@ -20,15 +20,13 @@ class Components::PreviewFrame < Components::Base
   end
 
   def view_template
-    div class: "preview-frame-component" do
-      div class: ("sensitive" if needs_hiding?) do
-        if @file || @cover
-          render_local
-        elsif remote?
-          render_remote
-        else
-          empty
-        end
+    div class: ["preview-frame-component", ("sensitive" if needs_hiding?)] do
+      if @file || @cover
+        render_local
+      elsif remote?
+        render_remote
+      else
+        empty
       end
     end
   end
