@@ -173,7 +173,7 @@ es:
         ignored: El informe ha sido ignorado.
         resolved: El informe se ha marcado como resuelto.
     show:
-      release_notes:
+      release_notes: Releases
       stats: Estadísticas
       total_file_size: Tamaño total del archivo
     tag_settings:
