@@ -11,7 +11,7 @@ RUN apk add --no-cache \
   procps \
   yaml-dev \
   zlib-dev \
-  nodejs=~24.22.3 \
+  nodejs=~24.24.0 \
   npm \
   postgresql-dev \
   mariadb-dev \
