@@ -1008,7 +1008,7 @@ es:
       moderation_heading: Moderación
       moderation_settings_title: Ajustes de moderación
       organization: Organización
-      overview:
+      overview: Resumen
       performance: Panel de rendimiento
       pghero: PgHero
       restart_required: "¡Es necesario reiniciar el servidor para que se apliquen los cambios de configuración!"
