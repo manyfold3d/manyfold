@@ -14,7 +14,10 @@ gem "activemodel", "8.1.4"
 gem "activerecord", "8.1.4"
 gem "activestorage", "8.1.4"
 gem "activesupport", "8.1.4"
-gem "railties", "8.1.4"
+gem "mosscap_core", git: "https://codeberg.org/mosscap/mosscap_core", branch: "rename-to-mosscap"
+
+# Enable Mosscap / Rails compatibility for gem resolution
+eval_gemfile(".mosscap-compat/Gemfile")
 
 # Use Puma as the app server
 gem "puma", "~> 8.1"
