@@ -8,6 +8,8 @@ Manyfold is an open source, self-hosted web application for managing a collectio
 
 Visit [manyfold.app](https://manyfold.app/) for more details, installation instructions, and user and administration guides! Or, to have a go straight away, try our demo at [try.manyfold.app](https://try.manyfold.app).
 
+Manyfold is 100% made by humans; we do not accept AI-generated contributions.
+
 ## Help and Support
 
 There are a few routes to get help:
@@ -23,6 +25,8 @@ And, if you want to contribute financially to development efforts...
 ## Developer Documentation
 
 Manyfold is open source software, and we encourage contributions! If you want to get involved, follow the guidance below, which explains how to get up and running. Then take a look at our [good first issue](https://github.com/manyfold3d/manyfold/labels/good%20first%20issue) tag for tasks that might suit newcomers to the codebase, or take a look at our [development roadmap](https://github.com/orgs/manyfold3d/projects/1).
+
+NOTE: as stated above, we do not accept AI-generated contributions. Ignoring this will result in a ban from our repositories.
 
 ### Application architecture
 
