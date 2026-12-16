@@ -40,6 +40,7 @@ class SettingsController < ApplicationController
     rescue URI::InvalidURIError
       nil
     end
+    SiteSettings.show_release_notes = settings[:show_release_notes]
   end
 
   def update_library_settings(settings)

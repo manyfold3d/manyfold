@@ -20,6 +20,7 @@ import ParsePreviewController from './parse_preview_controller'
 import RendererController from './renderer_controller'
 import SearchableSelectController from './searchable_select_controller'
 import StorageServiceController from './storage_service_controller'
+import SoftwareUpdatedModalController from './software_updated_modal_controller'
 import TagInputController from './tag_input_controller'
 import TagSectionController from './tag_section_controller'
 import TourController from './tour_controller'
@@ -40,6 +41,7 @@ application.register('obfuscated-text', ObfuscatedTextController)
 application.register('parse-preview', ParsePreviewController)
 application.register('renderer', RendererController)
 application.register('searchable-select', SearchableSelectController)
+application.register('software-updated-modal', SoftwareUpdatedModalController)
 application.register('storage-service', StorageServiceController)
 application.register('tag-input', TagInputController)
 application.register('tag-section', TagSectionController)

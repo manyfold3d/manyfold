@@ -602,6 +602,10 @@ es:
       title: Sintaxis de búsqueda
       unset: Utilice "set?" para consultar si un campo concreto está establecido, y añada "not" para encontrar lo contrario.
       without_tag: Utilice "!tag" para encontrar modelos sin una etiqueta específica
+    software_updated_modal:
+      donate_html:
+      title:
+      usage_html:
     sort_menu:
       name: Título
       recent: Más reciente

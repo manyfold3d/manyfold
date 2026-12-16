@@ -602,6 +602,10 @@ ja:
       title: 検索構文
       unset: 特定のフィールドがセットされているかどうかを調べるには 「set?」を使い、その反対を調べるには 「not」を加える。
       without_tag: 特定のタグがないモデルを見つけるには「!tag」
+    software_updated_modal:
+      donate_html:
+      title:
+      usage_html:
     sort_menu:
       name:
       recent:

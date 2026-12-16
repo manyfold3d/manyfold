@@ -604,6 +604,10 @@ fr:
       title: Syntaxe de recherche
       unset:
       without_tag:
+    software_updated_modal:
+      donate_html:
+      title:
+      usage_html:
     sort_menu:
       name: Titre
       recent: Le plus récent

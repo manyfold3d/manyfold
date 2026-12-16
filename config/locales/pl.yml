@@ -602,6 +602,10 @@ pl:
       title: Składnia Wyszukiwania
       unset:
       without_tag:
+    software_updated_modal:
+      donate_html:
+      title:
+      usage_html:
     sort_menu:
       name:
       recent:
