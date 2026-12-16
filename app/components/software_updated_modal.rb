@@ -3,7 +3,7 @@ class Components::SoftwareUpdatedModal < Components::Base
     current_user&.is_administrator? &&
       SiteSettings.show_release_notes &&
       SemanticRange.gt?(
-        Rails.application.config.app_version,
+        SemanticRange.clean(Rails.application.config.app_version) || "0.0.0",
         SiteSettings.release_notes_seen
       )
   end
