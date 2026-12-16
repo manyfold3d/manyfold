@@ -16,9 +16,12 @@ fr:
         label:
       heading:
       information: Informations
+      notifications:
       rules:
         help_html:
         label: Règles du serveur
+      show_release_notes:
+        label:
       site_icon:
         help:
         label: URL du logo

@@ -16,8 +16,11 @@ lt:
         label:
       heading:
       information:
+      notifications:
       rules:
         help_html:
+        label:
+      show_release_notes:
         label:
       site_icon:
         help:

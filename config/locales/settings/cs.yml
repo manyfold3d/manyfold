@@ -16,9 +16,12 @@ cs:
         label:
       heading: Vzhled
       information: Informace
+      notifications:
       rules:
         help_html: Zobrazeno při registraci; můžete použít <a href="https://www.markdownguide.org/cheat-sheet/" target="markdown">Markdown</a>.
         label: Pravidla serveru
+      show_release_notes:
+        label:
       site_icon:
         help: Zobrazeno v levém horním rohu každé stránky
         label: Adresa URL loga
