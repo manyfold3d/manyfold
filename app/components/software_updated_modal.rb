@@ -17,7 +17,7 @@ class Components::SoftwareUpdatedModal < Components::Base
         controller: "software-updated-modal",
         software_updated_modal_version_value: Rails.application.config.app_version
       }) do
-      div class: "row row-cols-2" do
+      div class: "row" do
         div class: "col" do
           Card(title: t("application.footer.sponsor")) do
             t("components.software_updated_modal.donate_html", url: "https://opencollective.com/manyfold/contribute")
