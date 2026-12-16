@@ -15,8 +15,10 @@ class Components::SoftwareUpdatedModal < Components::Base
       variant: :info,
       data: {
         controller: "software-updated-modal",
-        software_updated_modal_version_value: Rails.application.config.app_version
-      }) do
+        software_updated_modal_version_value: Rails.application.config.app_version,
+        software_updated_modal_save_path_value: settings_url
+      }
+    ) do
       div class: "row" do
         div class: "col" do
           Card(title: t("application.footer.sponsor")) do

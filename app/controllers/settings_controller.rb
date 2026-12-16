@@ -14,7 +14,11 @@ class SettingsController < ApplicationController
     update_derivatives_settings(params[:derivatives])
     update_discovery_settings(params[:discovery])
     update_integrations_settings(params[:integrations])
-    redirect_back_or_to settings_path, notice: t(".success")
+    SiteSettings.release_notes_seen = params[:release_notes_seen] if params[:release_notes_seen]
+    respond_to do |format|
+      format.html { redirect_back_or_to settings_path, notice: t(".success") }
+      format.json { head :ok }
+    end
   end
 
   private
