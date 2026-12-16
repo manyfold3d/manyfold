@@ -16,9 +16,12 @@ ru:
         label:
       heading: Внешний вид
       information: Информация для пользователей
+      notifications:
       rules:
         help_html:
         label: Правила сообщества
+      show_release_notes:
+        label:
       site_icon:
         help: Отображается в левом верхнем углу каждой страницы
         label: URL-адрес логотипа
@@ -174,6 +177,7 @@ ru:
         resolved:
     show:
       release_notes:
+        title:
       stats: Статистика
       total_file_size:
     tag_settings:

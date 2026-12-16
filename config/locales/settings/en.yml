@@ -16,9 +16,12 @@ en:
         label: Landing page
       heading: Appearance
       information: Information
+      notifications: Notifications
       rules:
         help_html: Shown at signup; you can use <a href="https://www.markdownguide.org/cheat-sheet/" target="markdown">Markdown</a>.
         label: Server rules
+      show_release_notes:
+        label: Show release notes when upgraded
       site_icon:
         help: Shown at the top left of each page
         label: Logo URL
@@ -173,7 +176,8 @@ en:
         ignored: The report has been ignored.
         resolved: The report has been marked as resolved.
     show:
-      release_notes: Releases
+      release_notes:
+        title: Releases
       stats: Statistics
       total_file_size: Total file size
     tag_settings:

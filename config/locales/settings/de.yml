@@ -16,9 +16,12 @@ de:
         label: Landing Page
       heading: Erscheinungsbild
       information: Informationen
+      notifications:
       rules:
         help_html: Wird bei der Anmeldung angezeigt; kannst du <a href="https://www.markdownguide.org/cheat-sheet/" target="markdown">Markdown</a> verwenden.
         label: Server-Regeln
+      show_release_notes:
+        label:
       site_icon:
         help: Oben links auf jeder Seite abgebildet
         label: Logo URL
@@ -178,6 +181,7 @@ de:
         resolved: Die Meldung wurde als Gelöst Markiert
     show:
       release_notes:
+        title:
       stats: Statistiken
       total_file_size: Gesamtgröße aller Dateien
     tag_settings:

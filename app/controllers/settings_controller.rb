@@ -2,12 +2,6 @@ class SettingsController < ApplicationController
   before_action :check_owner_permission
   before_action { SiteSettings.clear_cache }
 
-  def show
-    @releases = JSON.load(Rails.root.join("releases.json")) # rubocop:disable Security/JSONLoad
-  rescue Errno::ENOENT, Errno::EACCES
-    @releases = []
-  end
-
   def update
     # Save site-wide settings if user is an admin
     update_library_settings(params[:libraries])
@@ -20,7 +14,11 @@ class SettingsController < ApplicationController
     update_derivatives_settings(params[:derivatives])
     update_discovery_settings(params[:discovery])
     update_integrations_settings(params[:integrations])
-    redirect_back_or_to settings_path, notice: t(".success")
+    SiteSettings.release_notes_seen = params[:release_notes_seen] if params[:release_notes_seen]
+    respond_to do |format|
+      format.html { redirect_back_or_to settings_path, notice: t(".success") }
+      format.json { head :ok }
+    end
   end
 
   private
@@ -46,6 +44,7 @@ class SettingsController < ApplicationController
     rescue URI::InvalidURIError
       nil
     end
+    SiteSettings.show_release_notes = settings[:show_release_notes]
   end
 
   def update_library_settings(settings)

@@ -16,9 +16,12 @@ ja:
         label:
       heading: 外観
       information: インフォメーション
+      notifications:
       rules:
         help_html: サインアップ時に表示されます。<a href="https://www.markdownguide.org/cheat-sheet/" target="markdown">Markdownを</a>使用することもできます。
         label: サーバールール
+      show_release_notes:
+        label:
       site_icon:
         help: 各ページの左上に表示
         label: ロゴURL
@@ -174,6 +177,7 @@ ja:
         resolved: 報告書は解決済みとされた。
     show:
       release_notes:
+        title:
       stats: 統計
       total_file_size: 全ファイルサイズ
     tag_settings:

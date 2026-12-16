@@ -16,8 +16,11 @@ pt:
         label:
       heading:
       information:
+      notifications:
       rules:
         help_html:
+        label:
+      show_release_notes:
         label:
       site_icon:
         help:
@@ -174,6 +177,7 @@ pt:
         resolved:
     show:
       release_notes:
+        title:
       stats:
       total_file_size:
     tag_settings:

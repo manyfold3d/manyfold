@@ -602,6 +602,10 @@ en:
       title: Search Syntax
       unset: Use "set?" to query if a particular field is set, and add "not" to find the opposite.
       without_tag: Use "!tag" to find models without a certain tag
+    software_updated_modal:
+      donate_html: If you find Manyfold useful, please consider supporting ongoing development with a one-off or regular donation on <a href="%{url}" rel="nofollow noreferrer" target="_blank">OpenCollective</a>.
+      title: Updated to Manyfold %{version}
+      usage_html: Please consider enabling <a href="%{url}" rel="nofollow" target="_blank">anonymous usage tracking</a>; it really helps us to understand how many people are using Manyfold!
     sort_menu:
       name: Title
       recent: Newest

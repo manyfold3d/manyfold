@@ -66,6 +66,9 @@ class SiteSettings < RailsSettings::Base
   field :cults3d_api_key, type: :string
   field :cults3d_api_username, type: :string
 
+  field :show_release_notes, type: :boolean, default: true
+  field :release_notes_seen, type: :string, default: "0.0.1"
+
   def self.email_configured?
     !Rails.env.production? || ENV.fetch("SMTP_SERVER", false)
   end

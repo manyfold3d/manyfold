@@ -16,9 +16,12 @@ fr:
         label:
       heading:
       information: Informations
+      notifications:
       rules:
         help_html:
         label: Règles du serveur
+      show_release_notes:
+        label:
       site_icon:
         help:
         label: URL du logo
@@ -174,6 +177,7 @@ fr:
         resolved: Le rapport a été marqué comme résolu.
     show:
       release_notes:
+        title:
       stats: Statistiques
       total_file_size: Taille totale du fichier
     tag_settings:

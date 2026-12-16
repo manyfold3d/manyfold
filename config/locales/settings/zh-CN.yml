@@ -16,9 +16,12 @@ zh-CN:
         label:
       heading: 外观
       information: 信息
+      notifications:
       rules:
         help_html: 在注册时显示；您可以使用<a href="https://www.markdownguide.org/cheat-sheet/" target="markdown">Markdown</a>。
         label: 服务器规则
+      show_release_notes:
+        label:
       site_icon:
         help: 显示在每页左上方
         label: 徽标 URL
@@ -174,6 +177,7 @@ zh-CN:
         resolved: 该报告被标记为已解决。
     show:
       release_notes:
+        title:
       stats: 统计
       total_file_size: 文件总大小
     tag_settings:
