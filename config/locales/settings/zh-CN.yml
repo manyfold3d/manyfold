@@ -174,6 +174,7 @@ zh-CN:
         resolved: 该报告被标记为已解决。
     show:
       release_notes:
+        title:
       stats: 统计
       total_file_size: 文件总大小
     tag_settings:

@@ -12,7 +12,6 @@ class Components::ReleaseNotes < Components::Base
   end
 
   def view_template
-    h3 { t(".release_notes") }
     first = true
 
     div class: "accordion", id: "releasenotes" do

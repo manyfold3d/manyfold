@@ -178,6 +178,7 @@ de:
         resolved: Die Meldung wurde als Gelöst Markiert
     show:
       release_notes:
+        title:
       stats: Statistiken
       total_file_size: Gesamtgröße aller Dateien
     tag_settings:

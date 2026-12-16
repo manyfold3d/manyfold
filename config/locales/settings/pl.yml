@@ -174,6 +174,7 @@ pl:
         resolved: Zgłoszenie zostało oznaczone jako rozwiązane.
     show:
       release_notes:
+        title:
       stats: Statystyki
       total_file_size: Całkowity rozmiar pliku
     tag_settings:
