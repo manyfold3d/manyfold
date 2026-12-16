@@ -1,6 +1,10 @@
 class Components::ReleaseNotes < Components::Base
   register_output_helper :markdownify
 
+  def initialize(limit: 100)
+    @limit = limit
+  end
+
   def before_template
     @releases = JSON.load(Rails.root.join("releases.json")) # rubocop:disable Security/JSONLoad
   rescue Errno::ENOENT, Errno::EACCES
@@ -12,7 +16,7 @@ class Components::ReleaseNotes < Components::Base
     first = true
 
     div class: "accordion", id: "releasenotes" do
-      @releases.each do |release|
+      @releases.first(@limit).each do |release|
         accordion_id = "release-#{release["id"]}"
         div class: "accordion-item" do
           h2 class: "accordion-header" do
