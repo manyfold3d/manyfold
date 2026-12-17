@@ -6,7 +6,7 @@ class Components::Card < Components::Base
 
   register_value_helper :policy_scope
 
-  def initialize(title: nil, variant: :secondary, footer: nil, heading_level: 2, id: nil, skip_link: nil, data: nil, collapse: nil)
+  def initialize(title: nil, variant: :secondary, footer: nil, heading_level: 2, id: nil, skip_link: nil, data: nil, collapse: nil, class_name: nil)
     @title = title
     @variant = variant
     @footer = footer
@@ -15,10 +15,11 @@ class Components::Card < Components::Base
     @skip_link = skip_link
     @data = data
     @collapse = collapse
+    @class_name = class_name
   end
 
   def view_template
-    div id: @id, class: class_names("card", "card-component", "border-#{@variant}", "mb-4", {"skip-link-container": @skip_link.present?}), data: @data do
+    div id: @id, class: class_names("card", "card-component", "border-#{@variant}", "mb-4", @class_name, {"skip-link-container": @skip_link.present?}), data: @data do
       if @title.present?
         div(class: "card-header bg-#{@variant} text-bg-#{@variant}") do
           span class: "float-end d-#{@collapse}-none" do
