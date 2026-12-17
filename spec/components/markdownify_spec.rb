@@ -23,6 +23,16 @@ RSpec.describe Components::Markdownify, type: :component do
     expect(render(described_class.new(md: text))).to include "<a href=\"https://manyfold.app\" rel=\"nofollow noreferrer\" target=\"_blank\">manyfold.app</a>"
   end
 
+  it "creates short link names for github PRs" do
+    text = "fixed in https://github.com/manyfold3d/manyfold/pull/1234"
+    expect(render(described_class.new(md: text))).to include "<a href=\"https://github.com/manyfold3d/manyfold/pull/1234\" rel=\"nofollow noreferrer\" target=\"_blank\">manyfold3d/manyfold#1234</a>"
+  end
+
+  it "creates short link names for github issues" do
+    text = "reported in https://github.com/manyfold3d/manyfold/issues/1234"
+    expect(render(described_class.new(md: text))).to include "<a href=\"https://github.com/manyfold3d/manyfold/issues/1234\" rel=\"nofollow noreferrer\" target=\"_blank\">manyfold3d/manyfold#1234</a>"
+  end
+
   it "allows max h3 headings by default" do
     text = "# Heading"
     expect(render(described_class.new(md: text))).to include "<h3"

@@ -15,9 +15,16 @@ class Components::Markdownify < Components::Base
       input: "GFM"
     ).to_html
     html = sanitize(html)
-    html = Rinku.auto_link(html, :all, "rel=\"nofollow noreferrer\" target=\"_blank\"") do |url|
-      url.split(":", 2).compact_blank.last.gsub("//", "")
-    end.html_safe # rubocop:disable Rails/OutputSafety
+    html = Rinku.auto_link(html, :all, "rel=\"nofollow noreferrer\" target=\"_blank\"") { link_text(it) }.html_safe # rubocop:disable Rails/OutputSafety
     raw html # rubocop:disable Rails/OutputSafety
+  end
+
+  def link_text(url)
+    case url
+    when /(https?:\/\/|^)github.com\/([[:alnum:]_-]+)\/([[:alnum:]_-]+)\/(pull|issues)\/([[:digit:]]+)/
+      "#{$2}/#{$3}##{$5}"
+    else
+      url.split(":", 2).compact_blank.last.gsub("//", "")
+    end
   end
 end
