@@ -13,9 +13,19 @@ RSpec.describe Components::Markdownify, type: :component do
     expect(render(described_class.new(md: text))).to include "<em>"
   end
 
-  it "allows max h3 headings" do
+  it "allows markdown links" do
+    text = "click [here](https://manyfold.app) please"
+    expect(render(described_class.new(md: text))).to include "click <a href=\"https://manyfold.app\">here</a> please"
+  end
+
+  it "allows max h3 headings by default" do
     text = "# Heading"
     expect(render(described_class.new(md: text))).to include "<h3"
+  end
+
+  it "allows adjusting header offset" do
+    text = "# Heading"
+    expect(render(described_class.new(md: text, header_offset: 3))).to include "<h4"
   end
 
   it "produces HTML-safe output" do
