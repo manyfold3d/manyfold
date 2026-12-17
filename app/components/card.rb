@@ -2,6 +2,7 @@
 
 class Components::Card < Components::Base
   include Phlex::Rails::Helpers::LinkTo
+  include Phlex::Rails::Helpers::ClassNames
 
   register_value_helper :policy_scope
 
@@ -17,7 +18,7 @@ class Components::Card < Components::Base
   end
 
   def view_template
-    div class: "card card-component border-#{@variant}  mb-4" do
+    div class: class_names("card", "card-component", "border-#{@variant}", "mb-4") do
       div(class: "card-header bg-#{@variant} text-bg-#{@variant}") { send(:"h#{@heading_level}") { @title } } if @title.presence
       div(class: "card-body") do
         yield
