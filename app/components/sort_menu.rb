@@ -8,7 +8,7 @@ class Components::SortMenu < Components::Base
   def view_template
     div class: "btn-group" do
       button type: "button", data: {bs_toggle: "dropdown"}, aria: {expanded: "false"}, class: "btn btn-sm dropdown-toggle" do
-        Icon(icon: "sort-down")
+        Icon(icon: "sort-down", role: "presentation")
         whitespace
         span { User.human_attribute_name(:sort_order) }
       end
