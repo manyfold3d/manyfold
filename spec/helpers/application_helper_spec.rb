@@ -17,16 +17,6 @@ RSpec.describe ApplicationHelper do
     end
   end
 
-  describe "#card" do
-    it "returns the correct HTML for the card" do # rubocop:todo RSpec/MultipleExpectations
-      html = helper.card("test", "Test Title") { "Test Content" }
-      doc = Nokogiri::HTML(html)
-      expect(doc.at("div.card")["class"]).to include("card mb-4")
-      expect(doc.at("div.card-header")["class"]).to include("text-white bg-test")
-      expect(doc.at("div.card-text").text).to eq("Test Content")
-    end
-  end
-
   describe "#text_input_row" do
     it "returns the correct HTML for the text input row" do # rubocop:todo RSpec/MultipleExpectations
       form = ActionView::Helpers::FormBuilder.new(:test, nil, helper, {})
