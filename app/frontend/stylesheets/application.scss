@@ -68,3 +68,9 @@ span.deobfuscated {
   display: flex;
   justify-content: center;
 }
+
+.nav-link:focus-visible,
+.navbar-toggler:focus-visible,
+.dropdown-toggle:focus-visible {
+  outline: auto;
+}
