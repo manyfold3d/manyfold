@@ -18,7 +18,7 @@ class Components::Card < Components::Base
   end
 
   def view_template
-    div class: class_names("card", "card-component", "border-#{@variant}", "mb-4", {"skip-link-container": @skip_link.present?}) do
+    div id: @id, class: class_names("card", "card-component", "border-#{@variant}", "mb-4", {"skip-link-container": @skip_link.present?}), data: @data do
       div(class: "card-header bg-#{@variant} text-bg-#{@variant}") { send(:"h#{@heading_level}") { @title } } if @title.presence
       SkipLink(target: @skip_link[:target], text: @skip_link[:text]) if @skip_link
       div(class: "card-body") do
