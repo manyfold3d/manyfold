@@ -25,5 +25,15 @@ RSpec.describe SiteSettings do
         expect(described_class.send(:ignored_file?, pathname)).to be true
       end
     end
+
+    it "handles invalid UTF-8 filenames without raising an error" do
+      pathname = "model/45\xF8 Cut.stl"
+      expect(described_class.ignored_file?(pathname)).to be false
+    end
+
+    it "still ignores hidden paths containing invalid UTF-8 bytes" do
+      pathname = ".hidden/45\xF8 Cut.stl"
+      expect(described_class.ignored_file?(pathname)).to be true
+    end
   end
 end

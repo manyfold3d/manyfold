@@ -135,8 +135,15 @@ class Library < ApplicationRecord
     else
       raise "Invalid storage service: #{storage_service}"
     end
-    # Filter out files that should be ignored
-    files.uniq.reject { |str| SiteSettings.ignored_file?(str) }
+    # Filter out files with invalid UTF-8 encoding and files that should be ignored
+    files.uniq.reject do |str|
+      if str.valid_encoding?
+        SiteSettings.ignored_file?(str)
+      else
+        Rails.logger.warn("Skipping file with invalid UTF-8 encoding: #{str.scrub}")
+        true
+      end
+    end
   end
 
   def has_file?(path)

@@ -56,7 +56,8 @@ module ChangeDetection
     return folder if leaf_folder?(absolute_path)
     # Otherwise, choose a random folder
     folders = Dir.entries(absolute_path).select do
-      FileTest.directory?(File.join(absolute_path, it)) &&
+      it.valid_encoding? &&
+        FileTest.directory?(File.join(absolute_path, it)) &&
         !SiteSettings.ignored_file?(File.join(absolute_path, it)) &&
         !it.starts_with?(".")
     end

@@ -144,4 +144,24 @@ RSpec.describe Scan::Library::DetectFilesystemChangesJob do
       expect(Scan::Library::CreateModelFromPathJob).to have_been_enqueued.with(library.id, "subfolder/model_two")
     end
   end
+
+  context "with a file that has an invalid UTF-8 filename" do
+    let(:library_path) { Dir.mktmpdir }
+    let(:library) { create(:library, path: library_path) }
+
+    before do
+      FileUtils.mkdir_p(File.join(library_path, "model_one"))
+      FileUtils.mkdir_p(File.join(library_path, "model_two"))
+      FileUtils.touch(File.join(library_path, "model_one", "part_1.stl"))
+      FileUtils.touch(File.join(library_path.b, "model_two".b, "45\xF8 Cut.stl".b))
+    end
+
+    after do
+      FileUtils.rm_rf(library_path)
+    end
+
+    it "still scans valid models without raising an encoding error" do
+      expect { described_class.perform_now(library.id) }.to have_enqueued_job(Scan::Library::CreateModelFromPathJob).with(library.id, "model_one").exactly(1).times
+    end
+  end
 end

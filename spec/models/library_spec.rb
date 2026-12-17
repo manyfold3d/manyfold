@@ -202,6 +202,31 @@ RSpec.describe Library do
     end
   end
 
+  context "when listing a folder containing files with invalid UTF-8 filenames" do
+    let(:library_path) { Dir.mktmpdir }
+    let(:library) { create(:library, path: library_path) }
+
+    before do
+      FileUtils.mkdir_p(File.join(library_path, "model"))
+      FileUtils.touch(File.join(library_path, "model", "valid.stl"))
+      FileUtils.touch(File.join(library_path.b, "model".b, "45\xF8 Cut.stl".b))
+    end
+
+    after do
+      FileUtils.rm_rf(library_path)
+    end
+
+    it "lists valid files and skips invalid UTF-8 filenames" do
+      expect(library.list_files("**/*")).to eq ["model/valid.stl"]
+    end
+
+    it "logs a warning for skipped invalid UTF-8 filenames" do
+      allow(Rails.logger).to receive(:warn)
+      library.list_files("**/*")
+      expect(Rails.logger).to have_received(:warn).with(/invalid UTF-8 encoding/)
+    end
+  end
+
   it "is valid if path can be created" do # rubocop:todo RSpec/MultipleExpectations
     library = build(:library, path: "/tmp/libraries/subdirectory", create_path_if_not_on_disk: "1")
     expect(library).to be_valid
