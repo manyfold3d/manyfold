@@ -33,6 +33,15 @@ RSpec.describe Components::Markdownify, type: :component do
     expect(render(described_class.new(md: text))).to include "<a href=\"https://github.com/manyfold3d/manyfold/issues/1234\" rel=\"nofollow noreferrer\" target=\"_blank\">manyfold3d/manyfold#1234</a>"
   end
 
+  it "allows markdown tables" do
+    text = <<~EOF
+      |col1|col2|
+      |----|----|
+      |thing1|thing2|
+    EOF
+    expect(render(described_class.new(md: text))).to include "<table>"
+  end
+
   it "allows max h3 headings by default" do
     text = "# Heading"
     expect(render(described_class.new(md: text))).to include "<h3"

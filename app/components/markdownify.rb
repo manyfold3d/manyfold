@@ -14,7 +14,7 @@ class Components::Markdownify < Components::Base
       header_offset: @header_offset,
       input: "GFM"
     ).to_html
-    html = sanitize(html)
+    html = sanitize(html, tags: Rails::HTML::Concern::Scrubber::SafeList::DEFAULT_ALLOWED_TAGS + %w(table tr td th tbody thead))
     html = Rinku.auto_link(html, :all, "rel=\"nofollow noreferrer\" target=\"_blank\"") { link_text(it) }.html_safe # rubocop:disable Rails/OutputSafety
     raw html # rubocop:disable Rails/OutputSafety
   end
