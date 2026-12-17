@@ -55,16 +55,6 @@ module ApplicationHelper
     end
   end
 
-  def markdownify(text)
-    sanitize(
-      Kramdown::Document.new(
-        text,
-        header_offset: 2,
-        input: "GFM"
-      ).to_html
-    )
-  end
-
   def card(style, title = nil, options = {}, &content)
     id = options[:id] || "card-#{SecureRandom.hex(4)}"
     card_class = ["card", "mb-4", options[:class]].join(" ")

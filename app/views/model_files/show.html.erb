@@ -34,7 +34,7 @@
     <% end %>
     <% if @file.notes %>
       <%= Card title: t(".notes_heading") do %>
-        <p class="card-text"><%= markdownify @file.notes %></p>
+        <p class="card-text"><%= Markdownify(md: @file.notes) %></p>
       <% end %>
     <% end %>
   </div>

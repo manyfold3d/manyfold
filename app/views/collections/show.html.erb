@@ -39,7 +39,7 @@
       </div>
       <div class="col">
         <%= content_tag(:p, class: "lead") { @collection.caption } if @collection.caption %>
-        <%= content_tag(:p, class: "card-text") { markdownify @collection.notes } if @collection.notes %>
+        <%= content_tag(:p, class: "card-text") { Markdownify(md: @collection.notes) } if @collection.notes %>
         <% model_count = @models.count %>
         <p><%= "#{model_count} #{Model.model_name.human count: model_count}" %></p>
         <%= content_tag(:p) { t("general.followers", count: @collection.followers.count) } if SiteSettings.social_enabled? %>

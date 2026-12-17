@@ -51,7 +51,7 @@
     <% if @creator.notes %>
       <hr class="mt-0">
       <%= content_tag :div, class: "card-body row me-0 ms-0" do %>
-        <%= markdownify @creator.notes %>
+        <%= Markdownify(md: @creator.notes) %>
       <% end %>
     <% end %>
   </div>

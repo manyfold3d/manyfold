@@ -4,7 +4,7 @@
   <% if SiteSettings.rules.presence %>
     <h2><%= t("devise.registrations.new.rules") %></h2>
     <div class="alert alert-warning">
-      <%= markdownify(SiteSettings.rules) %>
+      <%= Markdownify(md: SiteSettings.rules) %>
     </div>
     <p>
       <%= t("devise.registrations.new.rules_agree") %>
