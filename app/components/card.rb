@@ -21,11 +21,22 @@ class Components::Card < Components::Base
     div id: @id, class: class_names("card", "card-component", "border-#{@variant}", "mb-4", {"skip-link-container": @skip_link.present?}), data: @data do
       if @title.present?
         div(class: "card-header bg-#{@variant} text-bg-#{@variant}") do
+          span class: "float-end d-#{@collapse}-none" do
+            Icon(icon: "arrows-expand", label: t("general.expand"))
+          end if @collapse.present?
           send(:"h#{@heading_level}") { @title }
+          a(
+            href: nil,
+            class: "link-unstyled stretched-link d-#{@collapse}-none",
+            "data-bs-toggle": "collapse",
+            "data-bs-target": "##{@id}-collapse",
+            "aria-expanded": false,
+            "aria-controls": "#{@id}-collapse"
+          ) if @collapse.present?
         end
       end
       SkipLink(target: @skip_link[:target], text: @skip_link[:text]) if @skip_link
-      div(class: "card-body") do
+      div(class: class_names("card-body", {collapse: @collapse.present?, "d-#{@collapse}-block": @collapse.present?} ), id: "#{@id}-collapse") do
         yield
       end
       if @footer
