@@ -18,6 +18,11 @@ RSpec.describe Components::Markdownify, type: :component do
     expect(render(described_class.new(md: text))).to include "click <a href=\"https://manyfold.app\">here</a> please"
   end
 
+  it "autolinks bare URLs" do
+    text = "visit https://manyfold.app"
+    expect(render(described_class.new(md: text))).to include "<a href=\"https://manyfold.app\" rel=\"nofollow noreferrer\" target=\"_blank\">manyfold.app</a>"
+  end
+
   it "allows max h3 headings by default" do
     text = "# Heading"
     expect(render(described_class.new(md: text))).to include "<h3"
