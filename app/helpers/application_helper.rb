@@ -55,41 +55,14 @@ module ApplicationHelper
     end
   end
 
-  def card(style, title = nil, options = {}, &content)
-    id = options[:id] || "card-#{SecureRandom.hex(4)}"
-    card_class = ["card", "mb-4", options[:class]].join(" ")
-    if options[:skip_link]
-      skiplink = skip_link(options[:skip_link][:target], options[:skip_link][:text])
-      card_class += " skip-link-container"
-    end
-    tag.div class: card_class, data: options[:data], id: id do
-      safe_join([
-        if title.present?
-          tag.div(class: "card-header text-white bg-#{style}") do
-            options[:collapse] ?
-              safe_join([
-                title,
-                tag.span(Icon(icon: "arrows-expand", label: t("general.expand")), class: "float-end d-#{options[:collapse]}-none"),
-                tag.a(
-                  nil,
-                  class: "link-unstyled stretched-link d-#{options[:collapse]}-none",
-                  "data-bs-toggle": "collapse",
-                  "data-bs-target": "##{id}-collapse",
-                  "aria-expanded": false,
-                  "aria-controls": "#{id}-collapse"
-                )
-              ]) :
-              title
-          end
-        end,
-        skiplink,
-        tag.div(class: "card-body #{"collapse d-#{options[:collapse]}-block" if options[:collapse]}", id: "#{id}-collapse") do
-          tag.div class: "card-text" do
-            yield
-          end
-        end
-      ].compact)
-    end
+  def markdownify(text)
+    sanitize(
+      Kramdown::Document.new(
+        text,
+        header_offset: 2,
+        input: "GFM"
+      ).to_html
+    )
   end
 
   def text_input_row(form, attribute, options = {})
@@ -225,12 +198,6 @@ module ApplicationHelper
     content_tag(:div,
       record.errors.full_messages_for(attribute).join("; "),
       class: "invalid-feedback d-block")
-  end
-
-  def skip_link(target, text)
-    content_tag :div, class: "container-fluid skip-link text-bg-success p-2" do
-      link_to text, "##{target}", class: "text-reset", tabindex: 0
-    end
   end
 
   def translate_with_locale_wrapper(key, **options)
