@@ -5,11 +5,15 @@ class Components::Card < Components::Base
 
   register_value_helper :policy_scope
 
-  def initialize(title: nil, variant: :secondary, footer: nil, heading_level: 2)
+  def initialize(title: nil, variant: :secondary, footer: nil, heading_level: 2, id: nil, skip_link: nil, data: nil, collapse: nil)
     @title = title
     @variant = variant
     @footer = footer
     @heading_level = heading_level
+    @id = id || "card-#{SecureRandom.hex(4)}"
+    @skip_link = skip_link
+    @data = data
+    @collapse = collapse
   end
 
   def view_template
