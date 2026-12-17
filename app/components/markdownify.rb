@@ -3,20 +3,31 @@ require "rinku"
 class Components::Markdownify < Components::Base
   register_value_helper :sanitize
 
-  def initialize(markdown, header_offset: 2)
-    @markdown = markdown
+  def initialize(md:, header_offset: 2, link_github_usernames: false)
+    @markdown = md
     @header_offset = header_offset
+    @link_github_usernames = link_github_usernames
   end
 
-  def view_template
-    html = ::Kramdown::Document.new(
+  def before_template
+    @markdown = link_github_usernames(@markdown) if @link_github_usernames
+    @html = ::Kramdown::Document.new(
       @markdown,
       header_offset: @header_offset,
       input: "GFM"
     ).to_html
-    html = sanitize(html, tags: Rails::HTML::Concern::Scrubber::SafeList::DEFAULT_ALLOWED_TAGS + %w(table tr td th tbody thead))
-    html = Rinku.auto_link(html, :all, "rel=\"nofollow noreferrer\" target=\"_blank\"") { link_text(it) }.html_safe # rubocop:disable Rails/OutputSafety
-    raw html # rubocop:disable Rails/OutputSafety
+    @html = sanitize(@html, tags: Rails::HTML::Concern::Scrubber::SafeList::DEFAULT_ALLOWED_TAGS + %w[table tr td th tbody thead])
+    @html = Rinku.auto_link(@html, :all, "rel=\"nofollow noreferrer\" target=\"_blank\"") { link_text(it) }.html_safe # rubocop:disable Rails/OutputSafety
+  end
+
+  def view_template
+    raw @html # rubocop:disable Rails/OutputSafety
+  end
+
+  def link_github_usernames(markdown)
+    markdown.gsub(/@([[:alnum:]\-_]+)/) do
+      "[@#{$1}](https://github.com/#{$1})"
+    end
   end
 
   def link_text(url)

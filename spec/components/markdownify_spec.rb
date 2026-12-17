@@ -33,7 +33,17 @@ RSpec.describe Components::Markdownify, type: :component do
     expect(render(described_class.new(md: text))).to include "<a href=\"https://github.com/manyfold3d/manyfold/issues/1234\" rel=\"nofollow noreferrer\" target=\"_blank\">manyfold3d/manyfold#1234</a>"
   end
 
-  it "allows markdown tables" do
+  it "leaves usernames alone by default" do
+    text = "by @Floppy in #1234"
+    expect(render(described_class.new(md: text))).not_to include "<a"
+  end
+
+  it "autolinks usernames to github if enabled" do
+    text = "by @Floppy in #1234"
+    expect(render(described_class.new(md: text, link_github_usernames: true))).to include "<a href=\"https://github.com/Floppy\">@Floppy</a> in #1234"
+  end
+
+  it "allows markdown tables" do # rubocop:disable RSpec/ExampleLength
     text = <<~EOF
       |col1|col2|
       |----|----|

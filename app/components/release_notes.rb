@@ -31,7 +31,7 @@ class Components::ReleaseNotes < Components::Base
           end
           div id: accordion_id, class: "accordion-collapse collapse #{"show" if first}", data_bs_parent: "#releasenotes" do
             div class: "accordion-body" do
-              Markdownify release["body"]
+              Markdownify md: release["body"], link_github_usernames: true
               p { small { em { "released #{release["published_at"].to_date}" } } }
             end
           end
