@@ -32,8 +32,8 @@
 
       <%= ImageCarousel(images: @images) %>
 
-      <%= Card do %>
-        <p class="card-text" itemprop="description"><%= markdownify @model.notes %></p>
+      <%= Card() do %>
+        <p class="card-text" itemprop="description"><%= Markdownify(md: @model.notes) %></p>
       <% end if @model.notes.present? %>
 
       <% if @num_files > 0 %>

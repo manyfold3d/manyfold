@@ -975,6 +975,7 @@ GEM
       zeitwerk (~> 2.6)
     zaru (1.1)
     zeitwerk (2.8.3)
+    zendesk-rinku (1.8.0)
     zxcvbn (0.1.10)
 
 PLATFORMS
@@ -1122,6 +1123,7 @@ DEPENDENCIES
   yard-activesupport-concern (~> 0.0.1)
   yard-lint (~> 1.13)
   zaru (~> 1.1)
+  zendesk-rinku (~> 1.8)
 
 CHECKSUMS
   action_text-trix (2.1.19) sha256=7012f59421009cf284aa651294896414d653a61a2417c9b8714c8476d2f74009
@@ -1493,6 +1495,7 @@ CHECKSUMS
   yard-lint (1.13.1) sha256=d695e4681507ff715fca1a929ec85b83211c3e8ba65adee92cb8078fa04a2051
   zaru (1.1) sha256=5c2f8b83d9598da062ed146bd464d00d5f1f53bc80d4abf8c5aeacd6f1a4406a
   zeitwerk (2.8.3) sha256=2c85125a8467ce069e20123d1e709a08955c9d29c118c25b46b7b7fafdbb92e5
+  zendesk-rinku (1.8.0) sha256=f6f99b97890cea7b8b68b32ae6c6798a0e3afe2763f8dc3b99ab2782a903ccb8
   zxcvbn (0.1.10) sha256=46e49a7cadcaab543b0073715341607ed99ffcacfc96d6f883bf1bfefaf0aaa5
 
 RUBY VERSION
