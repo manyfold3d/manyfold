@@ -59,7 +59,7 @@ module ApplicationHelper
     id = options[:id] || "card-#{SecureRandom.hex(4)}"
     card_class = ["card", "mb-4", options[:class]].join(" ")
     if options[:skip_link]
-      skiplink = skip_link(options[:skip_link][:target], options[:skip_link][:text])
+      skiplink = SkipLink(target: options[:skip_link][:target], text: options[:skip_link][:text])
       card_class += " skip-link-container"
     end
     tag.div class: card_class, data: options[:data], id: id do
@@ -225,12 +225,6 @@ module ApplicationHelper
     content_tag(:div,
       record.errors.full_messages_for(attribute).join("; "),
       class: "invalid-feedback d-block")
-  end
-
-  def skip_link(target, text)
-    content_tag :div, class: "container-fluid skip-link text-bg-success p-2" do
-      link_to text, "##{target}", class: "text-reset", tabindex: 0
-    end
   end
 
   def translate_with_locale_wrapper(key, **options)
