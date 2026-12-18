@@ -34,7 +34,7 @@ class Components::ActorCard < Components::ModelCard
   def title
     div class: "card-title" do
       icon = f3di_icon_for(@actor.extensions&.dig("f3di:concreteType"))
-      icon ? Icon(icon: icon) : span { "⁂" }
+      icon ? Icon(icon: icon) : span(class: "text-success") { "⁂" }
       whitespace
       span { sanitize(@actor.name) }
     end
