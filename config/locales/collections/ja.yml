@@ -21,10 +21,8 @@ ja:
       new: 新作コレクション
     index:
       skip_collections: コレクションのリストをスキップ
+      unassigned_html:
     show:
       edit: コレクションを編集する
-    unassigned:
-      caption: コレクションにないすべてのモデル
-      name: 未指定
     update:
       success: コレクションの詳細を保存された

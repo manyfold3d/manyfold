@@ -21,10 +21,8 @@ lt:
       new:
     index:
       skip_collections:
+      unassigned_html:
     show:
       edit:
-    unassigned:
-      caption:
-      name:
     update:
       success:

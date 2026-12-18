@@ -521,7 +521,6 @@ zh-CN:
       models_button:
         label: 显示 %{name} 中的模型
         remote_label: 在 %{name} 中显示本地模型
-      no_preview: 预览不可用
     column_header:
       current_sort:
       sort_by: 排序方式

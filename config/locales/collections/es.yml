@@ -21,10 +21,8 @@ es:
       new: Nueva colección
     index:
       skip_collections: Saltar lista de colección
+      unassigned_html:
     show:
       edit: Editar colección
-    unassigned:
-      caption: Todos los modelos sin una colección asignada.
-      name: Sin asignar
     update:
       success: Detalles de la colección guardados.

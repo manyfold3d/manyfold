@@ -521,7 +521,6 @@ pt:
       models_button:
         label:
         remote_label:
-      no_preview:
     column_header:
       current_sort:
       sort_by:

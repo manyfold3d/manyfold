@@ -15,7 +15,6 @@
       </div>
     </div>
     <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 mb-4">
-      <%= render "unassigned" if @unassigned_count > 0 && (@pagy.page == 1) && !(@filter.filtering_by?(:collection) || @filter.filtering_by?(:creator)) %>
       <%= render_component_collection Components::CollectionCard, :collection, @collections %>
     </div>
     <%= Paginator(pagy: @pagy) %>
@@ -23,7 +22,12 @@
 <% end %>
 
 <% content_for :actions do %>
-  <%= link_to t("collections.general.new"), new_collection_path, class: "btn btn-primary" if policy(:collection).new? %>
+  <p>
+    <%= t ".unassigned_html", count: @unassigned_count, url: models_path(collection: "") %>
+  </p>
+  <p>
+    <%= link_to t("collections.general.new"), new_collection_path, class: "btn btn-primary" if policy(:collection).new? %>
+  </p>
 <% end %>
 
 <% content_for :sidebar do %>

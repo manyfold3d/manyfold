@@ -21,10 +21,8 @@ nl:
       new: Nieuwe Collectie
     index:
       skip_collections: Collectielijst overslaan
+      unassigned_html:
     show:
       edit: Collectie Bewerken
-    unassigned:
-      caption: Alle modellen die niet in een collectie zitten.
-      name: Niet toegewezen
     update:
       success: Collectiedetails opgeslagen.

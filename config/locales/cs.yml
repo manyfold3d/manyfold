@@ -521,7 +521,6 @@ cs:
       models_button:
         label: Zobrazit modely v %{name}
         remote_label:
-      no_preview: Není k dispozici žádný náhled
     column_header:
       current_sort:
       sort_by:

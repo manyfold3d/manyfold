@@ -21,10 +21,8 @@ pl:
       new: Nowa Kolekcja
     index:
       skip_collections: Pomiń listę kolekcji
+      unassigned_html:
     show:
       edit: Edytuj Kolekcję
-    unassigned:
-      caption: Wszystkie modele spoza kolekcji.
-      name: Nieprzypisany
     update:
       success: Szczegóły kolekcji zostały zapisane.

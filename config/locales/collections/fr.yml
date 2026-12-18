@@ -21,10 +21,8 @@ fr:
       new: Nouvelle collection
     index:
       skip_collections: Sauter la liste de collections
+      unassigned_html:
     show:
       edit: Modifier la collection
-    unassigned:
-      caption: Tous les modèles ne faisant pas partie d'une collection.
-      name: Non attribué
     update:
       success: Détails de la collection sauvegardés.

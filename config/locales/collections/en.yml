@@ -21,10 +21,8 @@ en:
       new: New Collection
     index:
       skip_collections: Skip collection list
+      unassigned_html: "<a href='%{url}'>%{count} models</a> are not in a collection."
     show:
       edit: Edit Collection
-    unassigned:
-      caption: All the models not in a collection.
-      name: Unassigned
     update:
       success: Collection details saved.

@@ -521,7 +521,6 @@ ja:
       models_button:
         label: "%{name}]のモデルを表示"
         remote_label:
-      no_preview: プレビュー不可
     column_header:
       current_sort:
       sort_by:

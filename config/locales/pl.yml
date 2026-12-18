@@ -521,7 +521,6 @@ pl:
       models_button:
         label: Pokaż modele w %{name}
         remote_label: Pokaż lokalne modele w %{name}
-      no_preview: Podgląd jest niedostępny
     column_header:
       current_sort:
       sort_by:

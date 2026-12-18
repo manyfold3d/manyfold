@@ -21,10 +21,8 @@ cs:
       new: Nová kolekce
     index:
       skip_collections: Přeskočit seznam kolekcí
+      unassigned_html:
     show:
       edit: Upravit kolekci
-    unassigned:
-      caption: Všechny modely mimo kolekci.
-      name: Nepřiřazeno
     update:
       success: Detaily kolekce uloženy.

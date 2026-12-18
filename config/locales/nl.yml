@@ -521,7 +521,6 @@ nl:
       models_button:
         label: Toon modellen in %{name}
         remote_label:
-      no_preview: Geen voorbeeld beschikbaar
     column_header:
       current_sort:
       sort_by:

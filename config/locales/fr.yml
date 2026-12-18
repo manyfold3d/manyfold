@@ -523,7 +523,6 @@ fr:
       models_button:
         label: Voir les modèles dans %{name}
         remote_label: Afficher les modèles locaux de %{name}
-      no_preview: pas d'aperçu disponible
     column_header:
       current_sort: Activer le tri
       sort_by: Trier par

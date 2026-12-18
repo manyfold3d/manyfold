@@ -521,7 +521,6 @@ en:
       models_button:
         label: Show models in %{name}
         remote_label: Show local models in %{name}
-      no_preview: No preview availiable
     column_header:
       current_sort: Active sort
       sort_by: Sort by
