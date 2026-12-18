@@ -8,7 +8,7 @@
     <%= SkipLink target: "sidebar", text: t(".skip_creators") %>
     <div class="row">
       <div class="col">
-        <%= pagination %>
+        <%= Paginator(pagy: @pagy) %>
       </div>
       <div class="col col-auto">
         <%= SortMenu(filter: @filter) %>
@@ -18,7 +18,7 @@
       <%= render "unassigned" if @unassigned_count > 0 && (@pagy.page == 1) %>
       <%= render @creators %>
     </div>
-    <%= pagination %>
+    <%= Paginator(pagy: @pagy) %>
   </div>
 <% end %>
 

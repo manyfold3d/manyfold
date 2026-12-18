@@ -1140,9 +1140,9 @@ en:
       one: item
       other: items
     limit_tag_js: Show %{limit_input} %{item_name} per page
-    next: Next ›
+    next: "⇨"
     p11n: OneOther
-    previous: "‹ Prev"
+    previous: "⇦"
   print_hosts:
     create:
       success: Printer created successfully
