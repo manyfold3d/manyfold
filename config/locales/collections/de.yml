@@ -1,18 +1,6 @@
 ---
 de:
   collections:
-    collection:
-      collections_button:
-        label: Untersammlungen in %{name} anzeigen
-        remote_label: Lokale Untersammlungen in %{name} anzeigen
-      delete_button:
-        label: Sammlung %{name} löschen
-      edit_button:
-        label: Sammlung %{name} bearbeiten
-      models_button:
-        label: Modelle in %{name} anzeigen
-        remote_label: Lokale Modelle in %{name} anzeigen
-      no_preview: keine Vorschau verfügbar
     create:
       success: Neue Kollektionsdetails gespeichert.
     destroy:

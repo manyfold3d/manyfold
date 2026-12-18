@@ -512,6 +512,18 @@ fr:
   components:
     actor_card:
       non_manyfold_account: Il ne s'agit pas d'un compte Manyfold ; vous pouvez le suivre, mais il ne se passera probablement rien d'intéressant, du moins pour l'instant.
+    collection_card:
+      collections_button:
+        label: Montrer les sous-collections dans %{name}
+        remote_label:
+      delete_button:
+        label: Supprimer la collection %{name}
+      edit_button:
+        label: Modifier la collection %{name}
+      models_button:
+        label: Voir les modèles dans %{name}
+        remote_label: Afficher les modèles locaux de %{name}
+      no_preview: pas d'aperçu disponible
     column_header:
       current_sort: Activer le tri
       sort_by: Trier par

@@ -510,6 +510,18 @@ lt:
   components:
     actor_card:
       non_manyfold_account:
+    collection_card:
+      collections_button:
+        label:
+        remote_label:
+      delete_button:
+        label:
+      edit_button:
+        label:
+      models_button:
+        label:
+        remote_label:
+      no_preview:
     column_header:
       current_sort:
       sort_by:

@@ -1,18 +1,6 @@
 ---
 es:
   collections:
-    collection:
-      collections_button:
-        label: Mostrar subcolecciones en %{name}
-        remote_label: Mostrar subcolecciones locales en %{name}
-      delete_button:
-        label: Borrar colección %{name}
-      edit_button:
-        label: Editar colección %{name}
-      models_button:
-        label: Mostrar modelos en %{name}
-        remote_label: Mostrar modelos locales en %{name}
-      no_preview: Vista previa no disponible
     create:
       success: Detalles de la nueva colección guardados.
     destroy:
