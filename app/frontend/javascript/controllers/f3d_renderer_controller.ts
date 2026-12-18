@@ -2,7 +2,7 @@ import { Controller } from '@hotwired/stimulus'
 import f3d from 'f3d'
 
 // Connects to data-controller="f3d-renderer"
-export default class extends Controller {
+export default class extends Controller<HTMLCanvasElement> {
   engine: any
   progressBar: HTMLDivElement | null
   progressLabel: HTMLSpanElement | null

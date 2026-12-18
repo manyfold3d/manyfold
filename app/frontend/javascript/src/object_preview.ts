@@ -11,7 +11,7 @@ export class ObjectPreview {
   loading: boolean = false
   worker: Worker
 
-  constructor (canvas) {
+  constructor (canvas: HTMLCanvasElement) {
     this.canvas = canvas
     this.progressBar = this.canvas.parentElement?.getElementsByClassName('progress-bar')[0] as HTMLDivElement
     this.progressLabel = this.canvas.parentElement?.getElementsByClassName('progress-label')[0] as HTMLSpanElement
