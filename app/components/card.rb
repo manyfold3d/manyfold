@@ -31,7 +31,7 @@ class Components::Card < Components::Base
               Icon(icon: "arrows-expand", label: t("general.expand"))
             end
           end
-          send(:"h#{@heading_level}") { @title }
+          send(:"h#{@heading_level}") { @title.try(:call) || @title }
           if @collapse.present?
             a(
               href: nil,
