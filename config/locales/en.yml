@@ -809,7 +809,7 @@ en:
       unfollowed: Unfollowed %{actor}
   general:
     access: Access
-    copy_fediverse_handle: Copy Fediverse handle to clipboard
+    copy_fediverse_handle: Copy Fediverse handle %{handle} to clipboard
     delete: Delete
     download: Download
     edit: Edit
