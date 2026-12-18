@@ -35,8 +35,6 @@ de:
     general:
       edit: Bearbeite den Ersteller
       new: Neuer Ersteller
-    get_creator:
-      unknown: Unbekannt
     index:
       skip_creators: Erstellerliste überspringen
     show:

@@ -31,8 +31,6 @@ en:
     general:
       edit: Edit Collection
       new: New Collection
-    get_collection:
-      unknown: Unknown
     index:
       skip_collections: Skip collection list
     show:

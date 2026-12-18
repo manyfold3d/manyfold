@@ -35,8 +35,6 @@ pl:
     general:
       edit: Edytuj Twórcę
       new: Nowy Twórca
-    get_creator:
-      unknown: Nieznany
     index:
       skip_creators: Pomiń listę twórców
     show:

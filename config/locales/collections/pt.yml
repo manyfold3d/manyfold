@@ -31,8 +31,6 @@ pt:
     general:
       edit:
       new:
-    get_collection:
-      unknown:
     index:
       skip_collections:
     show:

@@ -35,8 +35,6 @@ fr:
     general:
       edit: Modifier le créateur
       new: Nouveau créateur
-    get_creator:
-      unknown: Inconnu
     index:
       skip_creators: Sauter la liste des créateurs
     show:

@@ -31,8 +31,6 @@ zh-CN:
     general:
       edit: 编辑合集
       new: 新合集
-    get_collection:
-      unknown: 未知
     index:
       skip_collections: 跳过合集清单
     show:

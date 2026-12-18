@@ -31,8 +31,6 @@ cs:
     general:
       edit: Upravit kolekci
       new: Nová kolekce
-    get_collection:
-      unknown: Neznámé
     index:
       skip_collections: Přeskočit seznam kolekcí
     show:
