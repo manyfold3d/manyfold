@@ -9,11 +9,15 @@ class Components::ActorCard < Components::ModelCard
   end
 
   def view_template
-    div class: "col col-3 mb-4" do
-      div class: "card preview-card" do
-        PreviewFrame(object: @actor)
-        div(class: "card-body") { info_row }
-        actions
+    div class: "col mb-3" do
+      Card(
+        variant: nil,
+        class_name: "h-100",
+        footer: -> { actions },
+        header: -> { PreviewFrame(object: @actor) },
+        title: -> { title }
+      ) do
+        info_row
       end
     end
   end
@@ -41,20 +45,18 @@ class Components::ActorCard < Components::ModelCard
   end
 
   def actions
-    div class: "card-footer" do
-      div class: "row" do
-        div class: "col" do
-          FollowButton(follower: current_user, target: @actor)
-          if !@actor.local? && @actor.extensions&.dig("f3di:concreteType").nil?
-            span class: "text-warning ms-2" do
-              Icon(icon: "exclamation-triangle-fill", label: translate("components.actor_card.non_manyfold_account"))
-              t("components.actor_card.non_manyfold_account")
-            end
+    div class: "row" do
+      div class: "col" do
+        FollowButton(follower: current_user, target: @actor)
+        if !@actor.local? && @actor.extensions&.dig("f3di:concreteType").nil?
+          span class: "text-warning ms-2" do
+            Icon(icon: "exclamation-triangle-fill", label: translate("components.actor_card.non_manyfold_account"))
+            t("components.actor_card.non_manyfold_account")
           end
         end
-        div class: "col col-auto" do
-          open_button
-        end
+      end
+      div class: "col col-auto" do
+        open_button
       end
     end
   end
