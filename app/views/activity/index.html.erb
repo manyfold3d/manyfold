@@ -6,7 +6,7 @@
   </div>
 </div>
 
-<%= pagination %>
+<%= Paginator(pagy: @pagy) %>
 
 <table class="table table-striped mt-3">
   <tr>
@@ -25,4 +25,4 @@
   <% end %>
 </table>
 
-<%= pagination %>
+<%= Paginator(pagy: @pagy) %>
