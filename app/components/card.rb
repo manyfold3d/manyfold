@@ -6,10 +6,11 @@ class Components::Card < Components::Base
 
   register_value_helper :policy_scope
 
-  def initialize(title: nil, variant: :secondary, footer: nil, heading_level: 2, id: nil, skip_link: nil, data: nil, collapse: nil, class_name: nil)
+  def initialize(title: nil, variant: :secondary, footer: nil, header: nil, heading_level: 2, id: nil, skip_link: nil, data: nil, collapse: nil, class_name: nil)
     @title = title
     @variant = variant
     @footer = footer
+    @header = header
     @heading_level = heading_level
     @id = id || "card-#{SecureRandom.hex(4)}"
     @skip_link = skip_link
@@ -19,7 +20,8 @@ class Components::Card < Components::Base
   end
 
   def view_template
-    div id: @id, class: class_names("card", "card-component", "border-#{@variant}", "mb-4", @class_name, {"skip-link-container": @skip_link.present?}), data: @data do
+    div id: @id, class: class_names("card", "card-component", "mb-3", @class_name, {"border-#{@variant}": @variant.present?, "skip-link-container": @skip_link.present?}), data: @data do
+      @header&.call
       if @title.present?
         div(class: "card-header bg-#{@variant} text-bg-#{@variant}") do
           if @collapse.present?
@@ -27,7 +29,7 @@ class Components::Card < Components::Base
               Icon(icon: "arrows-expand", label: t("general.expand"))
             end
           end
-          send(:"h#{@heading_level}") { @title }
+          send(:"h#{@heading_level}") { @title.try(:call) || @title }
           if @collapse.present?
             a(
               href: nil,

@@ -8,7 +8,7 @@
 
   <h3><%= t(".results") %></h3>
   <% if @actors&.any? %>
-    <div class="row">
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4">
       <% @actors.each do |actor| %>
         <%= ActorCard actor: actor %>
       <% end %>
@@ -24,7 +24,7 @@
 <% if @recommended&.any? %>
 
   <h3><%= t(".recommended") %></h3>
-  <div class="row">
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4">
     <% @recommended.each do |actor| %>
       <%= ActorCard actor: actor %>
     <% end %>
