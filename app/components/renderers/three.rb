@@ -19,7 +19,7 @@ module Components::Renderers
 
     def view_template
       url = model_model_file_path(@file.model, @file, format: @file.extension, derivative: :render) if @file.has_render?
-      div class: "card border-0", data: {turbo_permanent: true} do
+      div class: "card border-0 h-100 w-100", data: {turbo_permanent: true} do
         if url
           div class: "card-img-top card-img-top-background", style: "background-image: url(#{url})"
           img src: url, class: "card-img-top image-preview", alt: @file.name
@@ -46,7 +46,7 @@ module Components::Renderers
           div class: "progress-bar bg-info progress-bar-animated progress-bar-striped", role: "progressbar", style: "width: 0%; height: 100%",
             aria_label: "Loading progress", aria_valuenow: "0", aria_valuemin: "0", aria_valuemax: "100"
           span class: "progress-label position-absolute top-50 start-50 translate-middle", role: "button" do
-            Icon icon: "badge-3d-fill"
+            Icon icon: "badge-3d-fill", label: "3D", role: "presentation"
             whitespace
             span { t("renderer.load") }
             whitespace
