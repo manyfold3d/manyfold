@@ -56,9 +56,7 @@ class Components::PreviewFrame < Components::Base
         alt: @file.name
       )
     elsif (handler = FileHandlers.handlers_for(environment: :preview_frame, mime_type: @file.mime_type)&.first)
-      div class: "card-img-top" do
-        render handler.component.new(file: @file, derivative: "preview")
-      end
+      render handler.component.new(file: @file, derivative: "preview")
     elsif @file.has_render?
       ContainedImageWithBackdrop(
         src: model_model_file_path(@file.model, @file, format: @file.extension, derivative: "render"),
