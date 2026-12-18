@@ -1705,21 +1705,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@uppy/core@npm:^6.3.1, @uppy/core@npm:^6.3.2":
-  version: 6.3.2
-  resolution: "@uppy/core@npm:6.3.2"
+"@uppy/core@npm:^6.4.0":
+  version: 6.4.0
+  resolution: "@uppy/core@npm:6.4.0"
   dependencies:
     "@transloadit/prettier-bytes": "npm:^2.0.0"
     classnames: "npm:^2.5.1"
     lodash: "npm:^4.18.1"
     mime-match: "npm:^1.0.2"
-    namespace-emitter: "npm:^2.0.1"
-    nanoid: "npm:^6.0.1"
+    nanoid: "npm:^6.0.2"
     p-queue: "npm:^9.3.3"
     p-retry: "npm:^8.0.0"
     preact: "npm:^10.29.2"
     type-fest: "npm:^5.10.0"
-  checksum: 10/b48cd08c2a4051afcb0278ae2c711cd66f6a7dba7d30456f5b10adff2b54d5681dbf2837946eb2784f4916fd95d653212592314ccd8a5522bb991e0c0e1f27e7
+  checksum: 10/4334a6fd3ae24b5d05b5301aeae271731adbf49d9d31cce7e82827983c34b66fc21d8944e8eb2efe30abf4545306d4c4bc8f42f942003f92fc3c5c4d62286b25
   languageName: node
   linkType: hard
 
@@ -1751,34 +1750,32 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@uppy/locales@npm:^5.3.2":
-  version: 5.3.2
-  resolution: "@uppy/locales@npm:5.3.2"
+"@uppy/locales@npm:^5.3.3":
+  version: 5.3.3
+  resolution: "@uppy/locales@npm:5.3.3"
   dependencies:
-    "@uppy/core": "npm:^6.3.1"
-  checksum: 10/a3da4017fa68090ca7d07b926419306b9033b108f8b7aff538982b950b33a8a6bb105b7fbbfeeff3da6f7c39a8e5503e252be13da4f98ce218d4faa447a335ea
+    "@uppy/core": "npm:^6.4.0"
+  checksum: 10/e8dfac3e6a017ba9bba84d77107d7b2b8464e1a81e3f238d8297244d7134a818cb5553c7d8c7abb67c6231370cede76b160fee0eac90e50ed2cc0f9258ae2ea2
   languageName: node
   linkType: hard
 
 "@uppy/thumbnail-generator@npm:^6.0.1":
-  version: 6.0.2
-  resolution: "@uppy/thumbnail-generator@npm:6.0.2"
-  dependencies:
-    exifr: "npm:^7.1.3"
+  version: 6.0.3
+  resolution: "@uppy/thumbnail-generator@npm:6.0.3"
   peerDependencies:
-    "@uppy/core": ^6.3.2
-  checksum: 10/aaad04b616fb3abc74868c1b2251af6946a90708746edf0f20550724e1f8e9bf63e369c08a138a1d4232a6b4958f1a5a2dad24d84b45e6d400a6e83fc2022611
+    "@uppy/core": ^6.4.0
+  checksum: 10/1ac8830d84b443053f04b37b67105373a02d38404c2c6196a9550a41e9dc6c7b4096c69507da04ac278327e30e5811c65190f34684685bb775776645d4d96634
   languageName: node
   linkType: hard
 
-"@uppy/tus@npm:^6.0.1":
-  version: 6.0.1
-  resolution: "@uppy/tus@npm:6.0.1"
+"@uppy/tus@npm:^6.0.2":
+  version: 6.0.2
+  resolution: "@uppy/tus@npm:6.0.2"
   dependencies:
     tus-js-client: "npm:^4.3.1"
   peerDependencies:
-    "@uppy/core": ^6.3.1
-  checksum: 10/0ee23114a7f23bec838d6efc9c05d6183d97428209b223552f09b63ea386f5e96afe691ba908f85471f05e7926d233e1c062eca43b56feee682dec2867c62cbd
+    "@uppy/core": ^6.4.0
+  checksum: 10/79e3a27a8122cdc81af0b524ba9e8b8245c2be8c5cf7102de467f43bfd60cae9823ff6fc71ac7b1869636b5aa018cbe1fb3607732016255c0bb8b8d2edc4d4bb
   languageName: node
   linkType: hard
 
@@ -2897,13 +2894,6 @@ __metadata:
   version: 5.0.4
   resolution: "eventemitter3@npm:5.0.4"
   checksum: 10/54f5c8c543650d65f92d03dbef1bb73a682a920490c44699ad8f863a6b19bbca42fb7409aa09ca09cb98a44149d9a7bc1dffd55ca88a740bd928c7be0ad666a0
-  languageName: node
-  linkType: hard
-
-"exifr@npm:^7.1.3":
-  version: 7.1.3
-  resolution: "exifr@npm:7.1.3"
-  checksum: 10/c2f35d7aa317e7957f1a6aec035fd95beb6880547850234528b972c3449d16abc905a837a89390c9b681355dd24ca825043b14a648e3c6ade13c2c7a29ffbbf4
   languageName: node
   linkType: hard
 
@@ -4111,11 +4101,11 @@ __metadata:
     "@types/three": "npm:^0.187.0"
     "@types/webpack-env": "npm:^1.18.8"
     "@types/webxr": "npm:^0.5.24"
-    "@uppy/core": "npm:^6.3.2"
+    "@uppy/core": "npm:^6.4.0"
     "@uppy/dashboard": "npm:^6.0.3"
     "@uppy/form": "npm:^6.0.0"
-    "@uppy/locales": "npm:^5.3.2"
-    "@uppy/tus": "npm:^6.0.1"
+    "@uppy/locales": "npm:^5.3.3"
+    "@uppy/tus": "npm:^6.0.2"
     altcha: "npm:^3.9.0"
     bootstrap: "npm:^5.3.9"
     bootstrap-icons: "npm:^1.13.2"
@@ -4306,13 +4296,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"namespace-emitter@npm:^2.0.1":
-  version: 2.0.1
-  resolution: "namespace-emitter@npm:2.0.1"
-  checksum: 10/996ba4c82a659ca523365e22ffa017a0156439384a3d0f1b8527a4ab6487277be7de6447474b7f77146ef931e8f6829be087352dfdbd586d4b7d0dd905953a18
-  languageName: node
-  linkType: hard
-
 "nanoid@npm:^3.3.20":
   version: 3.3.20
   resolution: "nanoid@npm:3.3.20"
@@ -4322,12 +4305,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"nanoid@npm:^6.0.1":
-  version: 6.0.1
-  resolution: "nanoid@npm:6.0.1"
+"nanoid@npm:^6.0.1, nanoid@npm:^6.0.2":
+  version: 6.0.2
+  resolution: "nanoid@npm:6.0.2"
   bin:
     nanoid: bin/nanoid.js
-  checksum: 10/e49582351f6fff22c275a58504950e923b74c611fc1eac9589a98e89506270d2d1e3b61ed6429df6e7529e54ff71d9f0c5fbb1c540aaee81ae33a523e88ca668
+  checksum: 10/c555e99171c0988195d71ba22a7acd96f18c767b4a1db5c2a3d75ebf9c302a269fcda3c22e2d6022f3e5a345dcf7188a36f88c6d5fffc2828c68a1b7f9996daf
   languageName: node
   linkType: hard
 
