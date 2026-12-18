@@ -35,8 +35,6 @@ lt:
     general:
       edit:
       new:
-    get_creator:
-      unknown:
     index:
       skip_creators:
     show:

@@ -35,8 +35,6 @@ ja:
     general:
       edit: クリエイターを編集する
       new: 新作クリエイター
-    get_creator:
-      unknown: 不明
     index:
       skip_creators: クリエイターリストをスキップ
     show:

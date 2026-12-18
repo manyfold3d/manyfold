@@ -31,8 +31,6 @@ es:
     general:
       edit: Editar colección
       new: Nueva colección
-    get_collection:
-      unknown: Desconocido
     index:
       skip_collections: Saltar lista de colección
     show:

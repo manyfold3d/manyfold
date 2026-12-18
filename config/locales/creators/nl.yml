@@ -35,8 +35,6 @@ nl:
     general:
       edit: Maker Bewerken
       new: Nieuwe Maker
-    get_creator:
-      unknown: Onbekend
     index:
       skip_creators: Makerslijst overslaan
     show:

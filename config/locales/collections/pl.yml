@@ -31,8 +31,6 @@ pl:
     general:
       edit: Edytuj Kolekcję
       new: Nowa Kolekcja
-    get_collection:
-      unknown: Nieznany
     index:
       skip_collections: Pomiń listę kolekcji
     show:

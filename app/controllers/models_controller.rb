@@ -266,7 +266,6 @@ class ModelsController < ApplicationController
   def get_model
     @model = @linkable = policy_scope(Model).find_param(params[:id])
     authorize @model
-    @title = @model.name
   end
 
   def get_creators_and_collections

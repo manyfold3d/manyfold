@@ -35,8 +35,6 @@ cs:
     general:
       edit: Upravit autora
       new: Nový autor
-    get_creator:
-      unknown: Neznámý
     index:
       skip_creators: Přeskočit seznam autorů
     show:

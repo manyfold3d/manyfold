@@ -31,8 +31,6 @@ ja:
     general:
       edit: コレクションを編集する
       new: 新作コレクション
-    get_collection:
-      unknown: 不明
     index:
       skip_collections: コレクションのリストをスキップ
     show:

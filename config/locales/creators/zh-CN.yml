@@ -35,8 +35,6 @@ zh-CN:
     general:
       edit: 编辑创建者
       new: 新建作者
-    get_creator:
-      unknown: 未知
     index:
       skip_creators: 跳过创建者列表
     show:

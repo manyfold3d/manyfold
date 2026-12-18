@@ -31,8 +31,6 @@ nl:
     general:
       edit: Collectie Bewerken
       new: Nieuwe Collectie
-    get_collection:
-      unknown: Onbekend
     index:
       skip_collections: Collectielijst overslaan
     show:
