@@ -73,8 +73,10 @@ export default class extends Controller<HTMLCanvasElement> {
         return
       }
 
+      const focused = this.progressBar?.parentElement === document.activeElement
       this.progressBar?.parentElement?.remove()
       this.element.tabIndex = 0
+      if (focused) this.element.focus()
       this.progressBar = null
       this.progressLabel = null
       canvas.style.backgroundColor = backgroundColor

@@ -113,8 +113,10 @@ export class ObjectPreview {
   }
 
   onLoad (): void {
+    const focused = this.progressBar?.parentElement === document.activeElement
     this.progressBar?.parentElement?.remove()
     this.canvas.tabIndex = 0
+    if (focused) this.canvas.focus()
     this.progressBar = null
     this.progressLabel = null
     this.captureMouse()
