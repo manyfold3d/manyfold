@@ -20,10 +20,8 @@ class Components::Card < Components::Base
   end
 
   def view_template
-    div id: @id, class: class_names("card", "card-component", "border-#{@variant}", "mb-4", @class_name, {"skip-link-container": @skip_link.present?}), data: @data do
-      if @header
-        @header.call
-      end
+    div id: @id, class: class_names("card", "card-component", "mb-3", @class_name, {"border-#{@variant}": @variant.present?, "skip-link-container": @skip_link.present?}), data: @data do
+      @header&.call
       if @title.present?
         div(class: "card-header bg-#{@variant} text-bg-#{@variant}") do
           if @collapse.present?
