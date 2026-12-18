@@ -4,7 +4,7 @@ class Components::Paginator < Components::Base
   end
 
   def view_template
-    raw @pagy&.series_nav(:bootstrap, classes: 'pagination pagination-sm')&.html_safe # rubocop:disable Rails/OutputSafety
+    raw @pagy&.series_nav(:bootstrap, classes: "pagination pagination-sm")&.html_safe # rubocop:disable Rails/OutputSafety
   end
 
   # i18n-tasks-use t('pagy.aria_label.nav')
