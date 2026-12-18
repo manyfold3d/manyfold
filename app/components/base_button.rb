@@ -22,7 +22,7 @@ class Components::BaseButton < Components::Base
   def view_template
     helper(@href, method: @method, class: "btn#{" btn-sm" if @small} btn-#{@variant}", rel: (@nofollow ? "nofollow" : nil), title: @help, aria: {label: @aria_label || (@icon_only ? @label : nil)}, data: {confirm: @confirm}.merge(@data), target: @target) do
       if @icon
-        Icon(icon: @icon, label: @help || @label)
+        Icon(icon: @icon, label: @help || @label, role: ("presentation" unless @icon_only))
         whitespace
       end
       span(class: @icon_only ? "visually-hidden" : nil) { @label }
