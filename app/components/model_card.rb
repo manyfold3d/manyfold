@@ -20,10 +20,14 @@ class Components::ModelCard < Components::Base
   def view_template
     div class: "col mb-3" do
       turbo_stream_from @model
-      div class: "card preview-card" do
-        PreviewFrame(object: @model)
-        div(class: "card-body") { info_row }
-        div(class: "card-footer") { actions }
+      Card(
+        variant: nil,
+        class_name: "h-100",
+        footer: -> { actions },
+        header: -> { PreviewFrame(object: @model) },
+        title: -> { title }
+      ) do
+        info_row
       end
     end
   end
@@ -31,14 +35,12 @@ class Components::ModelCard < Components::Base
   private
 
   def title
-    div class: "card-title" do
-      @editable ? EditableSpan(fieldname: "model[name]", path: model_path(@model), text: @model.name) : span { @model.name }
-      if @model.sensitive
-        whitespace
-        Icon(icon: "explicit", label: Model.human_attribute_name(:sensitive))
-      end
+    AccessIndicator(object: @model)
+    whitespace
+    @editable ? EditableSpan(fieldname: "model[name]", path: model_path(@model), text: @model.name) : span { @model.name }
+    if @model.sensitive
       whitespace
-      AccessIndicator(object: @model)
+      Icon(icon: "explicit", label: Model.human_attribute_name(:sensitive))
     end
   end
 
@@ -88,24 +90,18 @@ class Components::ModelCard < Components::Base
   end
 
   def caption
-    if (summary = @model.try(:caption) || @actor.extensions&.dig("summary"))
-      span class: "card-subtitle text-muted" do
+    summary = @model.try(:caption) || @actor.extensions&.dig("summary")
+    if summary.present?
+      p class: "text-muted" do
         sanitize summary.split("</p>", 2).first
       end
     end
   end
 
   def info_row
-    div class: "row" do
-      div class: "col" do
-        title
-        caption
-      end
-      div class: "col-auto" do
-        small do
-          credits
-        end
-      end
+    small do
+      caption
+      credits
     end
   end
 
