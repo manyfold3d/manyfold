@@ -253,7 +253,6 @@ class ModelFilesController < ApplicationController
     else
       authorize @file
     end
-    @title = @file.name
   rescue ActiveSupport::MessageVerifier::InvalidSignature
     raise ActiveRecord::RecordNotFound
   end

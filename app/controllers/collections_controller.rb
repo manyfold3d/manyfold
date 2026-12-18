@@ -58,7 +58,6 @@ class CollectionsController < ApplicationController
   def new
     authorize Collection
     @collection = Collection.new
-    @title = t("collections.general.new")
     flash.keep(:return_after_new)
   end
 
@@ -129,11 +128,9 @@ class CollectionsController < ApplicationController
     if params[:id] == "0"
       @collection = nil
       authorize Collection
-      @title = t(".unknown")
     else
       @collection = @linkable = policy_scope(Collection).find_param(params[:id])
       authorize @collection
-      @title = @collection.name
     end
   end
 
