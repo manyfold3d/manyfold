@@ -74,6 +74,7 @@ export default class extends Controller {
       }
 
       this.progressBar?.parentElement?.remove()
+      this.element.tabIndex = 0
       this.progressBar = null
       this.progressLabel = null
       canvas.style.backgroundColor = backgroundColor

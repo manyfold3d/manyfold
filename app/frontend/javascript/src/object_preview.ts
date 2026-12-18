@@ -114,6 +114,7 @@ export class ObjectPreview {
 
   onLoad (): void {
     this.progressBar?.parentElement?.remove()
+    this.canvas.tabIndex = 0
     this.progressBar = null
     this.progressLabel = null
     this.captureMouse()
