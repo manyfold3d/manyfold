@@ -12,8 +12,7 @@ class Components::BurgerMenu < Components::Base
     classes = %w[btn btn-secondary]
     classes << "btn-sm" if @small
     div id: @id, data: @data, class: ("dropup" if @direction == :up) do
-      a id: @id + "-anchor",
-        href: "#",
+      button id: @id + "-button",
         data: {
           bs_toggle: "dropdown"
         },
@@ -29,7 +28,7 @@ class Components::BurgerMenu < Components::Base
       ul class: "dropdown-menu dropdown-menu-end",
         id: "#{@id}-menu",
         role: "menu",
-        aria: {labelledby: @id + "-anchor"} do
+        aria: {labelledby: @id + "-button"} do
         yield
       end
     end
