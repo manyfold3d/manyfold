@@ -11,17 +11,19 @@ div.card-body.with-background {
 		1px -1px $card-bg;
 }
 
-img.avatar {
+img.avatar, svg.avatar {
 	width: 4rem;
+	height: 4rem;
 	object-fit: cover;
-	aspect-ratio: 1;
 	clip-path: circle();
 
 	&.avatar-sm {
 		width: 2rem;
+		height: 2rem;
 	}
 
 	&.avatar-lg {
 		width: 6rem;
+		height: 6rem;
 	}
 }
