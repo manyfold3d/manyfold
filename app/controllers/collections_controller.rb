@@ -48,6 +48,7 @@ class CollectionsController < ApplicationController
         @models = @filter.models(@models) if @filter.any?
         prepare_model_list
         @additional_filters = {collection: @collection}
+        @collections = policy_scope(@collection.collections)
         render layout: "card_list_page"
       end
       format.oembed { render json: OEmbed::CollectionSerializer.new(@collection, helpers.oembed_params).serialize }

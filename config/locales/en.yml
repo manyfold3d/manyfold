@@ -510,6 +510,17 @@ en:
   components:
     actor_card:
       non_manyfold_account: This is not a Manyfold account; you can follow it, but probably nothing interesting will happen, at least for now.
+    collection_card:
+      collections_button:
+        label: Show sub-collections in %{name}
+        remote_label: Show local sub-collections in %{name}
+      delete_button:
+        label: Delete collection %{name}
+      edit_button:
+        label: Edit collection %{name}
+      models_button:
+        label: Show models in %{name}
+        remote_label: Show local models in %{name}
     column_header:
       current_sort: Active sort
       sort_by: Sort by

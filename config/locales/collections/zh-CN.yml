@@ -1,18 +1,6 @@
 ---
 zh-CN:
   collections:
-    collection:
-      collections_button:
-        label: 显示 %{name} 中的子集
-        remote_label: 在 %{name} 中显示本地模型
-      delete_button:
-        label: 删除合集 %{name}
-      edit_button:
-        label: 编辑合集 %{name}
-      models_button:
-        label: 显示 %{name} 中的模型
-        remote_label: 在 %{name} 中显示本地模型
-      no_preview: 预览不可用
     create:
       success: 保存成功。
     destroy:
@@ -33,10 +21,8 @@ zh-CN:
       new: 新合集
     index:
       skip_collections: 跳过合集清单
+      unassigned_html:
     show:
       edit: 编辑合集
-    unassigned:
-      caption: 所有不在合集中的模型。
-      name: 未分配
     update:
       success: 保存成功。

@@ -1,18 +1,6 @@
 ---
 en:
   collections:
-    collection:
-      collections_button:
-        label: Show sub-collections in %{name}
-        remote_label: Show local sub-collections in %{name}
-      delete_button:
-        label: Delete collection %{name}
-      edit_button:
-        label: Edit collection %{name}
-      models_button:
-        label: Show models in %{name}
-        remote_label: Show local models in %{name}
-      no_preview: No preview availiable
     create:
       success: New collection details saved.
     destroy:
@@ -33,10 +21,8 @@ en:
       new: New Collection
     index:
       skip_collections: Skip collection list
+      unassigned_html: "<a href='%{url}'>%{count} models</a> are not in a collection."
     show:
       edit: Edit Collection
-    unassigned:
-      caption: All the models not in a collection.
-      name: Unassigned
     update:
       success: Collection details saved.

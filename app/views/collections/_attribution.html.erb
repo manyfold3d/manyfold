@@ -24,7 +24,7 @@
     <% if collection.collection %>
       <li>
         <%= Icon icon: "collection", label: Collection.model_name.human %>
-        <%= link_to collection.collection.name, collection, @filter.to_params %><br>
+        <%= link_to collection.collection.name, collection.collection, @filter.to_params %><br>
       </li>
     <% end %>
   <% end %>

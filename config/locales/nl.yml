@@ -510,6 +510,17 @@ nl:
   components:
     actor_card:
       non_manyfold_account:
+    collection_card:
+      collections_button:
+        label: Toon subcollecties in %{name}
+        remote_label:
+      delete_button:
+        label:
+      edit_button:
+        label: Bewerk collectie %{name}
+      models_button:
+        label: Toon modellen in %{name}
+        remote_label:
     column_header:
       current_sort:
       sort_by:

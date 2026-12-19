@@ -510,6 +510,17 @@ zh-CN:
   components:
     actor_card:
       non_manyfold_account: 这不是一个 Manyfold 账户；你可以关注它，但目前可能不会发生什么有趣的事情。
+    collection_card:
+      collections_button:
+        label: 显示 %{name} 中的子集
+        remote_label: 在 %{name} 中显示本地模型
+      delete_button:
+        label: 删除合集 %{name}
+      edit_button:
+        label: 编辑合集 %{name}
+      models_button:
+        label: 显示 %{name} 中的模型
+        remote_label: 在 %{name} 中显示本地模型
     column_header:
       current_sort:
       sort_by: 排序方式

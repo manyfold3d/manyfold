@@ -1,18 +1,6 @@
 ---
 nl:
   collections:
-    collection:
-      collections_button:
-        label: Toon subcollecties in %{name}
-        remote_label:
-      delete_button:
-        label:
-      edit_button:
-        label: Bewerk collectie %{name}
-      models_button:
-        label: Toon modellen in %{name}
-        remote_label:
-      no_preview: Geen voorbeeld beschikbaar
     create:
       success: Nieuwe collectiedetails opgeslagen.
     destroy:
@@ -33,10 +21,8 @@ nl:
       new: Nieuwe Collectie
     index:
       skip_collections: Collectielijst overslaan
+      unassigned_html:
     show:
       edit: Collectie Bewerken
-    unassigned:
-      caption: Alle modellen die niet in een collectie zitten.
-      name: Niet toegewezen
     update:
       success: Collectiedetails opgeslagen.
