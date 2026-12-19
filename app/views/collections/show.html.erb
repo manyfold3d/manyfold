@@ -7,8 +7,9 @@
 
 <%= content_for :page_header do %>
   <%= PageTitle title: @collection.name, heading: false, breadcrumbs: {
-        Collection.model_name.human(count: 100) => collections_path
-      } %>
+        Collection.model_name.human(count: 100) => collections_path,
+        @collection.collection&.name => (collection_path(@collection.collection) if @collection.collection)
+      }.compact %>
 <% end %>
 
 <%= content_for :items do %>
