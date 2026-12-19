@@ -37,10 +37,8 @@ fr:
       new: Nouveau créateur
     index:
       skip_creators: Sauter la liste des créateurs
+      unassigned_html:
     show:
       edit: Modifier le profil du créateur
-    unassigned:
-      caption: Tous les modèles sans créateur connu.
-      name: Non attribué
     update:
       success: Détails du créateur sauvegardés.

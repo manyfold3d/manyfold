@@ -37,10 +37,8 @@ ja:
       new: 新作クリエイター
     index:
       skip_creators: クリエイターリストをスキップ
+      unassigned_html:
     show:
       edit: クリエイタープロフィールを編集
-    unassigned:
-      caption: クリエイターは不明の全てモデル。
-      name: 未指定
     update:
       success: クリエイターの詳細が保存されました。
