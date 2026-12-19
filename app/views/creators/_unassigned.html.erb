@@ -5,7 +5,7 @@
       <span class="card-subtitle mb-2 text-muted"><%= t(".caption") %></span>
     </div>
     <div class='card-footer'>
-      <%= link_to "#{@unassigned_count} #{Model.model_name.human count: @unassigned_count}", models_path(creator: ""), {class: "btn btn-primary"} %>
+      <%= link_to "#{@unassigned_count} #{Model.model_name.human count: @unassigned_count}", models_path(creator: "␀"), {class: "btn btn-primary"} %>
     </div>
   </div>
 </div>

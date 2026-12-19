@@ -23,7 +23,7 @@
 
 <% content_for :actions do %>
   <p>
-    <%= t ".unassigned_html", count: @unassigned_count, url: models_path(collection: "") %>
+    <%= t ".unassigned_html", count: @unassigned_count, url: models_path(collection: "␀") %>
   </p>
   <p>
     <%= link_to t("collections.general.new"), new_collection_path, class: "btn btn-primary" if policy(:collection).new? %>
