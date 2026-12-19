@@ -10,12 +10,21 @@
 		-1px -1px $card-bg,
 		1px -1px $card-bg;
 
-  .link-list-component {
-    @extend .p-2;
+	.link-list-component,
+  #fediverse-handle,
+  #creator-metadata
+  {
+    @extend .ps-1;
     @extend .bg-dark;
     @extend .rounded;
 
-    --bs-bg-opacity: 0.9;
+    --bs-bg-opacity: 0.8;
+  }
+
+  .link-list-component,
+  #creator-metadata
+  {
+    @extend .p-2;
   }
 
 }

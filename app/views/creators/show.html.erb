@@ -23,25 +23,24 @@
           <h2>
             <%= @creator.name %>
           </h2>
-          <% if SiteSettings.federation_enabled? %>
-            <p>
-              <% if @creator.local? %>
-                <small class="text-secondary">
-                  <%= CopyableText(text: @creator.fedipub_actor.at_address, label: t("general.copy_fediverse_handle", handle: @creator.fedipub_actor.at_address)) %>
-                </small>
-              <% end %>
-            </p>
+          <% if SiteSettings.federation_enabled? && @creator.local? %>
+            <div id="fediverse-handle" class="mb-3">
+                <%= CopyableText(text: @creator.fedipub_actor.at_address, label: t("general.copy_fediverse_handle", handle: @creator.fedipub_actor.at_address)) %>
+            </div>
           <% end %>
           <%= FollowButton(follower: current_user, target: @creator) %>
         <% end %>
       </div>
-      <div class="col">
-        <%= content_tag(:p, class: "lead") { @creator.caption } if @creator.caption %>
-        <% model_count = policy_scope(Model).where(creator: @creator).count %>
-        <p><%= "#{model_count} #{Model.model_name.human count: model_count}" %></p>
-        <%= content_tag(:p) { t("general.followers", count: @creator.followers.count) } if SiteSettings.social_enabled? %>
-        <p><%= AccessIndicator(object: @creator, text: true) %></p>
+      <div class="col col-auto">
+        <%= content_tag(:p, class: "lead") { @creator.caption } if @creator.caption.present? %>
+        <ul class="list-unstyled" id="creator-metadata">
+          <% model_count = policy_scope(Model).where(creator: @creator).count %>
+          <li><%= "#{model_count} #{Model.model_name.human count: model_count}" %></li>
+          <%= content_tag(:li) { t("general.followers", count: @creator.followers.count) } if SiteSettings.social_enabled? %>
+          <li><%= AccessIndicator(object: @creator, text: true) %></li>
+        <ul>
       </div>
+      <div class="col"></div>
       <div class="col col-auto">
         <%= LinkList links: @creator.links %>
       </div>
