@@ -23,9 +23,9 @@
       <% end %>
       <div class="col col-auto">
         <%= content_tag(:div, class: "text-center") do %>
-          <h2>
+          <h1 class="fs-2">
             <%= @collection.name %>
-          </h2>
+          </h1>
           <p>
             <% if @collection.remote? %>
               <small class="text-secondary"><%= link_to @collection.fedipub_actor.at_address, @collection.fedipub_actor.profile_url, target: "new" %></small>
