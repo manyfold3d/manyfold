@@ -55,6 +55,14 @@
       <% end %>
     <% end %>
   </div>
+  <% if @collections.any? %>
+    <h2><%= Collection.model_name.human count: 100 %></h2>
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 mb-4">
+      <%= render_component_collection Components::CollectionCard, :collection, @collections %>
+    </div>
+    <hr>
+    <h2><%= Model.model_name.human count: 100 %></h2>
+  <% end %>
 <% end %>
 
 <% content_for :actions do %>

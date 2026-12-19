@@ -44,6 +44,7 @@ class CreatorsController < ApplicationController
         @models = @filter.models(@models) if @filter.any?
         prepare_model_list
         @additional_filters = {creator: @creator}
+        @collections = policy_scope(@creator.collections)
         render layout: "card_list_page"
       end
       format.oembed { render json: OEmbed::CreatorSerializer.new(@creator, helpers.oembed_params).serialize }
