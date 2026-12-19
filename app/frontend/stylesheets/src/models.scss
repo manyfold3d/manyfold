@@ -13,11 +13,22 @@ div.form-control.tag-container {
   padding: 0;
 }
 
-.action-card .card-text {
-  display: flex;
-  flex-direction: column;
-  row-gap: 1rem;
-  align-items: start;
+.action-card {
+  .btn {
+    @extend .d-block;
+    @extend .mt-2;
+
+    &:first-child {
+      @extend .mt-0;
+    }
+  }
+
+  .card-text {
+    display: flex;
+    flex-direction: column;
+    row-gap: 1rem;
+    align-items: start;
+  }
 }
 
 .carousel-inner {
