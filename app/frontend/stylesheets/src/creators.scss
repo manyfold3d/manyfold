@@ -10,4 +10,12 @@
 		-1px -1px $card-bg,
 		1px -1px $card-bg;
 
+  .link-list-component {
+    @extend .p-2;
+    @extend .bg-dark;
+    @extend .rounded;
+
+    --bs-bg-opacity: 0.9;
+  }
+
 }
