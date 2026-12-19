@@ -29,7 +29,7 @@ RSpec.describe Search::FilterService do
     end
 
     it "filters by missing collection" do
-      service = described_class.new(ActionController::Parameters.new(collection: ""))
+      service = described_class.new(ActionController::Parameters.new(collection: "␀"))
       expect(service.models(Model.all).pluck(:name)).to contain_exactly("cat in the hat", "hat on the cat")
     end
 
@@ -39,7 +39,7 @@ RSpec.describe Search::FilterService do
     end
 
     it "filters by missing creator" do
-      service = described_class.new(ActionController::Parameters.new(creator: ""))
+      service = described_class.new(ActionController::Parameters.new(creator: "␀"))
       expect(service.models(Model.all).pluck(:name)).to contain_exactly("bat on a mat", "bat on a hat")
     end
 
@@ -49,7 +49,7 @@ RSpec.describe Search::FilterService do
     end
 
     it "filters by no tags" do
-      service = described_class.new(ActionController::Parameters.new(tag: [""]))
+      service = described_class.new(ActionController::Parameters.new(tag: ["␀"]))
       expect(service.models(Model.all).pluck(:name)).to contain_exactly("hat on the cat")
     end
 
