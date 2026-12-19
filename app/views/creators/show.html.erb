@@ -13,8 +13,8 @@
 
 <%= content_for :items do %>
   <%= turbo_stream_from @creator %>
-  <div class="card mb-3 <%= "remote-actor" if @creator.remote? %>">
-    <%= content_tag :div, class: "card-body row me-0 ms-0 with-background", style: (@creator.banner ? "background-image: url(#{banner_creator_path(@creator)}); background-position: center; background-size: cover" : nil) do %>
+  <div class="creator-header card mb-3 <%= "remote-actor" if @creator.remote? %>">
+    <%= content_tag :div, class: "card-body row me-0 ms-0", style: (@creator.banner ? "background-image: url(#{banner_creator_path(@creator)}); background-position: center; background-size: cover" : nil) do %>
       <div class="col col-auto">
         <%= Avatar(creator: @creator, size: :large) %>
       </div>
@@ -23,27 +23,25 @@
           <h2>
             <%= @creator.name %>
           </h2>
-          <% if SiteSettings.federation_enabled? %>
-            <p>
-              <% if @creator.local? %>
-                <small class="text-secondary">
-                  <%= CopyableText(text: @creator.fedipub_actor.at_address, label: t("general.copy_fediverse_handle", handle: @creator.fedipub_actor.at_address)) %>
-                </small>
-              <% end %>
-            </p>
+          <% if SiteSettings.federation_enabled? && @creator.local? %>
+            <div id="fediverse-handle" class="mb-3">
+              <%= CopyableText(text: @creator.fedipub_actor.at_address, label: t("general.copy_fediverse_handle", handle: @creator.fedipub_actor.at_address)) %>
+            </div>
           <% end %>
           <%= FollowButton(follower: current_user, target: @creator) %>
         <% end %>
       </div>
-      <div class="col">
-        <%= content_tag(:p, class: "lead") { @creator.caption } if @creator.caption %>
-        <% model_count = policy_scope(Model).where(creator: @creator).count %>
-        <p><%= "#{model_count} #{Model.model_name.human count: model_count}" %></p>
-        <%= content_tag(:p) { t("general.followers", count: @creator.followers.count) } if SiteSettings.social_enabled? %>
-        <p><%= AccessIndicator(object: @creator, text: true) %></p>
-      </div>
+      <div class="col"></div>
       <div class="col col-auto">
-        <%= LinkList links: @creator.links %>
+        <%= content_tag(:p, class: "lead") { @creator.caption } if @creator.caption.present? %>
+        <ul class="list-unstyled" id="creator-metadata">
+          <li><%= AccessIndicator(object: @creator, text: true) %></li>
+          <% model_count = policy_scope(Model).where(creator: @creator).count %>
+          <%= content_tag(:li) { "#{model_count} #{Model.model_name.human count: model_count}" } if model_count > 0 %>
+          <% collection_count = policy_scope(Collection).where(creator: @creator).count %>
+          <%= content_tag(:li) { "#{collection_count} #{Collection.model_name.human count: collection_count}" } if collection_count > 0 %>
+          <%= content_tag(:li) { t("general.followers", count: @creator.followers.count) } if SiteSettings.social_enabled? && @creator.followers.count > 0 %>
+        <ul>
       </div>
     <% end %>
     <% if @creator.notes.present? %>
@@ -67,6 +65,12 @@
   <%= link_to safe_join([Icon(icon: "pencil", label: t(".edit")), t(".edit")], " "), edit_creator_path(@creator), class: "btn btn-primary" if policy(@creator).edit? %>
   <%= ReportButton(object: @creator, path: new_creator_report_path(@creator)) %>
   <%= GoButton(href: creator_groups_path(@creator), label: t("views.groups.index.title"), variant: :secondary) if policy(Group.new(creator: @creator)).index? %>
+<% end %>
+
+<% content_for :sidebar do %>
+  <%= Card(title: Link.model_name.human(count: 100)) do %>
+    <%= LinkList(links: @creator.links) %>
+  <% end %>
 <% end %>
 
 <%= render "models/list" %>
