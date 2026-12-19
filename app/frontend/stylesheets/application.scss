@@ -67,7 +67,12 @@ p.notice:empty {
 }
 
 #navbar>ul.navbar-nav>li>a.nav-link {
-	color: var(--bs-navbar-hover-color) !important;
+  color: darken(color-contrast($primary), 15%);
+
+  &:hover,
+  &.active {
+    color: color-contrast($primary);
+  }
 }
 
 span.obfuscated {
