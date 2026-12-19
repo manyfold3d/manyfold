@@ -1,7 +1,8 @@
 # frozen_string_literal: true
 
 class Components::BurgerMenu < Components::Base
-  def initialize(small: false, direction: :down, id: SecureRandom.uuid, data: {})
+  def initialize(small: false, direction: :down, id: SecureRandom.uuid, data: {}, label: nil)
+    @label = label
     @small = small
     @id = id
     @data = data
@@ -23,7 +24,7 @@ class Components::BurgerMenu < Components::Base
         },
         class: classes.join(" "),
         tabindex: 0 do
-        Icon icon: "list", label: t("general.menu")
+        Icon icon: "list", label: @label || t("general.menu")
       end
       ul class: "dropdown-menu dropdown-menu-end",
         id: "#{@id}-menu",
