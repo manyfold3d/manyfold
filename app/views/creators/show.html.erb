@@ -25,19 +25,22 @@
           </h2>
           <% if SiteSettings.federation_enabled? && @creator.local? %>
             <div id="fediverse-handle" class="mb-3">
-                <%= CopyableText(text: @creator.fedipub_actor.at_address, label: t("general.copy_fediverse_handle", handle: @creator.fedipub_actor.at_address)) %>
+              <%= CopyableText(text: @creator.fedipub_actor.at_address, label: t("general.copy_fediverse_handle", handle: @creator.fedipub_actor.at_address)) %>
             </div>
           <% end %>
           <%= FollowButton(follower: current_user, target: @creator) %>
         <% end %>
       </div>
+      <div class="col"></div>
       <div class="col col-auto">
         <%= content_tag(:p, class: "lead") { @creator.caption } if @creator.caption.present? %>
         <ul class="list-unstyled" id="creator-metadata">
-          <% model_count = policy_scope(Model).where(creator: @creator).count %>
-          <li><%= "#{model_count} #{Model.model_name.human count: model_count}" %></li>
-          <%= content_tag(:li) { t("general.followers", count: @creator.followers.count) } if SiteSettings.social_enabled? %>
           <li><%= AccessIndicator(object: @creator, text: true) %></li>
+          <% model_count = policy_scope(Model).where(creator: @creator).count %>
+          <%= content_tag(:li) { "#{model_count} #{Model.model_name.human count: model_count}" } if model_count > 0 %>
+          <% collection_count = policy_scope(Collection).where(creator: @creator).count %>
+          <%= content_tag(:li) { "#{collection_count} #{Collection.model_name.human count: collection_count}" } if collection_count > 0 %>
+          <%= content_tag(:li) { t("general.followers", count: @creator.followers.count) } if SiteSettings.social_enabled? && @creator.followers.count > 0 %>
         <ul>
       </div>
     <% end %>
