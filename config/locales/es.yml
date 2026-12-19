@@ -603,9 +603,9 @@ es:
       unset: Utilice "set?" para consultar si un campo concreto está establecido, y añada "not" para encontrar lo contrario.
       without_tag: Utilice "!tag" para encontrar modelos sin una etiqueta específica
     software_updated_modal:
-      donate_html:
-      title:
-      usage_html:
+      donate_html: Si te resulta útil Manyfold, te agradeceríamos que consideraras apoyar su desarrollo continuo con una donación puntual o periódica a través de <a href="%{url}" rel="nofollow noreferrer" target="_blank">OpenCollective</a>.
+      title: Actualizado a Manyfold %{version}
+      usage_html: Por favor, plantéate activar <a href="%{url}" rel="nofollow" target="_blank">el seguimiento anónimo del uso</a>; ¡nos ayuda mucho a saber cuántas personas utilizan Manyfold!
     sort_menu:
       name: Título
       recent: Más reciente
@@ -1012,7 +1012,7 @@ es:
       moderation_heading: Moderación
       moderation_settings_title: Ajustes de moderación
       organization: Organización
-      overview:
+      overview: Resumen
       performance: Panel de rendimiento
       pghero: PgHero
       restart_required: "¡Es necesario reiniciar el servidor para que se apliquen los cambios de configuración!"
