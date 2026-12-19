@@ -14,12 +14,12 @@ class Components::CopyableText < Components::Base
       span(class: @obfuscated ? "obfuscated" : nil) { @text }
       whitespace
       if @obfuscated
-        button class: "btn btn-sm btn-outline-secondary", title: t("components.copyable_text.reveal"), data: {action: "click->obfuscated-text#toggle:prevent"} do
+        button class: "btn btn-sm btn-secondary", title: t("components.copyable_text.reveal"), data: {action: "click->obfuscated-text#toggle:prevent"} do
           Icon icon: "eye"
         end
       end
       whitespace
-      button class: "btn btn-sm btn-outline-secondary", title: @label, data: {controller: "copy-text", action: "click->copy-text#copy:prevent", copy_text_text_value: @text} do
+      button class: "btn btn-sm btn-secondary", title: @label, data: {controller: "copy-text", action: "click->copy-text#copy:prevent", copy_text_text_value: @text} do
         Icon icon: "clipboard-plus"
       end
     end
