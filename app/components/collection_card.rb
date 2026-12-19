@@ -106,7 +106,7 @@ class Components::CollectionCard < Components::Base
               aria_label: @collection.remote? ?
                 translate("components.collection_card.collections_button.remote_label", name: @collection.name) :
                 translate("components.collection_card.collections_button.label", name: @collection.name),
-              href: collections_path(collection: @collection),
+              href: collection_path(@collection),
               variant: "primary",
               small: true
             )
