@@ -16,12 +16,12 @@ es:
         label: Página de inicio
       heading: Apariencia
       information: Información
-      notifications:
+      notifications: Notificaciones
       rules:
         help_html: Se muestra al registrarse. Puedes usar <a href="https://www.markdownguide.org/cheat-sheet/" target="markdown">Markdown</a>.
         label: Normas del servidor
       show_release_notes:
-        label:
+        label: Mostrar las notas de la versión al actualizar
       site_icon:
         help: Se muestra en la parte superior izquierda de cada página
         label: URL del logo
@@ -177,7 +177,7 @@ es:
         resolved: El informe se ha marcado como resuelto.
     show:
       release_notes:
-        title:
+        title: Releases
       stats: Estadísticas
       total_file_size: Tamaño total del archivo
     tag_settings:
