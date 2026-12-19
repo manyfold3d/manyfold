@@ -37,10 +37,8 @@ es:
       new: Nuevo creador
     index:
       skip_creators: Omitir lista de creadores
+      unassigned_html:
     show:
       edit: Editar Perfil de Creador
-    unassigned:
-      caption: Todos los modelos sin creador asignado.
-      name: Sin asignar
     update:
       success: Detalles del creador guardados.

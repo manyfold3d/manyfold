@@ -37,10 +37,8 @@ cs:
       new: Nový autor
     index:
       skip_creators: Přeskočit seznam autorů
+      unassigned_html:
     show:
       edit: Upravit profil autora
-    unassigned:
-      caption: Všechny modely bez známého autora.
-      name: Nepřiřazeno
     update:
       success: Detaily autora uloženy.

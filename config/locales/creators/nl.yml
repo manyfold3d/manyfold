@@ -37,10 +37,8 @@ nl:
       new: Nieuwe Maker
     index:
       skip_creators: Makerslijst overslaan
+      unassigned_html:
     show:
       edit: Makerprofiel Bewerken
-    unassigned:
-      caption: Alle modellen zonder bekende maker.
-      name: Niet toegewezen
     update:
       success: Makerdetails opgeslagen.

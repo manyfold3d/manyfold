@@ -37,10 +37,8 @@ pt:
       new:
     index:
       skip_creators:
+      unassigned_html:
     show:
       edit:
-    unassigned:
-      caption:
-      name:
     update:
       success:

@@ -37,10 +37,8 @@ de:
       new: Neuer Ersteller
     index:
       skip_creators: Erstellerliste überspringen
+      unassigned_html:
     show:
       edit: Erstellerprofil bearbeiten
-    unassigned:
-      caption: Alle Modelle ohne bekannten Ersteller.
-      name: Nicht zugewiesen
     update:
       success: Ersteller details gespeichert.

@@ -37,10 +37,8 @@ pl:
       new: Nowy Twórca
     index:
       skip_creators: Pomiń listę twórców
+      unassigned_html:
     show:
       edit: Edytuj Profil Twórcy
-    unassigned:
-      caption: Wszystkie modele bez znanego twórcy.
-      name: Nieprzypisany
     update:
       success: Szczegóły twórcy zostały zapisane.

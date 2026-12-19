@@ -15,7 +15,6 @@
       </div>
     </div>
     <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 mb-4">
-      <%= render "unassigned" if @unassigned_count > 0 && (@pagy.page == 1) %>
       <%= render @creators %>
     </div>
     <%= Paginator(pagy: @pagy) %>
@@ -23,6 +22,9 @@
 <% end %>
 
 <% content_for :actions do %>
+  <p>
+    <%= t ".unassigned_html", count: @unassigned_count, url: models_path(creator: "␀") %>
+  </p>
   <%= link_to t("creators.general.new"), new_creator_path, class: "btn btn-primary" if policy(:creator).new? %>
 <% end %>
 

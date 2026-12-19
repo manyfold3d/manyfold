@@ -37,10 +37,8 @@ en:
       new: New Creator
     index:
       skip_creators: Skip creator list
+      unassigned_html: "<a href='%{url}'>%{count} models</a> do not have a creator set."
     show:
       edit: Edit Creator Profile
-    unassigned:
-      caption: All the models without a known creator.
-      name: Unassigned
     update:
       success: Creator details saved.
