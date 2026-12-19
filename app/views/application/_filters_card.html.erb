@@ -11,7 +11,7 @@
     <% if @filter.filtering_by?(:collection) %>
       <div class="row">
         <div class="col-auto"><%= Icon icon: "collection", label: Collection.model_name.human %></div>
-        <div class="col" aria-label="<%= Collection.model_name.human %>"><%= @filter.collection ? link_to(@filter.collection.name, {collection: @filter.collection}) : "Unknown" %></div>
+        <div class="col" aria-label="<%= Collection.model_name.human %>"><%= @filter.collection ? link_to(@filter.collection.name, {collection: @filter.collection}) : content_tag(:em) { t(".unknown") } %></div>
         <div class="col-auto"><%= link_to Icon(icon: "trash", label: t(".remove_collection_filter")), @filter.to_params(except: :collection), {class: "text-danger"} %></div>
       </div>
     <% end %>
@@ -25,7 +25,7 @@
     <% if @filter.filtering_by?(:creator) %>
       <div class="row">
         <div class="col-auto"><%= Icon icon: "person", label: Creator.model_name.human %></div>
-        <div class="col" aria-label="<%= Creator.model_name.human %>"><%= @filter.creator ? link_to(@filter.creator.name.careful_titleize, @filter.creator) : t(".unknown") %></div>
+        <div class="col" aria-label="<%= Creator.model_name.human %>"><%= @filter.creator ? link_to(@filter.creator.name.careful_titleize, @filter.creator) : content_tag(:em) { t(".unknown") } %></div>
         <div class="col-auto"><%= link_to Icon(icon: "trash", label: t(".remove_creator_filter")), @filter.to_params(except: :creator), {class: "text-danger"} %></div>
       </div>
     <% end %>

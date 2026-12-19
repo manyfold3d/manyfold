@@ -435,7 +435,7 @@ en:
       remove_tag_filter: Remove tag filter
       search: Search
       title: Filters
-      unknown: Unknown
+      unknown: not set
     footer:
       about: About this instance
       api: Explore our API
