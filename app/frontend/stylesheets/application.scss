@@ -37,6 +37,18 @@ $ra-font-path: "@infinizhen/rpg-awesome-continued/fonts" !default;
 @import '~/stylesheets/components/link_list';
 @import '~/stylesheets/components/preview_frame';
 
+@media (prefers-color-scheme: dark) {
+  a:hover {
+    color: rgb(var(--bs-light-rgb));
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  a:hover {
+    color: rgb(var(--bs-dark-rgb));
+  }
+}
+
 .ts-control {
 	padding: 1px;
 }
