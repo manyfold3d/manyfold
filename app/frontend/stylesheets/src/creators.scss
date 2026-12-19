@@ -10,7 +10,6 @@
 		-1px -1px $card-bg,
 		1px -1px $card-bg;
 
-	.link-list-component,
   #fediverse-handle,
   #creator-metadata
   {
@@ -21,7 +20,6 @@
     --bs-bg-opacity: 0.8;
   }
 
-  .link-list-component,
   #creator-metadata
   {
     @extend .p-2;
