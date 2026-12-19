@@ -1,12 +1,13 @@
 # frozen_string_literal: true
 
 class Components::BurgerMenu < Components::Base
-  def initialize(small: false, direction: :down, id: SecureRandom.uuid, data: {}, label: nil)
+  def initialize(small: false, direction: :down, id: SecureRandom.uuid, data: {}, label: nil, show_text: false)
     @label = label
     @small = small
     @id = id
     @data = data
     @direction = direction
+    @show_text = show_text
   end
 
   def view_template
@@ -24,7 +25,9 @@ class Components::BurgerMenu < Components::Base
         },
         class: classes.join(" "),
         tabindex: 0 do
-        Icon icon: "list", label: @label || t("general.menu")
+        Icon icon: "list", role: "presentation"
+        whitespace if @show_text
+        span(class: @show_text ? nil : "visually-hidden") { @label || t("general.menu") }
       end
       ul class: "dropdown-menu dropdown-menu-end",
         id: "#{@id}-menu",
