@@ -37,6 +37,17 @@ $ra-font-path: "@infinizhen/rpg-awesome-continued/fonts" !default;
 @import '~/stylesheets/components/link_list';
 @import '~/stylesheets/components/preview_frame';
 
+@media (prefers-color-scheme: dark) {
+  a:hover {
+    color: var(--bs-light-text-emphasis);
+  }
+}
+@media (prefers-color-scheme: light) {
+  a:hover {
+    color: var(--bs-dark-text-emphasis);
+  }
+}
+
 .ts-control {
 	padding: 1px;
 }
@@ -56,7 +67,12 @@ p.notice:empty {
 }
 
 #navbar>ul.navbar-nav>li>a.nav-link {
-	color: var(--bs-navbar-hover-color) !important;
+  color: darken(color-contrast($primary), 15%);
+
+  &:hover,
+  &.active {
+    color: color-contrast($primary);
+  }
 }
 
 span.obfuscated {
