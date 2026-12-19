@@ -31,6 +31,8 @@ pl:
       confirm: Spowoduje to usunięciem powiązanych plików, jeśli istnieją na dysku. Czy na pewno chcesz kontynuować?
       success: Model usunięty!
     file:
+      action_menu:
+        label:
       delete: Usuń plik
       edit: Edytuj plik
       open_button:
@@ -95,6 +97,8 @@ pl:
     scan:
       success: Rozpoczęto skanowanie modelów
     show:
+      action_menu:
+        label:
       download_preparing:
       download_requested:
       files: Pliki

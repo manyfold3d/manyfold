@@ -511,6 +511,8 @@ zh-CN:
     actor_card:
       non_manyfold_account: 这不是一个 Manyfold 账户；你可以关注它，但目前可能不会发生什么有趣的事情。
     collection_card:
+      action_menu:
+        label:
       collections_button:
         label: 显示 %{name} 中的子集
         remote_label: 在 %{name} 中显示本地模型
@@ -578,6 +580,8 @@ zh-CN:
     modal:
       close: 关闭
     model_card:
+      action_menu:
+        label:
       delete_button:
         label: 删除模型 %{name}
         text: 删除

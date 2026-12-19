@@ -4,6 +4,8 @@ pl:
     create:
       success: Szczegóły nowego twórcy zostały zapisane.
     creator:
+      action_menu:
+        label:
       collections_button:
         label:
         remote_label:

@@ -4,6 +4,8 @@ en:
     create:
       success: New creator details saved.
     creator:
+      action_menu:
+        label: Creator actions
       collections_button:
         label: Show collections by %{name}
         remote_label: Show local collections by %{name}

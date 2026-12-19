@@ -49,6 +49,8 @@ de:
     relationships_form:
       add: Eine neue Dateibeziehung hinzufügen
     show:
+      action_menu:
+        label:
       convert: zu 3MF konvertieren
       details_heading: Datei-Details
       download:

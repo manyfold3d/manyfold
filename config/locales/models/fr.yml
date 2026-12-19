@@ -31,6 +31,8 @@ fr:
       confirm: Cette opération supprimera les fichiers. Êtes-vous sûr de vouloir continuer ?
       success: Modèle supprimé !
     file:
+      action_menu:
+        label:
       delete: Supprimer le fichier
       edit: Editer le fichier
       open_button:
@@ -95,6 +97,8 @@ fr:
     scan:
       success: Début de l'analyse du modèle
     show:
+      action_menu:
+        label:
       download_preparing:
       download_requested:
       files: Fichiers

@@ -4,6 +4,8 @@ lt:
     create:
       success:
     creator:
+      action_menu:
+        label:
       collections_button:
         label:
         remote_label:

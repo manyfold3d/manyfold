@@ -511,6 +511,8 @@ es:
     actor_card:
       non_manyfold_account: Esta no es una cuenta Manyfold. Puedes seguirla, pero probablemente no ocurra nada interesante, al menos por ahora.
     collection_card:
+      action_menu:
+        label:
       collections_button:
         label: Mostrar subcolecciones en %{name}
         remote_label: Mostrar subcolecciones locales en %{name}
@@ -578,6 +580,8 @@ es:
     modal:
       close: Cerrar
     model_card:
+      action_menu:
+        label:
       delete_button:
         label: Borrar modelo %{name}
         text: Borrar

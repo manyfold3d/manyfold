@@ -511,6 +511,8 @@ lt:
     actor_card:
       non_manyfold_account:
     collection_card:
+      action_menu:
+        label:
       collections_button:
         label:
         remote_label:
@@ -578,6 +580,8 @@ lt:
     modal:
       close:
     model_card:
+      action_menu:
+        label:
       delete_button:
         label:
         text:

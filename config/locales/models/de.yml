@@ -31,6 +31,8 @@ de:
       confirm: Hiermit werden alle Dateien gelöscht, welche mit dieser in Relation stehen. bist du sicher, dass du fortfahren möchtest?
       success: Modell gelöscht!
     file:
+      action_menu:
+        label:
       delete: Datei löschen
       edit: Datei bearbeiten
       open_button:
@@ -95,6 +97,8 @@ de:
     scan:
       success: Modell-Scan gestartet
     show:
+      action_menu:
+        label:
       download_preparing: Download wird vorbereitet, bitte warten
       download_requested: Der Download wurde angefordert und wird in Kürze verfügbar sein, bitte warten.
       files: Dateien

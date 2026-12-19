@@ -511,6 +511,8 @@ en:
     actor_card:
       non_manyfold_account: This is not a Manyfold account; you can follow it, but probably nothing interesting will happen, at least for now.
     collection_card:
+      action_menu:
+        label: Collection actions
       collections_button:
         label: Show sub-collections in %{name}
         remote_label: Show local sub-collections in %{name}
@@ -578,6 +580,8 @@ en:
     modal:
       close: Close
     model_card:
+      action_menu:
+        label: Model actions
       delete_button:
         label: Delete model %{name}
         text: Delete
