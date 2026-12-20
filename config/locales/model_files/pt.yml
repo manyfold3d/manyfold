@@ -49,6 +49,8 @@ pt:
     relationships_form:
       add:
     show:
+      action_menu:
+        label:
       convert:
       details_heading:
       download:

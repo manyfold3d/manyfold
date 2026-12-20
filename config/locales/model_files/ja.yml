@@ -49,6 +49,8 @@ ja:
     relationships_form:
       add:
     show:
+      action_menu:
+        label:
       convert: 3MFに変換
       details_heading:
       download:

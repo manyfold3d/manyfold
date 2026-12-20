@@ -4,6 +4,8 @@ ja:
     create:
       success: 新しいクリエイターの詳細が保存されました。
     creator:
+      action_menu:
+        label:
       collections_button:
         label:
         remote_label:

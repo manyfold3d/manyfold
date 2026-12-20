@@ -53,7 +53,7 @@
         </ul>
       </div>
       <div class="float-end">
-        <%= BurgerMenu do %>
+        <%= BurgerMenu label: translate(".action_menu.label") do %>
           <%= DropdownItem icon: "file-zip-fill", label: t(".extract"), path: extract_model_model_file_path(@model, @file), method: :post if policy(@file).extract? %>
           <%= DropdownItem icon: "file-text-fill", label: t("model_files.edit_content.title"), path: edit_content_model_model_file_path(@model, @file) if policy(@file).edit_content? && FileHandlers.handlers_for(environment: :edit, mime_type: @file.mime_type).any? %>
           <%= DropdownDivider() %>

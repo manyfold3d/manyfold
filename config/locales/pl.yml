@@ -511,6 +511,8 @@ pl:
     actor_card:
       non_manyfold_account: To nie jest konto Manyfold; możesz je zaobserwować, ale prawdopodobnie nic ciekawego się nie stanie, przynajmniej na razie.
     collection_card:
+      action_menu:
+        label:
       collections_button:
         label: Pokaż podkolekcję w %{name}
         remote_label:
@@ -578,6 +580,8 @@ pl:
     modal:
       close: Zamknij
     model_card:
+      action_menu:
+        label:
       delete_button:
         label: Usuń model %{name}
         text: Usuń

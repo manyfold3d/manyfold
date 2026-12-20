@@ -511,6 +511,8 @@ nl:
     actor_card:
       non_manyfold_account:
     collection_card:
+      action_menu:
+        label:
       collections_button:
         label: Toon subcollecties in %{name}
         remote_label:
@@ -578,6 +580,8 @@ nl:
     modal:
       close:
     model_card:
+      action_menu:
+        label:
       delete_button:
         label: Verwijder model %{name}
         text: Verwijderen

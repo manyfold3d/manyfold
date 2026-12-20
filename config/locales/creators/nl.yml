@@ -4,6 +4,8 @@ nl:
     create:
       success: Nieuwe makerdetails opgeslagen.
     creator:
+      action_menu:
+        label:
       collections_button:
         label:
         remote_label:

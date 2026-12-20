@@ -4,6 +4,8 @@ zh-CN:
     create:
       success: 保存成功。
     creator:
+      action_menu:
+        label:
       collections_button:
         label: 按 %{name} 显示合集
         remote_label: 按 %{name} 显示本地合集

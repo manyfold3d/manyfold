@@ -31,6 +31,8 @@ en:
       confirm: This will delete associated files if they exist on disk. Are you sure you want to continue?
       success: Model deleted!
     file:
+      action_menu:
+        label: File actions
       delete: Delete file
       edit: Edit file
       open_button:
@@ -95,6 +97,8 @@ en:
     scan:
       success: Model scan started
     show:
+      action_menu:
+        label: Model actions
       download_preparing: Download is being prepared, please wait.
       download_requested: Download requested and will be ready soon, please wait.
       files: Files

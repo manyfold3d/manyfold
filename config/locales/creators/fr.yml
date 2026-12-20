@@ -4,6 +4,8 @@ fr:
     create:
       success: Détails du nouveau créateur sauvegardés.
     creator:
+      action_menu:
+        label:
       collections_button:
         label: Afficher les collections par %{name}
         remote_label:

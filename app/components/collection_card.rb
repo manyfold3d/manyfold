@@ -114,7 +114,7 @@ class Components::CollectionCard < Components::Base
         end
       end
       div class: "col col-auto" do
-        BurgerMenu(small: true) do
+        BurgerMenu(small: true, label: translate("components.collection_card.action_menu.label")) do
           DropdownItem(icon: "pencil", label: translate("general.edit"), path: edit_collection_path(@collection), aria_label: translate("components.collection_card.edit_button.label", name: @collection.name)) if policy(@collection).edit?
           DropdownItem(icon: "trash", label: translate("general.delete"), path: collection_path(@collection), method: :delete, aria_label: translate("components.collection_card.delete_button.label", name: @collection.name), confirm: t("collections.destroy.confirm")) if policy(@collection).destroy?
           DropdownItem(icon: "flag", label: translate("general.report", type: ""), path: new_collection_report_path(@collection)) if SiteSettings.multiuser_enabled?

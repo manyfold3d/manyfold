@@ -4,6 +4,8 @@ de:
     create:
       success: Neue Erstellerdetails gespeichert.
     creator:
+      action_menu:
+        label:
       collections_button:
         label: Sammlungen anzeigen von %{name}
         remote_label: Lokale Sammlungen anzeigen von %{name}

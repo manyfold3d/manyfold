@@ -511,6 +511,8 @@ cs:
     actor_card:
       non_manyfold_account: Toto není účet Manyfold; můžete ho sledovat, ale pravděpodobně se nic zajímavého nestane, alespoň prozatím.
     collection_card:
+      action_menu:
+        label:
       collections_button:
         label: Zobrazit podkolekce v %{name}
         remote_label:
@@ -578,6 +580,8 @@ cs:
     modal:
       close:
     model_card:
+      action_menu:
+        label:
       delete_button:
         label: Smazat model %{name}
         text: Smazat

@@ -511,6 +511,8 @@ ja:
     actor_card:
       non_manyfold_account:
     collection_card:
+      action_menu:
+        label:
       collections_button:
         label: "%{name}]のサブコレクションを表示する"
         remote_label:
@@ -578,6 +580,8 @@ ja:
     modal:
       close: 閉じる
     model_card:
+      action_menu:
+        label:
       delete_button:
         label: モデル%{name}を削除
         text: 削除
