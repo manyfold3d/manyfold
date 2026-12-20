@@ -48,6 +48,11 @@ $ra-font-path: "@infinizhen/rpg-awesome-continued/fonts" !default;
   }
 }
 
+div.turbo-progress-bar {
+  height: 0.3rem;
+  @extend .bg-info;
+}
+
 .ts-control {
 	padding: 1px;
 }
