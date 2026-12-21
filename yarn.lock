@@ -3486,11 +3486,11 @@ __metadata:
   linkType: hard
 
 "is-core-module@npm:^2.16.2, is-core-module@npm:^2.18.0":
-  version: 2.18.0
-  resolution: "is-core-module@npm:2.18.0"
+  version: 2.19.0
+  resolution: "is-core-module@npm:2.19.0"
   dependencies:
     hasown: "npm:^2.0.4"
-  checksum: 10/62e5d4352d0dc4dbe798ce35e77fb4e6f66220c183968a93eb844db967a3d598e8e54ba0736b2bb270cfb4e7c44046287aea28aa91a2c708be3c98c8fc21c4e3
+  checksum: 10/8b718ae8d5f8908e6fcb118e9d1159e255c6031f3f6eea731d1af0943e0a38914521003dd01df843003c3e4b41a5d171f710a3c83352fd345b05dd5275ad59ce
   languageName: node
   linkType: hard
 
