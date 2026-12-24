@@ -4127,7 +4127,7 @@ __metadata:
     postcss-preset-env: "npm:^11.6.3"
     rollup: "npm:^5.1.0"
     sass-embedded: "npm:^1.109.0"
-    three: "npm:^0.187.0"
+    three: "npm:^0.188.0"
     threejs-webworker-3mf-loader: "https://github.com/manyfold3d/threejs-webworker-3mf-loader.git#commit=d65e59e7e3955912efcd96576382ee736a62a36f"
     tom-select: "npm:^2.7.0"
     typescript: "npm:~5.9.3"
@@ -6142,10 +6142,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"three@npm:0.x >=0.164.1, three@npm:^0.187.0":
-  version: 0.187.0
-  resolution: "three@npm:0.187.0"
-  checksum: 10/f6399afe612572721628db502eafa953d5ff3b0cd4bfaacbecc92d3ddfc5b4f1b1aaac0d0c4375d0519a39ad050df5f3b785ac2948e48c0344837ba1cc4f2c88
+"three@npm:0.x >=0.164.1, three@npm:^0.188.0":
+  version: 0.188.0
+  resolution: "three@npm:0.188.0"
+  checksum: 10/7b55f68d993ca561c89d5ce5fc8388af25078a04c2427a693295a534d56d878348b6bf1a1254385bc83679e324674883cb497dae2acf2ffccff9d93d3aa6cefd
   languageName: node
   linkType: hard
 
