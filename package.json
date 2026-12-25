@@ -51,7 +51,7 @@
     "postcss-preset-env": "^11.6.3",
     "rollup": "^5.2.0",
     "sass-embedded": "^1.109.0",
-    "typescript": "~5.9.3",
+    "typescript": "~7.1.2",
     "vite": "^8.4.5",
     "vite-plugin-rails": "^0.6.0",
     "vite-plugin-ruby": "^5.2.6",
