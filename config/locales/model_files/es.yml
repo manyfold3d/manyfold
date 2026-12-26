@@ -50,7 +50,7 @@ es:
       add: Añadir una nueva relación de archivos
     show:
       action_menu:
-        label:
+        label: Acciones de archivo
       convert: Convertir a 3MF
       details_heading: Detalles
       download:

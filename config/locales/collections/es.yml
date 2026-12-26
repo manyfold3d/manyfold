@@ -21,7 +21,7 @@ es:
       new: Nueva colección
     index:
       skip_collections: Saltar lista de colección
-      unassigned_html:
+      unassigned_html: "<a href='%{url}'>%{count} modelos</a> no forman parte de ninguna colección."
     show:
       edit: Editar colección
     update:
