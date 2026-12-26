@@ -5,7 +5,7 @@ es:
       success: Nuevos detalles del creador guardados.
     creator:
       action_menu:
-        label:
+        label: Acciones de creador
       collections_button:
         label: Mostrar colecciones por %{name}
         remote_label: Mostrar colecciones locales por %{name}
@@ -39,7 +39,7 @@ es:
       new: Nuevo creador
     index:
       skip_creators: Omitir lista de creadores
-      unassigned_html:
+      unassigned_html: "<a href='%{url}'>%{count} modelos</a> no tienen un creador asignado."
     show:
       edit: Editar Perfil de Creador
     update:
