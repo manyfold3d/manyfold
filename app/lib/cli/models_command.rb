@@ -46,12 +46,7 @@ module Cli
     option :name, required: true, type: :string, aliases: :n
     option :case_insensitive, required: false, type: :boolean, default: false, aliases: :c # Because the LIKE behavior varies a bit between the available DB options
     def search_model
-      query = if options[:case_insensitive]
-        "LOWER(name) LIKE LOWER(?)"
-      else
-        "name LIKE ?"
-      end
-      models = Model.where(query, options[:name]).pluck(:id, :name) # rubocop:disable Pundit/UsePolicyScope
+      models = find_models(options[:name], options[:case_insensitive]).pluck(:id, :name)
       if models.empty?
         puts "No models found, please try again."
       else
@@ -78,6 +73,17 @@ module Cli
         rename_counter += 1
       end
       puts "Models renamed: #{rename_counter}"
+    end
+
+    no_commands do
+      def find_models(name, case_insensitive)
+        query = if case_insensitive
+          "LOWER(name) LIKE LOWER(?)"
+        else
+          "name LIKE ?"
+        end
+        Model.where(query, name) # rubocop:disable Pundit/UsePolicyScope
+      end
     end
   end
 end
