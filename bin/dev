@@ -5,6 +5,10 @@ if gem list --no-installed --exact --silent foreman; then
   gem install foreman
 fi
 
+# Download latest release notes
+# These are downloaded during docker build, but will also be needed in dev
+curl "https://api.github.com/repos/manyfold3d/manyfold/releases" -o releases.json
+
 bin/setup --skip-server
 export PORT="${PORT:-3214}"
 export RAILS_PORT=$PORT

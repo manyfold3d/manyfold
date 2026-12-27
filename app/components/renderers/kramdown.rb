@@ -13,13 +13,7 @@ module Components::Renderers
     def view_template
       div class: "card" do
         article class: "card-body" do
-          sanitize(
-            ::Kramdown::Document.new(
-              @content,
-              header_offset: 2,
-              input: "GFM"
-            ).to_html
-          )
+          Markdownify(md: @content)
         end
       end
     end

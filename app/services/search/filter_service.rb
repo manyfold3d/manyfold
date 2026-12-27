@@ -16,8 +16,8 @@ class Search::FilterService
       :owner,
       tag: []
     )
-    @collection = Collection.find_param(parameter(:collection)) if parameter(:collection).present?
-    @creator = Creator.find_param(parameter(:creator)) if parameter(:creator).present?
+    @collection = Collection.find_param(parameter(:collection)) if parameter(:collection).present? && parameter(:collection) != "␀"
+    @creator = Creator.find_param(parameter(:creator)) if parameter(:creator).present? && parameter(:creator) != "␀"
     @owner = User.find_param(parameter(:owner)) if parameter(:owner).present?
   end
 
@@ -79,7 +79,7 @@ class Search::FilterService
     case parameter(:collection)
     when nil
       scope # No collection filter, move along
-    when ""
+    when "␀"
       scope.where.missing(:collections)
     else
       scope.includes(:collections).where("collections.id": [Collection.tree_down(@collection.id)])
@@ -91,7 +91,7 @@ class Search::FilterService
     case parameter(:creator)
     when nil
       scope # No creator specified, nothing to do
-    when ""
+    when "␀"
       scope.where(creator_id: nil)
     else
       scope.where(creator: creator)
@@ -107,7 +107,7 @@ class Search::FilterService
     case parameter(:tag)
     when nil
       scope # No tags, move along
-    when [""]
+    when ["␀"]
       scope.where("(select count(*) from taggings where taggings.taggable_id=models.id and taggings.context='tags')<1")
     else
       # Build query directly rather than using tagged_with, which parses the tag list again using default separators
@@ -120,7 +120,7 @@ class Search::FilterService
     case parameter(:link)
     when nil
       scope # no filter
-    when ""
+    when "␀"
       scope.where("(select count(*) from links where linkable_id=models.id and linkable_type='Model')<1")
     else
       scope.where("(select count(*) from links where linkable_id=models.id and linkable_type='Model' and url like ?)>0", "%#{parameter(:link)}%")

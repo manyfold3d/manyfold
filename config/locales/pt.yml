@@ -5,9 +5,9 @@ pt:
       collection:
         ai_indexable:
         caption:
-        collection_id:
+        collection:
         cover:
-        creator_id:
+        creator:
           few:
           many:
           one:
@@ -17,7 +17,7 @@ pt:
         indexable:
         name:
         notes:
-        preview_model_id:
+        preview_model:
       creator:
         ai_indexable:
         avatar:
@@ -103,11 +103,11 @@ pt:
       model:
         ai_indexable:
         caption:
-        creator_id:
+        creator:
         entrypoint:
         entrypoint_fragment:
         indexable:
-        library_id:
+        library:
         license:
         name:
         notes:
@@ -510,6 +510,19 @@ pt:
   components:
     actor_card:
       non_manyfold_account:
+    collection_card:
+      action_menu:
+        label:
+      collections_button:
+        label:
+        remote_label:
+      delete_button:
+        label:
+      edit_button:
+        label:
+      models_button:
+        label:
+        remote_label:
     column_header:
       current_sort:
       sort_by:
@@ -552,6 +565,7 @@ pt:
       select_slide:
       slide_label:
     kiri_moto:
+      filename:
       save:
     like_button:
       like:
@@ -566,6 +580,8 @@ pt:
     modal:
       close:
     model_card:
+      action_menu:
+        label:
       delete_button:
         label:
         text:
@@ -601,6 +617,10 @@ pt:
       title:
       unset:
       without_tag:
+    software_updated_modal:
+      donate_html:
+      title:
+      usage_html:
     sort_menu:
       name:
       recent:
@@ -797,6 +817,7 @@ pt:
       convert:
       edit:
       preview_frame:
+      slice:
       thumbnail:
     handlers:
       assimp:
@@ -1002,6 +1023,7 @@ pt:
       moderation_heading:
       moderation_settings_title:
       organization:
+      overview:
       performance:
       pghero:
       restart_required:
@@ -1055,6 +1077,7 @@ pt:
       video:
     cheetah3d:
     chitubox:
+    cnc:
     collada:
     crealitybox:
     ctb:
@@ -1079,6 +1102,7 @@ pt:
     gzip:
     hfp:
     html:
+    hvs:
     iam:
     ifc:
     iges:
@@ -1105,6 +1129,9 @@ pt:
     mpeg:
     mtl:
     nanodlp:
+    nc:
+    ncd:
+    ngc:
     nrrd:
     obj:
     'off':
@@ -1115,6 +1142,9 @@ pt:
     prz:
     pts:
     rar:
+    rml:
+    rsla:
+    sbp:
     scad:
     sevenz:
     sketchup:
@@ -1134,6 +1164,7 @@ pt:
     tiff:
     voxl:
     vrml:
+    vsla:
     vtk:
     vtkhdf:
     vtp:

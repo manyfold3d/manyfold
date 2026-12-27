@@ -5,9 +5,9 @@ ja:
       collection:
         ai_indexable:
         caption: キャプション
-        collection_id:
+        collection:
         cover:
-        creator_id:
+        creator:
           few: クリエイター
           many: クリエイター
           one: クリエイター
@@ -17,7 +17,7 @@ ja:
         indexable:
         name: 名称
         notes: ノート
-        preview_model_id:
+        preview_model:
       creator:
         ai_indexable:
         avatar:
@@ -103,11 +103,11 @@ ja:
       model:
         ai_indexable:
         caption: キャプション
-        creator_id: クリエイター
+        creator: クリエイター
         entrypoint:
         entrypoint_fragment:
         indexable:
-        library_id: ライブラリー
+        library: ライブラリー
         license: ライセンス
         name: 名前
         notes: 説明
@@ -510,6 +510,19 @@ ja:
   components:
     actor_card:
       non_manyfold_account:
+    collection_card:
+      action_menu:
+        label:
+      collections_button:
+        label: "%{name}]のサブコレクションを表示する"
+        remote_label:
+      delete_button:
+        label:
+      edit_button:
+        label: コレクション%{name}を編集する
+      models_button:
+        label: "%{name}]のモデルを表示"
+        remote_label:
     column_header:
       current_sort:
       sort_by:
@@ -552,6 +565,7 @@ ja:
       select_slide:
       slide_label:
     kiri_moto:
+      filename: ファイル名
       save:
     like_button:
       like:
@@ -566,6 +580,8 @@ ja:
     modal:
       close: 閉じる
     model_card:
+      action_menu:
+        label:
       delete_button:
         label: モデル%{name}を削除
         text: 削除
@@ -601,6 +617,10 @@ ja:
       title: 検索構文
       unset: 特定のフィールドがセットされているかどうかを調べるには 「set?」を使い、その反対を調べるには 「not」を加える。
       without_tag: 特定のタグがないモデルを見つけるには「!tag」
+    software_updated_modal:
+      donate_html:
+      title:
+      usage_html:
     sort_menu:
       name:
       recent:
@@ -797,6 +817,7 @@ ja:
       convert:
       edit:
       preview_frame:
+      slice:
       thumbnail:
     handlers:
       assimp:
@@ -1002,6 +1023,7 @@ ja:
       moderation_heading:
       moderation_settings_title:
       organization:
+      overview:
       performance:
       pghero:
       restart_required:
@@ -1055,6 +1077,7 @@ ja:
       video:
     cheetah3d:
     chitubox:
+    cnc:
     collada:
     crealitybox:
     ctb:
@@ -1079,6 +1102,7 @@ ja:
     gzip:
     hfp:
     html:
+    hvs:
     iam:
     ifc:
     iges:
@@ -1105,6 +1129,9 @@ ja:
     mpeg:
     mtl:
     nanodlp:
+    nc:
+    ncd:
+    ngc:
     nrrd:
     obj:
     'off':
@@ -1115,6 +1142,9 @@ ja:
     prz:
     pts:
     rar:
+    rml:
+    rsla:
+    sbp:
     scad:
     sevenz:
     sketchup:
@@ -1134,6 +1164,7 @@ ja:
     tiff:
     voxl:
     vrml:
+    vsla:
     vtk:
     vtkhdf:
     vtp:

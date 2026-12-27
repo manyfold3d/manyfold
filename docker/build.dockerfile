@@ -1,6 +1,7 @@
 ## BUILD STAGE ##########################################
 
 FROM base AS build
+WORKDIR /usr/src/app
 
 RUN apk add --no-cache \
   alpine-sdk \
@@ -11,7 +12,7 @@ RUN apk add --no-cache \
   procps \
   yaml-dev \
   zlib-dev \
-  nodejs=~24.22.1 \
+  nodejs=~24.24.0 \
   npm \
   postgresql-dev \
   mariadb-dev \

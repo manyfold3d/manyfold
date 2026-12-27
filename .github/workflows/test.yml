@@ -26,7 +26,7 @@ jobs:
         run: bash <(curl -Ls https://coverage.codacy.com/get.sh) report -r coverage/coverage.xml
     services:
       redis:
-        image: redis
+        image: redis:8
         options: >-
           --health-cmd "redis-cli ping"
           --health-interval 10s
@@ -50,7 +50,7 @@ jobs:
       - uses: ./.github/actions/test
     services:
       postgres:
-        image: postgres
+        image: postgres:18
         env:
           POSTGRES_USER: manyfold
           POSTGRES_PASSWORD: manyfold
@@ -63,7 +63,7 @@ jobs:
         ports:
           - 5432:5432
       redis:
-        image: redis
+        image: redis:8
         options: >-
           --health-cmd "redis-cli ping"
           --health-interval 10s
@@ -87,7 +87,7 @@ jobs:
       - uses: ./.github/actions/test
     services:
       mariadb:
-        image: mariadb
+        image: mariadb:12
         env:
           MARIADB_USER: manyfold
           MARIADB_PASSWORD: manyfold
@@ -101,7 +101,7 @@ jobs:
         ports:
           - 3306:3306
       redis:
-        image: redis
+        image: redis:8
         options: >-
           --health-cmd "redis-cli ping"
           --health-interval 10s

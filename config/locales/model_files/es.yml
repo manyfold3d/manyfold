@@ -49,6 +49,8 @@ es:
     relationships_form:
       add: Añadir una nueva relación de archivos
     show:
+      action_menu:
+        label:
       convert: Convertir a 3MF
       details_heading: Detalles
       download:
@@ -58,7 +60,7 @@ es:
       print_card:
         heading: Imprimir
     slice:
-      title:
+      title: Cortar el archivo para su impresión
     update:
       failure: Se ha producido un error y no se ha podido guardar la información del fichero.
       success: Información del fichero guardada.

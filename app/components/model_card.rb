@@ -6,7 +6,6 @@ class Components::ModelCard < Components::Base
   include Phlex::Rails::Helpers::LinkTo
   include Phlex::Rails::Helpers::TurboStreamFrom
 
-  register_output_helper :server_indicator
   register_value_helper :policy
 
   def initialize(model:)
@@ -21,11 +20,14 @@ class Components::ModelCard < Components::Base
   def view_template
     div class: "col mb-3" do
       turbo_stream_from @model
-      div class: "card preview-card" do
-        div(class: "card-header position-absolute w-100 top-0 z-3 bg-body-secondary text-secondary-emphasis opacity-75") { server_indicator @model } if @model.remote?
-        PreviewFrame(object: @model)
-        div(class: "card-body") { info_row }
-        actions
+      Card(
+        variant: nil,
+        class_name: "h-100",
+        footer: -> { actions },
+        header: -> { PreviewFrame(object: @model) },
+        title: -> { title }
+      ) do
+        info_row
       end
     end
   end
@@ -33,14 +35,12 @@ class Components::ModelCard < Components::Base
   private
 
   def title
-    div class: "card-title" do
-      @editable ? EditableSpan(fieldname: "model[name]", path: model_path(@model), text: @model.name) : span { @model.name }
-      if @model.sensitive
-        whitespace
-        Icon(icon: "explicit", label: Model.human_attribute_name(:sensitive))
-      end
+    AccessIndicator(object: @model)
+    whitespace
+    @editable ? EditableSpan(fieldname: "model[name]", path: model_path(@model), text: @model.name) : span { @model.name }
+    if @model.sensitive
       whitespace
-      AccessIndicator(object: @model)
+      Icon(icon: "explicit", label: Model.human_attribute_name(:sensitive))
     end
   end
 
@@ -57,7 +57,7 @@ class Components::ModelCard < Components::Base
   end
 
   def credits
-    ul class: "list-unstyled" do
+    ul class: "list-unstyled mb-0" do
       if @actor && !@actor.local
         if (creator = @actor.extensions["attributedTo"])
           li { creator target: creator["url"], name: creator["name"] }
@@ -90,43 +90,35 @@ class Components::ModelCard < Components::Base
   end
 
   def caption
-    if (summary = @model.try(:caption) || @actor.extensions&.dig("summary"))
-      span class: "card-subtitle text-muted" do
+    summary = @model.try(:caption) || @actor.extensions&.dig("summary")
+    if summary.present?
+      p class: "text-muted" do
         sanitize summary.split("</p>", 2).first
       end
     end
   end
 
   def info_row
-    div class: "row" do
-      div class: "col" do
-        title
-        caption
-      end
-      div class: "col-auto" do
-        small do
-          credits
-        end
-      end
+    small do
+      caption
+      credits
     end
   end
 
   def actions
-    div class: "card-footer" do
-      div class: "row" do
-        div class: "col" do
-          open_button
-          whitespace
-          LikeButton(thing: @model, small: true)
-          whitespace
-          StatusBadges model: @model
-        end
-        div class: "col col-auto" do
-          BurgerMenu(small: true) do
-            DropdownItem(icon: "pencil", label: t("components.model_card.edit_button.text"), path: edit_model_path(@model), aria_label: translate("components.model_card.edit_button.label", name: @model.name)) if policy(@model).edit?
-            DropdownItem(icon: "trash", label: t("components.model_card.delete_button.text"), path: model_path(@model), method: :delete, aria_label: translate("components.model_card.delete_button.label", name: @model.name), confirm: translate("models.destroy.confirm")) if policy(@model).destroy?
-            DropdownItem(icon: "flag", label: t("general.report", type: ""), path: new_model_report_path(@model)) if SiteSettings.multiuser_enabled?
-          end
+    div class: "row" do
+      div class: "col" do
+        open_button
+        whitespace
+        LikeButton(thing: @model, small: true)
+        whitespace
+        StatusBadges model: @model
+      end
+      div class: "col col-auto" do
+        BurgerMenu(small: true, label: translate("components.model_card.action_menu.label")) do
+          DropdownItem(icon: "pencil", label: t("components.model_card.edit_button.text"), path: edit_model_path(@model), aria_label: translate("components.model_card.edit_button.label", name: @model.name)) if policy(@model).edit?
+          DropdownItem(icon: "trash", label: t("components.model_card.delete_button.text"), path: model_path(@model), method: :delete, aria_label: translate("components.model_card.delete_button.label", name: @model.name), confirm: translate("models.destroy.confirm")) if policy(@model).destroy?
+          DropdownItem(icon: "flag", label: t("general.report", type: ""), path: new_model_report_path(@model)) if SiteSettings.multiuser_enabled?
         end
       end
     end

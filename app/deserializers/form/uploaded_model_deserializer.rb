@@ -4,7 +4,7 @@ module Form
       return nil unless @params
       allowed = @params.require(:model).permit(
         :name,
-        :creator_id,
+        :creator,
         :library,
         :license,
         :sensitive,

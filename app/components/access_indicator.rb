@@ -9,12 +9,22 @@ class Components::AccessIndicator < Components::Base
   end
 
   def render?
-    SiteSettings.multiuser_enabled? && !@object.remote? && (current_user&.is_moderator? || current_user&.owns?(@object))
+    SiteSettings.multiuser_enabled? && (current_user&.is_moderator? || current_user&.owns?(@object) || @object.remote?)
   end
 
   def view_template
     span do
-      if @object.private?
+      if @object.remote?
+        if @icon
+          span(class: "text-success") do
+            span(title: @object.fedipub_actor.at_address) { "⁂" }
+          end
+        end
+        whitespace
+        if @text
+          a(href: @object.fedipub_actor.profile_url) { @object.fedipub_actor.at_address }
+        end
+      elsif @object.private?
         span(class: "text-danger") { Icon(icon: "lock-fill", label: t("general.private")) } if @icon
         if @text
           whitespace

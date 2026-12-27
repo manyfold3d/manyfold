@@ -11,8 +11,10 @@ $bootstrap-icons-font-dir: "bootstrap-icons/font/fonts" !default;
 $ra-font-path: "@infinizhen/rpg-awesome-continued/fonts" !default;
 @import '@infinizhen/rpg-awesome-continued/scss/rpg-awesome-continued';
 
+@import '~/stylesheets/src/creators';
 @import '~/stylesheets/src/layout';
 @import '~/stylesheets/src/libraries';
+@import '~/stylesheets/src/object_cards';
 @import '~/stylesheets/src/models';
 @import '~/stylesheets/src/model_files';
 @import '~/stylesheets/src/effects';
@@ -29,7 +31,27 @@ $ra-font-path: "@infinizhen/rpg-awesome-continued/fonts" !default;
 
 @import "driver.js/dist/driver.css";
 
+@import '~/stylesheets/components/card';
 @import '~/stylesheets/components/comment';
+@import '~/stylesheets/components/contained_image_with_backdrop';
+@import '~/stylesheets/components/link_list';
+@import '~/stylesheets/components/preview_frame';
+
+@media (prefers-color-scheme: dark) {
+  a:hover {
+    color: var(--bs-light-text-emphasis);
+  }
+}
+@media (prefers-color-scheme: light) {
+  a:hover {
+    color: var(--bs-dark-text-emphasis);
+  }
+}
+
+div.turbo-progress-bar {
+  height: 0.3rem;
+  @extend .bg-info;
+}
 
 .ts-control {
 	padding: 1px;
@@ -50,7 +72,12 @@ p.notice:empty {
 }
 
 #navbar>ul.navbar-nav>li>a.nav-link {
-	color: var(--bs-navbar-hover-color) !important;
+  color: darken(color-contrast($primary), 15%);
+
+  &:hover,
+  &.active {
+    color: color-contrast($primary);
+  }
 }
 
 span.obfuscated {
@@ -64,4 +91,10 @@ span.deobfuscated {
 .series-nav {
   display: flex;
   justify-content: center;
+}
+
+.nav-link:focus-visible,
+.navbar-toggler:focus-visible,
+.dropdown-toggle:focus-visible {
+  outline: auto;
 }

@@ -49,6 +49,8 @@ nl:
     relationships_form:
       add:
     show:
+      action_menu:
+        label:
       convert: Converteren naar 3MF
       details_heading: Details
       download:

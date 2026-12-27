@@ -31,6 +31,8 @@ zh-CN:
       confirm: 这将删除磁盘上存在的相关文件。您确定要继续吗？
       success: 模型已删除！
     file:
+      action_menu:
+        label:
       delete: 删除文件
       edit: 编辑文件
       open_button:
@@ -95,6 +97,8 @@ zh-CN:
     scan:
       success: 模型扫描开始
     show:
+      action_menu:
+        label:
       download_preparing: 正在准备下载，请稍候。
       download_requested: 正在准备文件，如未自动开始下载，请刷新页面后再次点击。
       files: 文件

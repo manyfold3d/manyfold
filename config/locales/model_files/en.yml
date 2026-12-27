@@ -49,6 +49,8 @@ en:
     relationships_form:
       add: Add a new file relationship
     show:
+      action_menu:
+        label: File actions
       convert: Convert to 3MF
       details_heading: File Details
       download:

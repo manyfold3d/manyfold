@@ -1,7 +1,7 @@
-<%= PageTitle title: t(".title"), breadcrumbs: {
+<%= current_user.is_moderator? ? content_tag(:h3, t(".title")) : PageTitle(title: t(".title"), breadcrumbs: {
       t("doorkeeper_applications.index.title") => doorkeeper_applications_path,
       t("doorkeeper_applications.show.title") => doorkeeper_application_path(@application)
-    } %>
+    }) %>
 
 <%= form_with model: [@application, @token], class: "container-md tabular-form" do |form| %>
   <%= select_input_row form, :expires_in,

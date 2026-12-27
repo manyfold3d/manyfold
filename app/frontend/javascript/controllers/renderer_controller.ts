@@ -2,7 +2,7 @@ import { Controller } from '@hotwired/stimulus'
 import { ObjectPreview } from '../src/object_preview'
 
 // Connects to data-controller="renderer"
-export default class extends Controller {
+export default class extends Controller<HTMLCanvasElement> {
   preview: ObjectPreview
 
   connect (): void {

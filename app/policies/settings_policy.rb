@@ -3,6 +3,10 @@ class SettingsPolicy < ApplicationPolicy
     update?
   end
 
+  def organization?
+    update?
+  end
+
   def analysis?
     update?
   end

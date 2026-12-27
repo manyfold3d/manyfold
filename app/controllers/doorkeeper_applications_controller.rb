@@ -1,4 +1,5 @@
 class DoorkeeperApplicationsController < ApplicationController
+  layout -> { current_user.is_moderator? ? "settings" : nil }
   before_action :get_application, except: [:index, :new, :create]
 
   def index

@@ -19,7 +19,7 @@ class Components::ListsCard < Components::Base
   end
 
   def view_template
-    Card title: t("components.lists_card.title"), variant: :secondary do
+    Card title: t("components.lists_card.title") do
       div class: "card-text" do
         on_lists if @on_lists.any?
         add_dropdown

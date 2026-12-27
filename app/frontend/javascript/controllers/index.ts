@@ -11,6 +11,8 @@ import CocoonedController from './cocooned_controller'
 import CollectionInputController from './collection_input_controller'
 import CopyTextController from './copy_text_controller'
 import EditableController from './editable_controller'
+import F3dRendererController from './f3d_renderer_controller'
+import I18nController from './i18n_controller'
 import KiriMotoController from './kiri_moto_controller'
 import ModelSelectController from './model_select_controller'
 import ObfuscatedTextController from './obfuscated_text_controller'
@@ -18,6 +20,7 @@ import ParsePreviewController from './parse_preview_controller'
 import RendererController from './renderer_controller'
 import SearchableSelectController from './searchable_select_controller'
 import StorageServiceController from './storage_service_controller'
+import SoftwareUpdatedModalController from './software_updated_modal_controller'
 import TagInputController from './tag_input_controller'
 import TagSectionController from './tag_section_controller'
 import TourController from './tour_controller'
@@ -30,12 +33,15 @@ application.register('cocooned', CocoonedController)
 application.register('collection-input', CollectionInputController)
 application.register('copy-text', CopyTextController)
 application.register('editable', EditableController)
+application.register('f3d-renderer', F3dRendererController)
+application.register('i18n', I18nController)
 application.register('kiri-moto', KiriMotoController)
 application.register('model-select', ModelSelectController)
 application.register('obfuscated-text', ObfuscatedTextController)
 application.register('parse-preview', ParsePreviewController)
 application.register('renderer', RendererController)
 application.register('searchable-select', SearchableSelectController)
+application.register('software-updated-modal', SoftwareUpdatedModalController)
 application.register('storage-service', StorageServiceController)
 application.register('tag-input', TagInputController)
 application.register('tag-section', TagSectionController)

@@ -4,7 +4,7 @@ class Components::LinkList < Components::Base
   include Phlex::Rails::Helpers::LinkTo
 
   register_value_helper :policy
-  register_output_helper :sanitize
+  register_value_helper :sanitize
 
   def initialize(links:, icons: true)
     @links = links
@@ -13,14 +13,14 @@ class Components::LinkList < Components::Base
 
   def view_template
     return if @links.empty?
-    ul class: "list-unstyled" do
+    ul class: "link-list-component" do
       @links.each do |link|
         if link.valid?
           li do
             Icon(icon: "link-45deg", role: "presentation") if @icons
             whitespace
             link_to(
-              sanitize(link.text) || t("sites.%{site}" % {site: link.site}, default: "%{site}" % {site: link.site}),
+              sanitize(link.text).presence || t("sites.%{site}" % {site: link.site}, default: "%{site}" % {site: link.site}),
               link.url,
               rel: "noreferrer"
             )

@@ -1,0 +1,28 @@
+.creator-header {
+
+	text-shadow:
+		0px -1px $card-bg,
+		0px 1px $card-bg,
+		1px 0px $card-bg,
+		-1px 0px $card-bg,
+		1px 1px $card-bg,
+		-1px 1px $card-bg,
+		-1px -1px $card-bg,
+		1px -1px $card-bg;
+
+  #fediverse-handle,
+  #creator-metadata
+  {
+    @extend .ps-1;
+    @extend .bg-dark;
+    @extend .rounded;
+
+    --bs-bg-opacity: 0.8;
+  }
+
+  #creator-metadata
+  {
+    @extend .p-2;
+  }
+
+}

@@ -5,9 +5,9 @@ es:
       collection:
         ai_indexable: Permitir el uso para el entrenamiento de IA
         caption: Subtítulo
-        collection_id: Colección Principal
+        collection: Colección Principal
         cover: Imagen de portada
-        creator_id:
+        creator:
           few: Creadores
           many: Creadores
           one: Creador
@@ -17,7 +17,7 @@ es:
         indexable: Permitir la indexación de búsquedas
         name: Nombre
         notes: Descripción
-        preview_model_id: Vista previa del modelo
+        preview_model: Vista previa del modelo
       creator:
         ai_indexable: Permitir el uso para el entrenamiento de IA
         avatar: Avatar
@@ -103,11 +103,11 @@ es:
       model:
         ai_indexable: Permitir el uso para el entrenamiento de IA
         caption: Subtítulo
-        creator_id: Creador
+        creator: Creador
         entrypoint: Punto de entrada
         entrypoint_fragment: Fragmento de punto de entrada
         indexable: Permitir la indexación de búsquedas
-        library_id: Biblioteca
+        library: Biblioteca
         license: Licencia
         name: Nombre
         notes: Descripción
@@ -510,6 +510,19 @@ es:
   components:
     actor_card:
       non_manyfold_account: Esta no es una cuenta Manyfold. Puedes seguirla, pero probablemente no ocurra nada interesante, al menos por ahora.
+    collection_card:
+      action_menu:
+        label:
+      collections_button:
+        label: Mostrar subcolecciones en %{name}
+        remote_label: Mostrar subcolecciones locales en %{name}
+      delete_button:
+        label: Borrar colección %{name}
+      edit_button:
+        label: Editar colección %{name}
+      models_button:
+        label: Mostrar modelos en %{name}
+        remote_label: Mostrar modelos locales en %{name}
     column_header:
       current_sort: Ordenar por
       sort_by: Ordenar por
@@ -552,7 +565,8 @@ es:
       select_slide: Elija la imagen que desea mostrar
       slide_label: "%{name} (%{index} de %{count})"
     kiri_moto:
-      save:
+      filename: Archivo
+      save: Guardar el archivo fragmentado
     like_button:
       like: Me gusta
       unlike: No me gusta
@@ -566,6 +580,8 @@ es:
     modal:
       close: Cerrar
     model_card:
+      action_menu:
+        label:
       delete_button:
         label: Borrar modelo %{name}
         text: Borrar
@@ -601,6 +617,10 @@ es:
       title: Sintaxis de búsqueda
       unset: Utilice "set?" para consultar si un campo concreto está establecido, y añada "not" para encontrar lo contrario.
       without_tag: Utilice "!tag" para encontrar modelos sin una etiqueta específica
+    software_updated_modal:
+      donate_html:
+      title:
+      usage_html:
     sort_menu:
       name: Título
       recent: Más reciente
@@ -630,7 +650,7 @@ es:
         invalid_request:
           invalid_code_challenge: Es necesario impugnar el código.
           missing_param: 'Missing required parameter: %{value}.'
-          multiple_client_auth_methods: La solicitud utiliza más de un mecanismo para autenticar al cliente.
+          multiple_client_auth_methods: La solicitud utiliza más de un mecanis  mo para autenticar al cliente.
           request_not_authorized: Request need to be authorized. Required parameter for authorizing request is missing or invalid.
           unknown: La petición no tiene un parámetro obligatorio, incluye un valor de parámetro incompatible, o tiene un formato incorrecto.
         invalid_scope: El scope solicitado no es válido, es desconocido, o tiene un formato incorrecto.
@@ -801,6 +821,7 @@ es:
       convert: Conversión de archivos
       edit: Editar contenido
       preview_frame: Mostrar como vista previa
+      slice: Laminar
       thumbnail: Imágenes en miniatura
     handlers:
       assimp: Assimp
@@ -811,7 +832,7 @@ es:
       iframe_tag: HTML con marcos
       image_tag: Etiqueta HTML
       imagemagick: ImageMagick
-      kiri_moto:
+      kiri_moto: Kiri:Moto
       kramdown: Markdown
       plaintext: Texto sin formato
       plaintext_form: Formulario sencillo
@@ -1006,6 +1027,7 @@ es:
       moderation_heading: Moderación
       moderation_settings_title: Ajustes de moderación
       organization: Organización
+      overview:
       performance: Panel de rendimiento
       pghero: PgHero
       restart_required: "¡Es necesario reiniciar el servidor para que se apliquen los cambios de configuración!"
@@ -1059,6 +1081,7 @@ es:
       video: Vídeos
     cheetah3d: Cheetah3D
     chitubox: Chitubox
+    cnc: CNC
     collada: Collada
     crealitybox: Creality Box
     ctb: Chitu
@@ -1083,6 +1106,7 @@ es:
     gzip: gzip
     hfp: HueForge
     html: HTML
+    hvs: HyVision Cubicon
     iam: Autodesk Inventor assembly
     ifc: Industry Foundation Classes
     iges: IGES
@@ -1109,6 +1133,9 @@ es:
     mpeg: MPEG
     mtl: Wavefront MTL
     nanodlp: NanoDLP
+    nc: NC
+    ncd: Techno CNC
+    ngc: LinuxCNC
     nrrd: NRRD («datos ráster casi sin procesar»)
     obj: Wavefront OBJ
     'off': Formato de archivo objeto
@@ -1119,6 +1146,9 @@ es:
     prz: Phrozen
     pts: Nube de puntos
     rar: RAR
+    rml: Roland CNC
+    rsla: Raster SLA
+    sbp: ShopBot
     scad: OpenSCAD
     sevenz: 7-Zip
     sketchup: SketchUp
@@ -1138,8 +1168,9 @@ es:
     tiff: TIFF
     voxl: Dragonfruit
     vrml: VRML
+    vsla: Vector SLA
     vtk: VTK Legacy
-    vtkhdf:
+    vtkhdf: VTK HDF5
     vtp: VTK XML
     webm: WebM
     webp: WebP

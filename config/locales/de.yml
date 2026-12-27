@@ -5,9 +5,9 @@ de:
       collection:
         ai_indexable: Verwendung für KI-Training zulassen
         caption: Beschreibung
-        collection_id: Übergeordnete Kollektion
+        collection: Übergeordnete Kollektion
         cover: Titelbild
-        creator_id:
+        creator:
           few: Autoren
           many: Autoren
           one: Autor
@@ -17,7 +17,7 @@ de:
         indexable: Suchindizierung zulassen
         name: Name
         notes: Beschreibung
-        preview_model_id: Vorschau Modell
+        preview_model: Vorschau Modell
       creator:
         ai_indexable: Verwendung für KI-Training zulassen
         avatar: Avatar-Bild
@@ -103,11 +103,11 @@ de:
       model:
         ai_indexable: Verwendung für KI-Training zulassen
         caption: Bildunterschrift
-        creator_id: Autor
+        creator: Autor
         entrypoint: Einstiegspunkt
         entrypoint_fragment: Einstiegspunkt-Fragment
         indexable: Suchindizierung zulassen
-        library_id: Sammlung
+        library: Sammlung
         license: Lizenz
         name: Name
         notes: Beschreibung
@@ -512,6 +512,19 @@ de:
   components:
     actor_card:
       non_manyfold_account: Dies ist kein Manyfold-Konto; Du kannst ihm folgen, aber wahrscheinlich wird nichts Interessantes passieren, zumindest im Moment.
+    collection_card:
+      action_menu:
+        label:
+      collections_button:
+        label: Untersammlungen in %{name} anzeigen
+        remote_label: Lokale Untersammlungen in %{name} anzeigen
+      delete_button:
+        label: Sammlung %{name} löschen
+      edit_button:
+        label: Sammlung %{name} bearbeiten
+      models_button:
+        label: Modelle in %{name} anzeigen
+        remote_label: Lokale Modelle in %{name} anzeigen
     column_header:
       current_sort: Aktive Sortierung
       sort_by: Sortieren nach
@@ -554,6 +567,7 @@ de:
       select_slide: Bild zum Anzeigen auswählen
       slide_label: "%{name} (%{index} von %{count})"
     kiri_moto:
+      filename: Dateiname
       save:
     like_button:
       like: Like
@@ -568,6 +582,8 @@ de:
     modal:
       close: Schließen
     model_card:
+      action_menu:
+        label:
       delete_button:
         label: Lösche modell %{name}
         text: Löschen
@@ -603,6 +619,10 @@ de:
       title: Suchsyntax
       unset: Verwende "set?", um abzufragen, ob ein bestimmtes Feld gesetzt ist, und füge "not" hinzu, um das Gegenteil festzustellen.
       without_tag: Verwende "!tag", um Modelle ohne ein bestimmtes Tag zu finden
+    software_updated_modal:
+      donate_html:
+      title:
+      usage_html:
     sort_menu:
       name: Titel
       recent: Neueste
@@ -807,6 +827,7 @@ de:
       convert: Dateikonvertierung
       edit: Inhalt bearbeiten
       preview_frame: Als Vorschau anzeigen
+      slice:
       thumbnail: Miniaturbilder
     handlers:
       assimp: Assimp
@@ -1012,6 +1033,7 @@ de:
       moderation_heading: Moderation
       moderation_settings_title: Moderationseinstellungen
       organization: Organisation
+      overview:
       performance: Leistungs-Dashboard
       pghero: PgHero
       restart_required: Um die Konfigurationsänderungen zu übernehmen, muss der Server neu gestartet werden!
@@ -1067,6 +1089,7 @@ de:
       video:
     cheetah3d:
     chitubox:
+    cnc:
     collada:
     crealitybox:
     ctb:
@@ -1091,6 +1114,7 @@ de:
     gzip:
     hfp:
     html:
+    hvs:
     iam:
     ifc:
     iges:
@@ -1117,6 +1141,9 @@ de:
     mpeg:
     mtl:
     nanodlp:
+    nc:
+    ncd:
+    ngc:
     nrrd:
     obj:
     'off':
@@ -1127,6 +1154,9 @@ de:
     prz:
     pts:
     rar:
+    rml:
+    rsla:
+    sbp:
     scad:
     sevenz:
     sketchup:
@@ -1146,6 +1176,7 @@ de:
     tiff:
     voxl:
     vrml:
+    vsla:
     vtk:
     vtkhdf:
     vtp:

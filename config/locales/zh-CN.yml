@@ -5,9 +5,9 @@ zh-CN:
       collection:
         ai_indexable: 允许用于 AI 训练
         caption: 标题
-        collection_id: 父合集
+        collection: 父合集
         cover:
-        creator_id:
+        creator:
           few: 创作者
           many: 创作者
           one: 创作者
@@ -17,7 +17,7 @@ zh-CN:
         indexable: 允许搜索索引
         name: 名称
         notes: 说明
-        preview_model_id:
+        preview_model:
       creator:
         ai_indexable: 允许用于 AI 训练
         avatar: 头像
@@ -103,11 +103,11 @@ zh-CN:
       model:
         ai_indexable: 允许用于 AI 训练
         caption: 标题
-        creator_id: 创作者
+        creator: 创作者
         entrypoint:
         entrypoint_fragment:
         indexable: 允许搜索索引
-        library_id: 资料库
+        library: 资料库
         license: 许可证
         name: 名称
         notes: 说明
@@ -510,6 +510,19 @@ zh-CN:
   components:
     actor_card:
       non_manyfold_account: 这不是一个 Manyfold 账户；你可以关注它，但目前可能不会发生什么有趣的事情。
+    collection_card:
+      action_menu:
+        label:
+      collections_button:
+        label: 显示 %{name} 中的子集
+        remote_label: 在 %{name} 中显示本地模型
+      delete_button:
+        label: 删除合集 %{name}
+      edit_button:
+        label: 编辑合集 %{name}
+      models_button:
+        label: 显示 %{name} 中的模型
+        remote_label: 在 %{name} 中显示本地模型
     column_header:
       current_sort:
       sort_by: 排序方式
@@ -552,6 +565,7 @@ zh-CN:
       select_slide: 选择要显示的图像
       slide_label:
     kiri_moto:
+      filename: 文件名
       save:
     like_button:
       like:
@@ -566,6 +580,8 @@ zh-CN:
     modal:
       close: 关闭
     model_card:
+      action_menu:
+        label:
       delete_button:
         label: 删除模型 %{name}
         text: 删除
@@ -601,6 +617,10 @@ zh-CN:
       title: 搜索语法
       unset: 使用 "set?" 查询特定字段是否已设置，添加 "not" 则可查找相反字段。
       without_tag: 使用 "!tag" 查找不带有特定 Tag 的模型
+    software_updated_modal:
+      donate_html:
+      title:
+      usage_html:
     sort_menu:
       name: 标题
       recent: 上传时间
@@ -797,6 +817,7 @@ zh-CN:
       convert:
       edit:
       preview_frame:
+      slice:
       thumbnail:
     handlers:
       assimp:
@@ -1002,6 +1023,7 @@ zh-CN:
       moderation_heading: 审核
       moderation_settings_title: 审核设置
       organization: 整理
+      overview:
       performance: 性能仪表板
       pghero: PgHero
       restart_required:
@@ -1055,6 +1077,7 @@ zh-CN:
       video:
     cheetah3d:
     chitubox:
+    cnc:
     collada:
     crealitybox:
     ctb:
@@ -1079,6 +1102,7 @@ zh-CN:
     gzip:
     hfp:
     html:
+    hvs:
     iam:
     ifc:
     iges:
@@ -1105,6 +1129,9 @@ zh-CN:
     mpeg:
     mtl:
     nanodlp:
+    nc:
+    ncd:
+    ngc:
     nrrd:
     obj:
     'off':
@@ -1115,6 +1142,9 @@ zh-CN:
     prz:
     pts:
     rar:
+    rml:
+    rsla:
+    sbp:
     scad:
     sevenz:
     sketchup:
@@ -1134,6 +1164,7 @@ zh-CN:
     tiff:
     voxl:
     vrml:
+    vsla:
     vtk:
     vtkhdf:
     vtp:

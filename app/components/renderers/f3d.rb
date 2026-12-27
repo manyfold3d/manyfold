@@ -15,11 +15,14 @@ class Components::Renderers::F3d < Components::Renderers::Base
   end
 
   def view_template
-    div class: "position-relative", data: {turbo_permanent: true} do
-      img src: model_model_file_path(@file.model, @file, format: @file.extension, derivative: :render), class: "card-img-top image-preview", alt: @file.name if @file.has_render?
+    url = model_model_file_path(@file.model, @file, format: @file.extension, derivative: :render) if @file.has_render?
+    div class: "card border-0 h-100 w-100", data: {turbo_permanent: true} do
+      if url
+        div class: "card-img-top card-img-top-background", style: "background-image: url(#{url})"
+        img src: url, class: "card-img-top image-preview", alt: @file.name
+      end
       canvas id: "file-#{@file.to_param}",
-        class: "object-preview position-relative",
-        tabindex: "0",
+        class: "object-preview position-absolute",
         data: {
           controller: "f3d-renderer",
           preview_url: model_model_file_raw_path(@file.model, @file.filename),
@@ -34,11 +37,11 @@ class Components::Renderers::F3d < Components::Renderers::Base
           render_style: @settings["render_style"],
           auto_load: ((@file.size || 9_999_999.megabytes) < (@settings["auto_load_max_size"] || 9_999_999).megabytes) ? "true" : "false"
         }
-      div class: "p-0 btn btn-secondary load-progress object-preview-progress position-absolute start-50 #{@loading_bar_position_classes}", role: "presentation" do
+      button class: "p-0 btn btn-secondary load-progress object-preview-progress position-absolute start-50 #{@loading_bar_position_classes}", tabindex: "0", role: "presentation" do
         div class: "progress-bar bg-info progress-bar-animated progress-bar-striped", role: "progressbar", style: "width: 0%; height: 100%",
           aria_label: "Loading progress", aria_valuenow: "0", aria_valuemin: "0", aria_valuemax: "100"
         span class: "progress-label position-absolute top-50 start-50 translate-middle", role: "button" do
-          Icon icon: "box"
+          Icon icon: "badge-3d-fill", label: "3D", role: "presentation"
           whitespace
           span { t("renderer.load") }
           whitespace

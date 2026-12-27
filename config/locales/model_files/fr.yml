@@ -49,6 +49,8 @@ fr:
     relationships_form:
       add:
     show:
+      action_menu:
+        label:
       convert: Convertir en 3MF
       details_heading: Détails
       download:

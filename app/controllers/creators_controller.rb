@@ -44,6 +44,7 @@ class CreatorsController < ApplicationController
         @models = @filter.models(@models) if @filter.any?
         prepare_model_list
         @additional_filters = {creator: @creator}
+        @collections = policy_scope(@creator.collections)
         render layout: "card_list_page"
       end
       format.oembed { render json: OEmbed::CreatorSerializer.new(@creator, helpers.oembed_params).serialize }
@@ -54,7 +55,6 @@ class CreatorsController < ApplicationController
   def new
     authorize Creator
     @creator = Creator.new
-    @title = t("creators.general.new")
     flash.keep(:return_after_new)
   end
 
@@ -133,11 +133,9 @@ class CreatorsController < ApplicationController
     if params[:id] == "0"
       @creator = nil
       authorize Creator
-      @title = t(".unknown")
     else
       @creator = @linkable = policy_scope(Creator).find_param(params[:id])
       authorize @creator
-      @title = @creator.name
     end
   end
 

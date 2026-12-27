@@ -11,7 +11,7 @@ class Components::ReportButton < Components::Base
       icon: "flag",
       href: @path,
       label: t("general.report", type: @object.model_name.human),
-      variant: "outline-warning",
+      variant: "warning",
       nofollow: true
     )
   end

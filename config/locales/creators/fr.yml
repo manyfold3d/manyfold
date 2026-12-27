@@ -4,6 +4,8 @@ fr:
     create:
       success: Détails du nouveau créateur sauvegardés.
     creator:
+      action_menu:
+        label:
       collections_button:
         label: Afficher les collections par %{name}
         remote_label:
@@ -35,14 +37,10 @@ fr:
     general:
       edit: Modifier le créateur
       new: Nouveau créateur
-    get_creator:
-      unknown: Inconnu
     index:
       skip_creators: Sauter la liste des créateurs
+      unassigned_html:
     show:
       edit: Modifier le profil du créateur
-    unassigned:
-      caption: Tous les modèles sans créateur connu.
-      name: Non attribué
     update:
       success: Détails du créateur sauvegardés.

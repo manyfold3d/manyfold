@@ -5,19 +5,19 @@ lt:
       collection:
         ai_indexable: Leisti naudoti dirbtinio intelekto mokymui
         caption: Antraštė
-        collection_id:
+        collection:
         cover: Viršelis
-        creator_id:
-          few: Autoriai
+        creator:
+          few: Autorių
           many: Autorių
           one: Autorius
-          other: Autoriai
-          two: Autoriai
+          other: Autorių
+          two: Autorių
           zero: Autorių
         indexable: Leisti indeksavimą paieškos tikslais
         name: Pavadinimas
         notes: Aprašymas
-        preview_model_id: Modelio peržiūra
+        preview_model: Modelio peržiūra
       creator:
         ai_indexable: Leisti naudoti dirbtinio intelekto mokymui
         avatar:
@@ -103,11 +103,11 @@ lt:
       model:
         ai_indexable: Leisti naudoti dirbtinio intelekto mokymui
         caption: Antraštė
-        creator_id: Autorius
+        creator: Autorius
         entrypoint: Pradžios taškas
         entrypoint_fragment:
         indexable: Leisti indeksavimą paieškos tikslais
-        library_id: Biblioteka
+        library: Biblioteka
         license: Licencija
         name: Pavadinimas
         notes: Aprašymas
@@ -510,6 +510,19 @@ lt:
   components:
     actor_card:
       non_manyfold_account:
+    collection_card:
+      action_menu:
+        label:
+      collections_button:
+        label:
+        remote_label:
+      delete_button:
+        label:
+      edit_button:
+        label:
+      models_button:
+        label:
+        remote_label:
     column_header:
       current_sort:
       sort_by:
@@ -552,6 +565,7 @@ lt:
       select_slide:
       slide_label:
     kiri_moto:
+      filename: Failo pavadinimas
       save:
     like_button:
       like:
@@ -566,6 +580,8 @@ lt:
     modal:
       close:
     model_card:
+      action_menu:
+        label:
       delete_button:
         label:
         text:
@@ -601,6 +617,10 @@ lt:
       title:
       unset:
       without_tag:
+    software_updated_modal:
+      donate_html:
+      title:
+      usage_html:
     sort_menu:
       name:
       recent:
@@ -797,6 +817,7 @@ lt:
       convert:
       edit:
       preview_frame:
+      slice:
       thumbnail:
     handlers:
       assimp:
@@ -1002,6 +1023,7 @@ lt:
       moderation_heading:
       moderation_settings_title:
       organization:
+      overview:
       performance:
       pghero:
       restart_required:
@@ -1055,6 +1077,7 @@ lt:
       video:
     cheetah3d:
     chitubox:
+    cnc:
     collada:
     crealitybox:
     ctb:
@@ -1079,6 +1102,7 @@ lt:
     gzip:
     hfp:
     html:
+    hvs:
     iam:
     ifc:
     iges:
@@ -1105,6 +1129,9 @@ lt:
     mpeg:
     mtl:
     nanodlp:
+    nc:
+    ncd:
+    ngc:
     nrrd:
     obj:
     'off':
@@ -1115,6 +1142,9 @@ lt:
     prz:
     pts:
     rar:
+    rml:
+    rsla:
+    sbp:
     scad:
     sevenz:
     sketchup:
@@ -1134,6 +1164,7 @@ lt:
     tiff:
     voxl:
     vrml:
+    vsla:
     vtk:
     vtkhdf:
     vtp:

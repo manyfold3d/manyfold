@@ -31,6 +31,8 @@ cs:
       confirm: Tím se odstraní související soubory, pokud na disku existují. Určitě chcete pokračovat?
       success: Model smazán!
     file:
+      action_menu:
+        label:
       delete: Smazat soubor
       edit: Upravit soubor
       open_button:
@@ -95,6 +97,8 @@ cs:
     scan:
       success: Spuštěna kontrola modelu.
     show:
+      action_menu:
+        label:
       download_preparing:
       download_requested:
       files: Soubory

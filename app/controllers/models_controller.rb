@@ -183,7 +183,6 @@ class ModelsController < ApplicationController
   def bulk_update
     authorize Model
     hash = bulk_update_params
-    hash[:library_id] = hash.delete(:new_library_id) if hash[:new_library_id]
     add_tags = Set.new(hash.delete(:add_tags))
     remove_tags = Set.new(hash.delete(:remove_tags))
 
@@ -267,7 +266,6 @@ class ModelsController < ApplicationController
   def get_model
     @model = @linkable = policy_scope(Model).find_param(params[:id])
     authorize @model
-    @title = @model.name
   end
 
   def get_creators_and_collections

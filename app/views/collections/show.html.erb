@@ -7,8 +7,9 @@
 
 <%= content_for :page_header do %>
   <%= PageTitle title: @collection.name, heading: false, breadcrumbs: {
-        Collection.model_name.human(count: 100) => collections_path
-      } %>
+        Collection.model_name.human(count: 100) => collections_path,
+        @collection.collection&.name => (collection_path(@collection.collection) if @collection.collection)
+      }.compact %>
 <% end %>
 
 <%= content_for :items do %>
@@ -22,15 +23,15 @@
       <% end %>
       <div class="col col-auto">
         <%= content_tag(:div, class: "text-center") do %>
-          <h2>
+          <h1 class="fs-2">
             <%= @collection.name %>
-          </h2>
+          </h1>
           <p>
             <% if @collection.remote? %>
               <small class="text-secondary"><%= link_to @collection.fedipub_actor.at_address, @collection.fedipub_actor.profile_url, target: "new" %></small>
             <% elsif SiteSettings.federation_enabled? %>
               <small class="text-secondary">
-                <%= CopyableText(text: @collection.fedipub_actor.at_address, label: t("general.copy_fediverse_handle")) %>
+                <%= CopyableText(text: @collection.fedipub_actor.at_address, label: t("general.copy_fediverse_handle", handle: @collection.fedipub_actor.at_address)) %>
               </small>
             <% end %>
           </p>
@@ -39,7 +40,7 @@
       </div>
       <div class="col">
         <%= content_tag(:p, class: "lead") { @collection.caption } if @collection.caption %>
-        <%= content_tag(:p, class: "card-text") { markdownify @collection.notes } if @collection.notes %>
+        <%= content_tag(:p, class: "card-text") { Markdownify(md: @collection.notes) } if @collection.notes %>
         <% model_count = @models.count %>
         <p><%= "#{model_count} #{Model.model_name.human count: model_count}" %></p>
         <%= content_tag(:p) { t("general.followers", count: @collection.followers.count) } if SiteSettings.social_enabled? %>
@@ -51,6 +52,14 @@
       </div>
     </div>
   </div>
+  <% if @collections.any? %>
+    <h2><%= Collection.model_name.human count: 100 %></h2>
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 mb-4">
+      <%= render_component_collection Components::CollectionCard, :collection, @collections %>
+    </div>
+    <hr>
+    <h2><%= Model.model_name.human count: 100 %></h2>
+  <% end %>
 <% end %>
 
 <% content_for :actions do %>

@@ -4,7 +4,7 @@
   <% if SiteSettings.rules.presence %>
     <h2><%= t(".rules") %></h2>
     <div class="alert alert-warning">
-      <%= markdownify(SiteSettings.rules) %>
+      <%= Markdownify(md: SiteSettings.rules) %>
     </div>
     <p>
       <%= t(".rules_agree") %>

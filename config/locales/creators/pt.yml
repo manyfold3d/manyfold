@@ -4,6 +4,8 @@ pt:
     create:
       success:
     creator:
+      action_menu:
+        label:
       collections_button:
         label:
         remote_label:
@@ -35,14 +37,10 @@ pt:
     general:
       edit:
       new:
-    get_creator:
-      unknown:
     index:
       skip_creators:
+      unassigned_html:
     show:
       edit:
-    unassigned:
-      caption:
-      name:
     update:
       success:

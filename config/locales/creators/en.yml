@@ -4,6 +4,8 @@ en:
     create:
       success: New creator details saved.
     creator:
+      action_menu:
+        label: Creator actions
       collections_button:
         label: Show collections by %{name}
         remote_label: Show local collections by %{name}
@@ -35,14 +37,10 @@ en:
     general:
       edit: Edit Creator
       new: New Creator
-    get_creator:
-      unknown: Unknown
     index:
       skip_creators: Skip creator list
+      unassigned_html: "<a href='%{url}'>%{count} models</a> do not have a creator set."
     show:
       edit: Edit Creator Profile
-    unassigned:
-      caption: All the models without a known creator.
-      name: Unassigned
     update:
       success: Creator details saved.

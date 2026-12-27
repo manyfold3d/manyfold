@@ -65,43 +65,6 @@ module ApplicationHelper
     )
   end
 
-  def card(style, title = nil, options = {}, &content)
-    id = options[:id] || "card-#{SecureRandom.hex(4)}"
-    card_class = ["card", "mb-4", options[:class]].join(" ")
-    if options[:skip_link]
-      skiplink = skip_link(options[:skip_link][:target], options[:skip_link][:text])
-      card_class += " skip-link-container"
-    end
-    tag.div class: card_class, data: options[:data], id: id do
-      safe_join([
-        if title.present?
-          tag.div(class: "card-header text-white bg-#{style}") do
-            options[:collapse] ?
-              safe_join([
-                title,
-                tag.span(Icon(icon: "arrows-expand", label: t("general.expand")), class: "float-end d-#{options[:collapse]}-none"),
-                tag.a(
-                  nil,
-                  class: "link-unstyled stretched-link d-#{options[:collapse]}-none",
-                  "data-bs-toggle": "collapse",
-                  "data-bs-target": "##{id}-collapse",
-                  "aria-expanded": false,
-                  "aria-controls": "#{id}-collapse"
-                )
-              ]) :
-              title
-          end
-        end,
-        skiplink,
-        tag.div(class: "card-body #{"collapse d-#{options[:collapse]}-block" if options[:collapse]}", id: "#{id}-collapse") do
-          tag.div class: "card-text" do
-            yield
-          end
-        end
-      ].compact)
-    end
-  end
-
   def text_input_row(form, attribute, options = {})
     TextInputRow(
       form: form,
@@ -237,12 +200,6 @@ module ApplicationHelper
       class: "invalid-feedback d-block")
   end
 
-  def skip_link(target, text)
-    content_tag :div, class: "container-fluid skip-link text-bg-success p-2" do
-      link_to text, "##{target}", class: "text-reset", tabindex: 0
-    end
-  end
-
   def translate_with_locale_wrapper(key, **options)
     translate(key, **options) do |str, _key|
       str&.locale ? content_tag(:span, lang: str.locale) { sanitize str } : str
@@ -272,17 +229,6 @@ module ApplicationHelper
 
   def random_password
     (SecureRandom.base64(32) + "!0aB").chars.shuffle.join
-  end
-
-  def server_indicator(object, full_address: false)
-    actor = object.respond_to?(:fedipub_actor) ? object.fedipub_actor : object
-    return if !SiteSettings.federation_enabled? || actor.local?
-    link_to sanitize(actor.profile_url), class: "link-primary link-underline-opacity-0 link-underline-opacity-100-hover" do
-      safe_join([
-        "⁂",
-        sanitize(full_address ? actor.at_address : actor.server)
-      ], " ")
-    end
   end
 
   def oembed_params
@@ -322,23 +268,5 @@ module ApplicationHelper
       "tour-title" => title,
       "tour-description" => description
     }.compact
-  end
-
-  def pagination
-    # i18n-tasks-use t('pagy.aria_label.nav')
-    # i18n-tasks-use t('pagy.aria_label.next')
-    # i18n-tasks-use t('pagy.aria_label.previous')
-    # i18n-tasks-use t('pagy.gap')
-    # i18n-tasks-use t('pagy.info_tag.multiple_pages')
-    # i18n-tasks-use t('pagy.info_tag.no_count')
-    # i18n-tasks-use t('pagy.info_tag.no_items')
-    # i18n-tasks-use t('pagy.info_tag.single_page')
-    # i18n-tasks-use t('pagy.input_nav_js')
-    # i18n-tasks-use t('pagy.item_name')
-    # i18n-tasks-use t('pagy.limit_tag_js')
-    # i18n-tasks-use t('pagy.next')
-    # i18n-tasks-use t('pagy.p11n')
-    # i18n-tasks-use t('pagy.previous')
-    @pagy&.series_nav(:bootstrap)&.html_safe # rubocop:disable Rails/OutputSafety, Rails/HelperInstanceVariable
   end
 end

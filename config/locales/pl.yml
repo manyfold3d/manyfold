@@ -5,9 +5,9 @@ pl:
       collection:
         ai_indexable:
         caption: Napis
-        collection_id:
+        collection:
         cover:
-        creator_id:
+        creator:
           few: Twórcy
           many: Twórcy
           one: Twórca
@@ -17,7 +17,7 @@ pl:
         indexable:
         name: Nazwa
         notes: Opis
-        preview_model_id:
+        preview_model:
       creator:
         ai_indexable:
         avatar:
@@ -103,11 +103,11 @@ pl:
       model:
         ai_indexable:
         caption: Napis
-        creator_id: Twórca
+        creator: Twórca
         entrypoint:
         entrypoint_fragment:
         indexable:
-        library_id: Biblioteka
+        library: Biblioteka
         license: Licencja
         name: Nazwa
         notes: Opis
@@ -510,6 +510,19 @@ pl:
   components:
     actor_card:
       non_manyfold_account: To nie jest konto Manyfold; możesz je zaobserwować, ale prawdopodobnie nic ciekawego się nie stanie, przynajmniej na razie.
+    collection_card:
+      action_menu:
+        label:
+      collections_button:
+        label: Pokaż podkolekcję w %{name}
+        remote_label:
+      delete_button:
+        label: Usuń kolekcję %{name}
+      edit_button:
+        label: Edytuj kolekcję %{name}
+      models_button:
+        label: Pokaż modele w %{name}
+        remote_label: Pokaż lokalne modele w %{name}
     column_header:
       current_sort:
       sort_by:
@@ -552,6 +565,7 @@ pl:
       select_slide: Wybierz obraz do wyświetlenia
       slide_label: "%{name} (%{index} z %{count})"
     kiri_moto:
+      filename: Nazwa pliku
       save:
     like_button:
       like:
@@ -566,6 +580,8 @@ pl:
     modal:
       close: Zamknij
     model_card:
+      action_menu:
+        label:
       delete_button:
         label: Usuń model %{name}
         text: Usuń
@@ -601,6 +617,10 @@ pl:
       title: Składnia Wyszukiwania
       unset:
       without_tag:
+    software_updated_modal:
+      donate_html:
+      title:
+      usage_html:
     sort_menu:
       name:
       recent:
@@ -797,6 +817,7 @@ pl:
       convert:
       edit:
       preview_frame:
+      slice:
       thumbnail:
     handlers:
       assimp:
@@ -1002,6 +1023,7 @@ pl:
       moderation_heading:
       moderation_settings_title:
       organization: Organizacja
+      overview:
       performance: Pulpit Wydajności
       pghero: PgHero
       restart_required:
@@ -1055,6 +1077,7 @@ pl:
       video:
     cheetah3d:
     chitubox:
+    cnc:
     collada:
     crealitybox:
     ctb:
@@ -1079,6 +1102,7 @@ pl:
     gzip:
     hfp:
     html:
+    hvs:
     iam:
     ifc:
     iges:
@@ -1105,6 +1129,9 @@ pl:
     mpeg:
     mtl:
     nanodlp:
+    nc:
+    ncd:
+    ngc:
     nrrd:
     obj:
     'off':
@@ -1115,6 +1142,9 @@ pl:
     prz:
     pts:
     rar:
+    rml:
+    rsla:
+    sbp:
     scad:
     sevenz:
     sketchup:
@@ -1134,6 +1164,7 @@ pl:
     tiff:
     voxl:
     vrml:
+    vsla:
     vtk:
     vtkhdf:
     vtp:

@@ -5,9 +5,9 @@ fr:
       collection:
         ai_indexable: Permettre l'utilisation pour l'entrainement d'IA
         caption: Légende
-        collection_id:
+        collection:
         cover:
-        creator_id:
+        creator:
           few: Créateurs
           many: Créateurs
           one: Créateur
@@ -17,7 +17,7 @@ fr:
         indexable: Autoriser l'indexation de la recherche
         name: Nom
         notes: Notes
-        preview_model_id:
+        preview_model:
       creator:
         ai_indexable:
         avatar: Avatar
@@ -105,11 +105,11 @@ fr:
       model:
         ai_indexable: Permettre l'utilisation pour l'entrainement d'IA
         caption: Légende
-        creator_id: Créateur
+        creator: Créateur
         entrypoint:
         entrypoint_fragment:
         indexable:
-        library_id: Bibliothèque
+        library: Bibliothèque
         license: Licence
         name: Nom
         notes: Description
@@ -512,6 +512,19 @@ fr:
   components:
     actor_card:
       non_manyfold_account: Il ne s'agit pas d'un compte Manyfold ; vous pouvez le suivre, mais il ne se passera probablement rien d'intéressant, du moins pour l'instant.
+    collection_card:
+      action_menu:
+        label:
+      collections_button:
+        label: Montrer les sous-collections dans %{name}
+        remote_label:
+      delete_button:
+        label: Supprimer la collection %{name}
+      edit_button:
+        label: Modifier la collection %{name}
+      models_button:
+        label: Voir les modèles dans %{name}
+        remote_label: Afficher les modèles locaux de %{name}
     column_header:
       current_sort: Activer le tri
       sort_by: Trier par
@@ -554,6 +567,7 @@ fr:
       select_slide: Choisir l'image à afficher
       slide_label: "%{name} (%{index} sur %{count})"
     kiri_moto:
+      filename: Nom de fichier
       save:
     like_button:
       like: Aimer
@@ -568,6 +582,8 @@ fr:
     modal:
       close: Fermer
     model_card:
+      action_menu:
+        label:
       delete_button:
         label: Supprimer le modèle %{name}
         text: Supprimer
@@ -603,6 +619,10 @@ fr:
       title: Syntaxe de recherche
       unset:
       without_tag:
+    software_updated_modal:
+      donate_html:
+      title:
+      usage_html:
     sort_menu:
       name: Titre
       recent: Le plus récent
@@ -799,6 +819,7 @@ fr:
       convert:
       edit:
       preview_frame:
+      slice:
       thumbnail:
     handlers:
       assimp:
@@ -1004,6 +1025,7 @@ fr:
       moderation_heading: Modération
       moderation_settings_title:
       organization: Organisation
+      overview:
       performance: Tableau de bord des performances
       pghero: PgHero
       restart_required:
@@ -1057,6 +1079,7 @@ fr:
       video:
     cheetah3d:
     chitubox:
+    cnc:
     collada:
     crealitybox:
     ctb:
@@ -1081,6 +1104,7 @@ fr:
     gzip:
     hfp:
     html:
+    hvs:
     iam:
     ifc:
     iges:
@@ -1107,6 +1131,9 @@ fr:
     mpeg:
     mtl:
     nanodlp:
+    nc:
+    ncd:
+    ngc:
     nrrd:
     obj:
     'off':
@@ -1117,6 +1144,9 @@ fr:
     prz:
     pts:
     rar:
+    rml:
+    rsla:
+    sbp:
     scad:
     sevenz:
     sketchup:
@@ -1136,6 +1166,7 @@ fr:
     tiff:
     voxl:
     vrml:
+    vsla:
     vtk:
     vtkhdf:
     vtp:

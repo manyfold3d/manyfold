@@ -2,47 +2,32 @@
 
 <div class="row">
   <div class="col-md-4">
-    <div class="card mb-3">
-      <div class="card-header">
-        <%= t ".registration" %>
-      </div>
-      <div class="card-body">
-        <p><%= FaspClient::Provider.human_attribute_name(:created_at) %>: <%= @provider.created_at %></p>
-        <p><%= FaspClient::Provider.human_attribute_name(:status) %>: <%= @provider.status %></p>
-      </div>
-    </div>
+    <%= Card title: t(".registration") do %>
+      <p><%= FaspClient::Provider.human_attribute_name(:created_at) %>: <%= @provider.created_at %></p>
+      <p><%= FaspClient::Provider.human_attribute_name(:status) %>: <%= @provider.status %></p>
+    <% end %>
   </div>
   <div class="col-md-4">
-    <div class="card mb-3">
-      <div class="card-header">
-        <%= t ".links" %>
-      </div>
-      <div class="card-body">
-        <ul>
-          <% if @provider.privacy_policy.any? %>
-            <li><%= link_to FaspClient::Provider.human_attribute_name(:privacy_policy), sanitize(@provider.privacy_policy.first["url"]) %></li>
-          <% end %>
-          <% if @provider.sign_in_url %>
-            <li><%= link_to FaspClient::Provider.human_attribute_name(:sign_in_url), sanitize(@provider.sign_in_url) %></li>
-          <% end %>
-        </ul>
-      </div>
-    </div>
+    <%= Card title: t(".links") do %>
+      <ul>
+        <% if @provider.privacy_policy.any? %>
+          <li><%= link_to FaspClient::Provider.human_attribute_name(:privacy_policy), sanitize(@provider.privacy_policy.first["url"]) %></li>
+        <% end %>
+        <% if @provider.sign_in_url %>
+          <li><%= link_to FaspClient::Provider.human_attribute_name(:sign_in_url), sanitize(@provider.sign_in_url) %></li>
+        <% end %>
+      </ul>
+    <% end %>
   </div>
   <div class="col-md-4">
-    <div class="card mb-3">
-      <div class="card-header">
-        <%= t ".contact_details" %>
-      </div>
-      <div class="card-body">
-        <% if @provider.contact_email %>
-          <p><%= FaspClient::Provider.human_attribute_name(:contact_email) %>: <%= link_to sanitize(@provider.contact_email), "mailto:#{@provider.contact_email}" %></p>
-        <% end %>
-        <% if @provider.fediverse_account %>
-          <p><%= FaspClient::Provider.human_attribute_name(:fediverse_account) %>: <%= sanitize(@provider.fediverse_account) %></p>
-        <% end %>
-      </div>
-    </div>
+    <%= Card title: t(".contact_details") do %>
+      <% if @provider.contact_email %>
+        <p><%= FaspClient::Provider.human_attribute_name(:contact_email) %>: <%= link_to sanitize(@provider.contact_email), "mailto:#{@provider.contact_email}" %></p>
+      <% end %>
+      <% if @provider.fediverse_account %>
+        <p><%= FaspClient::Provider.human_attribute_name(:fediverse_account) %>: <%= sanitize(@provider.fediverse_account) %></p>
+      <% end %>
+    <% end %>
   </div>
 </div>
 

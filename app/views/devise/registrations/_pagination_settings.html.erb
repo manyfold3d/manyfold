@@ -1,7 +1,6 @@
 <%= form.fields_for :pagination_settings do |pagination_settings_form| %>
-  <div class="card mb-2">
-    <h3 class="card-header"><%= t(".heading") %></h3>
-    <div class="card-body tabular-form">
+  <%= Card title: t(".heading") do %>
+    <div class="tabular-form">
       <%= SelectInputRow form: form, attribute: :sort_order, label: User.human_attribute_name(:sort_order), select_options: [
             [t("components.sort_menu.name"), "name"],
             [t("components.sort_menu.recent"), "recent"],
@@ -14,5 +13,5 @@
         <%= pagination_settings_form.number_field :per_page, value: pagination_settings["per_page"], in: 1..100, class: "form-control" %>
       </div>
     </div>
-  </div>
+  <% end %>
 <% end %>

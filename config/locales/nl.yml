@@ -5,9 +5,9 @@ nl:
       collection:
         ai_indexable: Gebruik voor AI-training toestaan
         caption: Onderschrift
-        collection_id:
+        collection:
         cover:
-        creator_id:
+        creator:
           few: Makers
           many: Makers
           one: Maker
@@ -17,7 +17,7 @@ nl:
         indexable: Indexering voor zoekopdrachten toestaan
         name: Naam
         notes: Notities
-        preview_model_id:
+        preview_model:
       creator:
         ai_indexable: Gebruik voor AI-training toestaan
         avatar: Avatar afbeelding
@@ -103,11 +103,11 @@ nl:
       model:
         ai_indexable: Gebruik voor AI-training toestaan
         caption: Onderschrift
-        creator_id: Maker
+        creator: Maker
         entrypoint:
         entrypoint_fragment:
         indexable: Indexering voor zoekopdrachten toestaan
-        library_id: Bibliotheek
+        library: Bibliotheek
         license: Licentie
         name: Naam
         notes: Beschrijving
@@ -510,6 +510,19 @@ nl:
   components:
     actor_card:
       non_manyfold_account:
+    collection_card:
+      action_menu:
+        label:
+      collections_button:
+        label: Toon subcollecties in %{name}
+        remote_label:
+      delete_button:
+        label:
+      edit_button:
+        label: Bewerk collectie %{name}
+      models_button:
+        label: Toon modellen in %{name}
+        remote_label:
     column_header:
       current_sort:
       sort_by:
@@ -552,6 +565,7 @@ nl:
       select_slide: Kies weer te geven afbeelding
       slide_label: "%{name} (%{index} van %{count})"
     kiri_moto:
+      filename: Bestandsnaam
       save:
     like_button:
       like:
@@ -566,6 +580,8 @@ nl:
     modal:
       close:
     model_card:
+      action_menu:
+        label:
       delete_button:
         label: Verwijder model %{name}
         text: Verwijderen
@@ -601,6 +617,10 @@ nl:
       title:
       unset:
       without_tag:
+    software_updated_modal:
+      donate_html:
+      title:
+      usage_html:
     sort_menu:
       name:
       recent:
@@ -797,6 +817,7 @@ nl:
       convert:
       edit:
       preview_frame:
+      slice:
       thumbnail:
     handlers:
       assimp:
@@ -1002,6 +1023,7 @@ nl:
       moderation_heading:
       moderation_settings_title:
       organization: Organisatie
+      overview:
       performance: Prestatie Dashboard
       pghero: PgHero
       restart_required:
@@ -1055,6 +1077,7 @@ nl:
       video:
     cheetah3d:
     chitubox:
+    cnc:
     collada:
     crealitybox:
     ctb:
@@ -1079,6 +1102,7 @@ nl:
     gzip:
     hfp:
     html:
+    hvs:
     iam:
     ifc:
     iges:
@@ -1105,6 +1129,9 @@ nl:
     mpeg:
     mtl:
     nanodlp:
+    nc:
+    ncd:
+    ngc:
     nrrd:
     obj:
     'off':
@@ -1115,6 +1142,9 @@ nl:
     prz:
     pts:
     rar:
+    rml:
+    rsla:
+    sbp:
     scad:
     sevenz:
     sketchup:
@@ -1134,6 +1164,7 @@ nl:
     tiff:
     voxl:
     vrml:
+    vsla:
     vtk:
     vtkhdf:
     vtp:

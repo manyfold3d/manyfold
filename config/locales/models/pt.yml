@@ -31,6 +31,8 @@ pt:
       confirm:
       success:
     file:
+      action_menu:
+        label:
       delete:
       edit:
       open_button:
@@ -95,6 +97,8 @@ pt:
     scan:
       success:
     show:
+      action_menu:
+        label:
       download_preparing:
       download_requested:
       files:

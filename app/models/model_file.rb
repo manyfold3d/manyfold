@@ -81,7 +81,7 @@ class ModelFile < ApplicationRecord
   end
 
   def has_render?
-    is_3d_model? && attachment_attacher.derivatives.key?(:render)
+    (is_3d_model? || is_slicer_file?) && attachment_attacher.derivatives.key?(:render)
   end
 
   def mime_type
@@ -228,6 +228,7 @@ class ModelFile < ApplicationRecord
   end
 
   def update_from_url!(url:)
+    return unless UrlSafety.public?(url)
     save! if attachment_attacher.assign_remote_url(
       url,
       downloader: {

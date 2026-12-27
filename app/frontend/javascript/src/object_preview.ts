@@ -11,7 +11,7 @@ export class ObjectPreview {
   loading: boolean = false
   worker: Worker
 
-  constructor (canvas) {
+  constructor (canvas: HTMLCanvasElement) {
     this.canvas = canvas
     this.progressBar = this.canvas.parentElement?.getElementsByClassName('progress-bar')[0] as HTMLDivElement
     this.progressLabel = this.canvas.parentElement?.getElementsByClassName('progress-label')[0] as HTMLSpanElement
@@ -113,7 +113,10 @@ export class ObjectPreview {
   }
 
   onLoad (): void {
+    const focused = this.progressBar?.parentElement === document.activeElement
     this.progressBar?.parentElement?.remove()
+    this.canvas.tabIndex = 0
+    if (focused) this.canvas.focus()
     this.progressBar = null
     this.progressLabel = null
     this.captureMouse()

@@ -5,9 +5,9 @@ en:
       collection:
         ai_indexable: Allow use for AI training
         caption: Caption
-        collection_id: Parent Collection
+        collection: Parent Collection
         cover: Cover image
-        creator_id:
+        creator:
           few: Creators
           many: Creators
           one: Creator
@@ -17,7 +17,7 @@ en:
         indexable: Allow search indexing
         name: Name
         notes: Description
-        preview_model_id: Preview model
+        preview_model: Preview model
       creator:
         ai_indexable: Allow use for AI training
         avatar: Avatar image
@@ -103,11 +103,11 @@ en:
       model:
         ai_indexable: Allow use for AI training
         caption: Caption
-        creator_id: Creator
+        creator: Creator
         entrypoint: Entrypoint
         entrypoint_fragment: Entrypoint Fragment
         indexable: Allow search indexing
-        library_id: Library
+        library: Library
         license: License
         name: Name
         notes: Description
@@ -435,7 +435,7 @@ en:
       remove_tag_filter: Remove tag filter
       search: Search
       title: Filters
-      unknown: Unknown
+      unknown: not set
     footer:
       about: About this instance
       api: Explore our API
@@ -510,6 +510,19 @@ en:
   components:
     actor_card:
       non_manyfold_account: This is not a Manyfold account; you can follow it, but probably nothing interesting will happen, at least for now.
+    collection_card:
+      action_menu:
+        label: Collection actions
+      collections_button:
+        label: Show sub-collections in %{name}
+        remote_label: Show local sub-collections in %{name}
+      delete_button:
+        label: Delete collection %{name}
+      edit_button:
+        label: Edit collection %{name}
+      models_button:
+        label: Show models in %{name}
+        remote_label: Show local models in %{name}
     column_header:
       current_sort: Active sort
       sort_by: Sort by
@@ -552,7 +565,8 @@ en:
       select_slide: Choose image to display
       slide_label: "%{name} (%{index} of %{count})"
     kiri_moto:
-      save: Save sliced file
+      filename: Filename
+      save: Slice & save
     like_button:
       like: Like
       unlike: Unlike
@@ -566,6 +580,8 @@ en:
     modal:
       close: Close
     model_card:
+      action_menu:
+        label: Model actions
       delete_button:
         label: Delete model %{name}
         text: Delete
@@ -601,6 +617,10 @@ en:
       title: Search Syntax
       unset: Use "set?" to query if a particular field is set, and add "not" to find the opposite.
       without_tag: Use "!tag" to find models without a certain tag
+    software_updated_modal:
+      donate_html: If you find Manyfold useful, please consider supporting ongoing development with a one-off or regular donation on <a href="%{url}" rel="nofollow noreferrer" target="_blank">OpenCollective</a>.
+      title: Updated to Manyfold %{version}
+      usage_html: Please consider enabling <a href="%{url}" rel="nofollow" target="_blank">anonymous usage tracking</a>; it really helps us to understand how many people are using Manyfold!
     sort_menu:
       name: Title
       recent: Newest
@@ -755,6 +775,7 @@ en:
       convert: File conversion
       edit: Edit content
       preview_frame: Show as preview
+      slice: Slicing
       thumbnail: Thumbnail images
     handlers:
       assimp: Assimp
@@ -803,7 +824,7 @@ en:
       unfollowed: Unfollowed %{actor}
   general:
     access: Access
-    copy_fediverse_handle: Copy Fediverse handle to clipboard
+    copy_fediverse_handle: Copy Fediverse handle %{handle} to clipboard
     delete: Delete
     download: Download
     edit: Edit
@@ -960,6 +981,7 @@ en:
       moderation_heading: Moderation
       moderation_settings_title: Moderation Settings
       organization: Organization
+      overview: Overview
       performance: Performance Dashboard
       pghero: PgHero
       restart_required: Server restart required in order to apply configuration changes!
@@ -1013,6 +1035,7 @@ en:
       video: Videos
     cheetah3d: Cheetah3D
     chitubox: Chitubox
+    cnc: CNC
     collada: Collada
     crealitybox: Creality Box
     ctb: Chitu
@@ -1037,6 +1060,7 @@ en:
     gzip: gzip
     hfp: HueForge
     html: HTML
+    hvs: HyVision Cubicon
     iam: Autodesk Inventor assembly
     ifc: Industry Foundation Classes
     iges: IGES
@@ -1063,6 +1087,9 @@ en:
     mpeg: MPEG
     mtl: Wavefront MTL
     nanodlp: NanoDLP
+    nc: NC
+    ncd: Techno CNC
+    ngc: LinuxCNC
     nrrd: NRRD ("nearly raw raster data")
     obj: Wavefront OBJ
     'off': Object File Format
@@ -1073,6 +1100,9 @@ en:
     prz: Phrozen
     pts: Point Cloud
     rar: RAR
+    rml: Roland CNC
+    rsla: Raster SLA
+    sbp: ShopBot
     scad: OpenSCAD
     sevenz: 7-Zip
     sketchup: Sketchup
@@ -1092,6 +1122,7 @@ en:
     tiff: TIFF
     voxl: Dragonfruit
     vrml: VRML
+    vsla: Vector SLA
     vtk: VTK Legacy
     vtkhdf: VTK HDF5
     vtp: VTK XML
@@ -1124,9 +1155,9 @@ en:
       one: item
       other: items
     limit_tag_js: Show %{limit_input} %{item_name} per page
-    next: Next ›
+    next: "⇨"
     p11n: OneOther
-    previous: "‹ Prev"
+    previous: "⇦"
   print_hosts:
     create:
       success: Printer created successfully

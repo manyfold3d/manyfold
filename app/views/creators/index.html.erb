@@ -5,24 +5,26 @@
 <% content_for :items do %>
   <%= turbo_stream_from Creator.model_name.plural %>
   <div class="skip-link-container">
-    <%= skip_link "sidebar", t(".skip_creators") %>
+    <%= SkipLink target: "sidebar", text: t(".skip_creators") %>
     <div class="row">
       <div class="col">
-        <%= pagination %>
+        <%= Paginator(pagy: @pagy) %>
       </div>
       <div class="col col-auto">
         <%= SortMenu(filter: @filter) %>
       </div>
     </div>
     <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 mb-4">
-      <%= render "unassigned" if @unassigned_count > 0 && (@pagy.page == 1) %>
       <%= render @creators %>
     </div>
-    <%= pagination %>
+    <%= Paginator(pagy: @pagy) %>
   </div>
 <% end %>
 
 <% content_for :actions do %>
+  <p>
+    <%= t ".unassigned_html", count: @unassigned_count, url: models_path(creator: "␀") %>
+  </p>
   <%= link_to t("creators.general.new"), new_creator_path, class: "btn btn-primary" if policy(:creator).new? %>
 <% end %>
 

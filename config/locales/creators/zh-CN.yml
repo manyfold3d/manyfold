@@ -4,6 +4,8 @@ zh-CN:
     create:
       success: 保存成功。
     creator:
+      action_menu:
+        label:
       collections_button:
         label: 按 %{name} 显示合集
         remote_label: 按 %{name} 显示本地合集
@@ -35,14 +37,10 @@ zh-CN:
     general:
       edit: 编辑创建者
       new: 新建作者
-    get_creator:
-      unknown: 未知
     index:
       skip_creators: 跳过创建者列表
+      unassigned_html:
     show:
       edit: 编辑创作者简介
-    unassigned:
-      caption: 所有未指定创作者的模型。
-      name: 未分配
     update:
       success: 保存成功。

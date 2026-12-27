@@ -4,6 +4,8 @@ nl:
     create:
       success: Nieuwe makerdetails opgeslagen.
     creator:
+      action_menu:
+        label:
       collections_button:
         label:
         remote_label:
@@ -35,14 +37,10 @@ nl:
     general:
       edit: Maker Bewerken
       new: Nieuwe Maker
-    get_creator:
-      unknown: Onbekend
     index:
       skip_creators: Makerslijst overslaan
+      unassigned_html:
     show:
       edit: Makerprofiel Bewerken
-    unassigned:
-      caption: Alle modellen zonder bekende maker.
-      name: Niet toegewezen
     update:
       success: Makerdetails opgeslagen.

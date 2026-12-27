@@ -49,6 +49,8 @@ zh-CN:
     relationships_form:
       add:
     show:
+      action_menu:
+        label:
       convert: 转换为 3MF
       details_heading: 详细信息
       download:

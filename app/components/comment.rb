@@ -4,8 +4,6 @@ class Components::Comment < Components::Base
   include Phlex::Rails::Helpers::TimeAgoInWords
   include Phlex::Rails::Helpers::LinkTo
 
-  register_output_helper :markdownify
-
   def initialize(comment:, show_system: false)
     @comment = comment
     @show_system = show_system
@@ -53,7 +51,7 @@ class Components::Comment < Components::Base
           end
         end
       end
-      div(class: "comment-body") { markdownify(@comment.comment) }
+      div(class: "comment-body") { Markdownify(md: @comment.comment) }
       if current_user&.is_moderator? && @comment.reports.any?
         div(class: "comment-footer comment-footer-reported") do
           span { t("components.comment.reported", time: @comment.reports.order(created_at: :desc).pick(:created_at)) }

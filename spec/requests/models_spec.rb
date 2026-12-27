@@ -15,6 +15,7 @@ require "rails_helper"
 
 RSpec.describe "Models", :after_first_run do
   it_behaves_like "Permittable", Model
+  it_behaves_like "CSRF protected", Model
 
   context "when signed out in multiuser mode", :multiuser do
     context "with public model" do
@@ -165,7 +166,7 @@ RSpec.describe "Models", :after_first_run do
           private_model = create(:model, creator: private_creator)
           put "/models/#{private_model.to_param}", params: {
             model: {
-              creator_id: private_creator.id,
+              creator: private_creator.to_param,
               caber_relations_attributes: {"0" => {subject: "role::public", permission: "view"}}
             }
           }
@@ -178,7 +179,7 @@ RSpec.describe "Models", :after_first_run do
           model = library.models.first
           file = create(:model_file, model: model, filename: "test.jpg")
           expect {
-            put "/models/#{model.to_param}", params: {model: {preview_file_id: file.id}}
+            put "/models/#{model.to_param}", params: {model: {preview_file: file.to_param}}
           }.to change { model.reload.preview_file }.from(nil).to(file)
         end
 
@@ -186,7 +187,7 @@ RSpec.describe "Models", :after_first_run do
           model = library.models.first
           file = create(:model_file, model: model, filename: "test.stl")
           expect {
-            put "/models/#{model.to_param}", params: {model: {entrypoint_id: file.id}}
+            put "/models/#{model.to_param}", params: {model: {entrypoint: file.to_param}}
           }.to change { model.reload.entrypoint }.from(nil).to(file)
         end
 
@@ -335,12 +336,12 @@ RSpec.describe "Models", :after_first_run do
           update[models[0].to_param] = 1
           update[models[1].to_param] = 1
 
-          patch update_models_path, params: {models: update, creator_id: creator.id}
+          patch update_models_path, params: {models: update, creator: creator.to_param}
 
           expect(response).to have_http_status(:redirect)
           models.each { |model| model.reload }
-          expect(models[0].creator_id).to eq creator.id
-          expect(models[1].creator_id).to eq creator.id
+          expect(models[0].creator).to eq creator
+          expect(models[1].creator).to eq creator
         end
 
         it "adds tags to models", :as_moderator do # rubocop:todo RSpec/ExampleLength, RSpec/MultipleExpectations
@@ -380,7 +381,7 @@ RSpec.describe "Models", :after_first_run do
           let(:params) do
             {
               update_all: I18n.t("models.bulk_edit.update_all"),
-              new_library_id: new_library.id,
+              library: new_library.to_param,
               tag: [tag.name]
             }
           end
@@ -626,7 +627,7 @@ RSpec.describe "Models", :after_first_run do
               library: library.to_param,
               scan: "1",
               file: files,
-              creator_id: creator.id,
+              creator: creator.to_param,
               collection_ids: [collection.public_id],
               license: "MIT",
               sensitive: "1",

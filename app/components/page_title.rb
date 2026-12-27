@@ -1,6 +1,8 @@
 # frozen_string_literal: true
 
 class Components::PageTitle < Components::Base
+  include Phlex::Rails::Helpers::ContentFor
+
   def initialize(title:, breadcrumbs: {}, heading: true)
     @title = title
     @breadcrumbs = breadcrumbs
@@ -8,6 +10,7 @@ class Components::PageTitle < Components::Base
   end
 
   def view_template
+    content_for(:page_title) { @title }
     nav aria: {label: "breadcrumb"}, class: "border-bottom pt-1 pb-1" do
       ol class: "breadcrumb" do
         li class: "breadcrumb-item" do

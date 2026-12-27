@@ -5,9 +5,9 @@ ru:
       collection:
         ai_indexable: Разрешить использование данных для обучения ИИ
         caption: Описание
-        collection_id: Родительская коллекция
+        collection: Родительская коллекция
         cover:
-        creator_id:
+        creator:
           few: Авторы
           many: Авторы
           one: Автор
@@ -17,7 +17,7 @@ ru:
         indexable: Разрешить поисковую индексацию
         name: Имя
         notes: Примечания
-        preview_model_id:
+        preview_model:
       creator:
         ai_indexable: Разрешить использование данных для обучения ИИ
         avatar: Изображение аватара
@@ -103,11 +103,11 @@ ru:
       model:
         ai_indexable: Разрешить использование данных для обучения ИИ
         caption: Описание
-        creator_id: Автор
+        creator: Автор
         entrypoint:
         entrypoint_fragment:
         indexable: Разрешить индексацию поисковыми системами
-        library_id: Библиотека
+        library: Библиотека
         license: Лицензия
         name: Имя
         notes: Примечания
@@ -510,6 +510,19 @@ ru:
   components:
     actor_card:
       non_manyfold_account:
+    collection_card:
+      action_menu:
+        label:
+      collections_button:
+        label:
+        remote_label:
+      delete_button:
+        label:
+      edit_button:
+        label:
+      models_button:
+        label:
+        remote_label:
     column_header:
       current_sort:
       sort_by:
@@ -552,6 +565,7 @@ ru:
       select_slide:
       slide_label:
     kiri_moto:
+      filename: Имя файла
       save:
     like_button:
       like:
@@ -566,6 +580,8 @@ ru:
     modal:
       close:
     model_card:
+      action_menu:
+        label:
       delete_button:
         label:
         text:
@@ -601,6 +617,10 @@ ru:
       title:
       unset:
       without_tag:
+    software_updated_modal:
+      donate_html:
+      title:
+      usage_html:
     sort_menu:
       name:
       recent:
@@ -797,6 +817,7 @@ ru:
       convert:
       edit:
       preview_frame:
+      slice:
       thumbnail:
     handlers:
       assimp:
@@ -1002,6 +1023,7 @@ ru:
       moderation_heading:
       moderation_settings_title:
       organization:
+      overview:
       performance: Панель производительности
       pghero:
       restart_required:
@@ -1055,6 +1077,7 @@ ru:
       video:
     cheetah3d:
     chitubox:
+    cnc:
     collada:
     crealitybox:
     ctb:
@@ -1079,6 +1102,7 @@ ru:
     gzip:
     hfp:
     html:
+    hvs:
     iam:
     ifc:
     iges:
@@ -1105,6 +1129,9 @@ ru:
     mpeg:
     mtl:
     nanodlp:
+    nc:
+    ncd:
+    ngc:
     nrrd:
     obj:
     'off':
@@ -1115,6 +1142,9 @@ ru:
     prz:
     pts:
     rar:
+    rml:
+    rsla:
+    sbp:
     scad:
     sevenz:
     sketchup:
@@ -1134,6 +1164,7 @@ ru:
     tiff:
     voxl:
     vrml:
+    vsla:
     vtk:
     vtkhdf:
     vtp:

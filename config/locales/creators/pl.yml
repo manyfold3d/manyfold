@@ -4,6 +4,8 @@ pl:
     create:
       success: Szczegóły nowego twórcy zostały zapisane.
     creator:
+      action_menu:
+        label:
       collections_button:
         label:
         remote_label:
@@ -35,14 +37,10 @@ pl:
     general:
       edit: Edytuj Twórcę
       new: Nowy Twórca
-    get_creator:
-      unknown: Nieznany
     index:
       skip_creators: Pomiń listę twórców
+      unassigned_html:
     show:
       edit: Edytuj Profil Twórcy
-    unassigned:
-      caption: Wszystkie modele bez znanego twórcy.
-      name: Nieprzypisany
     update:
       success: Szczegóły twórcy zostały zapisane.

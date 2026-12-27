@@ -1,6 +1,5 @@
-<div class="card mb-2">
-  <h3 class="card-header"><%= t(".heading") %></h3>
-  <div class="card-body tabular-form">
+<%= Card title: t(".heading") do %>
+  <div class="tabular-form">
 
     <div>
       <%= form.label :interface_language, class: "col-form-label" %>
@@ -40,4 +39,4 @@
     </div>
 
   </div>
-</div>
+<% end %>

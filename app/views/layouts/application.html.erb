@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="<%= I18n.locale %>" data-controller="i18n">
   <head>
-    <title><%= @title || site_name %></title>
+    <title><%= [yield(:page_title).presence, site_name].compact.join(" | ") %></title>
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <%= csrf_meta_tags %>
     <%= tag.meta name: "csp-nonce", content: content_security_policy_nonce if content_security_policy_nonce %>
@@ -16,9 +16,10 @@
     <%= yield :head %>
   </head>
 
-  <body class="<%= "#{SiteSettings.validated_theme}-theme" %>" data-controller="tour">
-    <%= skip_link "content", t(".skip_to_content") %>
+  <body class="<%= "#{SiteSettings.validated_theme}-theme" %>" data-controller="tour" data-tour-save-path-value="<%= user_registration_path(format: :json) %>">
+    <%= SkipLink target: "content", text: t(".skip_to_content") %>
     <%= render "application/navbar" %>
+    <%= SoftwareUpdatedModal() %>
     <main class="container-fluid" id="content">
       <div id="alerts" aria-live="polite">
         <% if notice %>

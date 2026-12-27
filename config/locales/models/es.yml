@@ -31,6 +31,8 @@ es:
       confirm: Esto borrará los archivos. ¿Estás seguro de que quieres continuar?
       success: "¡Modelo eliminado!"
     file:
+      action_menu:
+        label:
       delete: Eliminar fichero
       edit: Editar fichero
       open_button:
@@ -95,6 +97,8 @@ es:
     scan:
       success: Escaneo de modelos iniciado
     show:
+      action_menu:
+        label:
       download_preparing: Se está preparando la descarga, por favor espere.
       download_requested: Descarga solicitada y estará lista en breve, por favor espere.
       files: Archivos

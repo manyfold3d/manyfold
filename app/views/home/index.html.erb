@@ -21,8 +21,10 @@
 <div class="row row-cols-2">
   <div class="col-8 offset-md-2">
     <% if !@feed.empty? %>
-      <p class="lead"><%= t(".recent_activity") %></p>
-      <%= render partial: "activity", collection: @feed %>
+      <h2 class="fs-4"><%= t(".recent_activity") %></h2>
+      <ul class="list-unstyled">
+        <%= render partial: "activity", collection: @feed %>
+      </ul>
     <% else %>
       <div class="alert alert-info">
         <%= t(".no_activities") %>

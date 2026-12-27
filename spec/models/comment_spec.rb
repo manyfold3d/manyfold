@@ -1,6 +1,6 @@
 require "rails_helper"
 
-RSpec.describe Comment do
+RSpec.describe Comment, :federated do
   context "with public commenter and commentable" do
     let(:commenter) { create(:creator, :public) }
     let(:commentable) { create(:model, :public, creator: commenter, tag_list: "tag one, tag2") }
@@ -60,6 +60,10 @@ RSpec.describe Comment do
 
       it "includes cc field" do
         expect(ap_object["cc"]).to include commenter.fedipub_actor.followers_url
+      end
+
+      it "includes AP miscellany @context" do
+        expect(ap_object["@context"]).to include "https://purl.archive.org/miscellany"
       end
 
       context "with a system comment" do

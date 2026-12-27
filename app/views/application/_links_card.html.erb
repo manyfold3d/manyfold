@@ -1,5 +1,5 @@
 <% unless links.empty? %>
-  <%= card :secondary, Link.model_name.human(count: 100) do %>
+  <%= Card title: Link.model_name.human(count: 100) do %>
     <%= LinkList links: links %>
   <% end %>
 <% end %>

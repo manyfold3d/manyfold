@@ -31,6 +31,8 @@ ja:
       confirm:
       success:
     file:
+      action_menu:
+        label:
       delete:
       edit:
       open_button:
@@ -95,6 +97,8 @@ ja:
     scan:
       success: モデルスキャン開始
     show:
+      action_menu:
+        label:
       download_preparing:
       download_requested:
       files:

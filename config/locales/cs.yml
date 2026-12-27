@@ -5,9 +5,9 @@ cs:
       collection:
         ai_indexable:
         caption: Titulek
-        collection_id:
+        collection:
         cover:
-        creator_id:
+        creator:
           few: Autoři
           many: Autoři
           one: Autor
@@ -17,7 +17,7 @@ cs:
         indexable:
         name: Název
         notes: Poznámky
-        preview_model_id:
+        preview_model:
       creator:
         ai_indexable:
         avatar:
@@ -103,11 +103,11 @@ cs:
       model:
         ai_indexable:
         caption: Titulek
-        creator_id: Autor
+        creator: Autor
         entrypoint:
         entrypoint_fragment:
         indexable:
-        library_id: Knihovna
+        library: Knihovna
         license: Licence
         name: Název
         notes: Popis
@@ -510,6 +510,19 @@ cs:
   components:
     actor_card:
       non_manyfold_account: Toto není účet Manyfold; můžete ho sledovat, ale pravděpodobně se nic zajímavého nestane, alespoň prozatím.
+    collection_card:
+      action_menu:
+        label:
+      collections_button:
+        label: Zobrazit podkolekce v %{name}
+        remote_label:
+      delete_button:
+        label:
+      edit_button:
+        label: Upravit kolekci %{name}
+      models_button:
+        label: Zobrazit modely v %{name}
+        remote_label:
     column_header:
       current_sort:
       sort_by:
@@ -552,6 +565,7 @@ cs:
       select_slide: Vyberte obrázek ke zobrazení
       slide_label: "%{name} (%{index} z %{count})"
     kiri_moto:
+      filename: Název souboru
       save:
     like_button:
       like:
@@ -566,6 +580,8 @@ cs:
     modal:
       close:
     model_card:
+      action_menu:
+        label:
       delete_button:
         label: Smazat model %{name}
         text: Smazat
@@ -601,6 +617,10 @@ cs:
       title:
       unset:
       without_tag:
+    software_updated_modal:
+      donate_html:
+      title:
+      usage_html:
     sort_menu:
       name:
       recent:
@@ -797,6 +817,7 @@ cs:
       convert:
       edit:
       preview_frame:
+      slice:
       thumbnail:
     handlers:
       assimp:
@@ -1002,6 +1023,7 @@ cs:
       moderation_heading:
       moderation_settings_title:
       organization: Organizace
+      overview:
       performance: Výkonnostní dashboard
       pghero: PgHero
       restart_required:
@@ -1055,6 +1077,7 @@ cs:
       video:
     cheetah3d:
     chitubox:
+    cnc:
     collada:
     crealitybox:
     ctb:
@@ -1079,6 +1102,7 @@ cs:
     gzip:
     hfp:
     html:
+    hvs:
     iam:
     ifc:
     iges:
@@ -1105,6 +1129,9 @@ cs:
     mpeg:
     mtl:
     nanodlp:
+    nc:
+    ncd:
+    ngc:
     nrrd:
     obj:
     'off':
@@ -1115,6 +1142,9 @@ cs:
     prz:
     pts:
     rar:
+    rml:
+    rsla:
+    sbp:
     scad:
     sevenz:
     sketchup:
@@ -1134,6 +1164,7 @@ cs:
     tiff:
     voxl:
     vrml:
+    vsla:
     vtk:
     vtkhdf:
     vtp:

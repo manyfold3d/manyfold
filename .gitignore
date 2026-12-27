@@ -69,6 +69,7 @@ dump.rdb
 
 /.yarn/*
 !/.yarn/plugins
+!/.yarn/releases
 
 # Ignore schema file, it's database-dependent and Manyfold shouldn't be
 db/schema.rb
@@ -87,3 +88,6 @@ node_modules
 # Plugins folder
 /plugins/*
 !/plugins/.keep
+
+# Release file - downloaded automatically during docker build
+releases.json

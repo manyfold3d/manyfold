@@ -15,7 +15,6 @@ class LibrariesController < ApplicationController
   def new
     authorize Library
     @library = Library.new
-    @title = t("libraries.general.new")
   end
 
   def edit
@@ -94,6 +93,5 @@ class LibrariesController < ApplicationController
   def get_library
     @library = Library.find_param(params[:id])
     authorize @library
-    @title = @library.name
   end
 end

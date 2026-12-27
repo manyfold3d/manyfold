@@ -1,10 +1,9 @@
 <%= form.fields_for :problem_settings do |problem_settings_form| %>
-  <div class="card mb-2">
-    <h3 class="card-header"><%= t(".title") %></h3>
-    <div class="card-body lead">
+  <%= Card title: t(".title") do %>
+    <p class="lead">
       <%= t(".description") %>
-    </div>
-    <div class="card-body tabular-form">
+    </p>
+    <div class="tabular-form">
       <% Problem::CATEGORIES.each do |category| %>
         <% next if Problem::DEFAULT_SEVERITIES[category].nil? # Skip deprecated categories; they don't appear in the defaults list %>
         <div>
@@ -20,5 +19,5 @@
         </div>
       <% end %>
     </div>
-  </div>
+  <% end %>
 <% end %>

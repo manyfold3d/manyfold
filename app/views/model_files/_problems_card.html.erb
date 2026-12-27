@@ -1,5 +1,5 @@
 <% return if problems.empty? %>
-<%= card("secondary", Problem.model_name.human(count: 100)) do %>
+<%= Card title: Problem.model_name.human(count: 100) do %>
   <% problems.each do |problem| %>
     <div class="clearfix">
       <%= turbo_stream_from problem %>

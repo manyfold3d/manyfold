@@ -17,16 +17,6 @@ RSpec.describe ApplicationHelper do
     end
   end
 
-  describe "#card" do
-    it "returns the correct HTML for the card" do # rubocop:todo RSpec/MultipleExpectations
-      html = helper.card("test", "Test Title") { "Test Content" }
-      doc = Nokogiri::HTML(html)
-      expect(doc.at("div.card")["class"]).to include("card mb-4")
-      expect(doc.at("div.card-header")["class"]).to include("text-white bg-test")
-      expect(doc.at("div.card-text").text).to eq("Test Content")
-    end
-  end
-
   describe "#text_input_row" do
     it "returns the correct HTML for the text input row" do # rubocop:todo RSpec/MultipleExpectations
       form = ActionView::Helpers::FormBuilder.new(:test, nil, helper, {})
@@ -77,28 +67,6 @@ RSpec.describe ApplicationHelper do
       allow(helper).to receive(:current_user).and_return(user)
       attrs = helper.tour_attributes(id: "id", title: "title", description: "description")
       expect(attrs["tour-id-completed"]).to eq "true"
-    end
-  end
-
-  describe "#markdownify" do
-    it "removes javascript: URLs from rendered markdown" do
-      text = "[text](javascript:alert(1))"
-      expect(helper.markdownify(text)).not_to include "javascript:"
-    end
-
-    it "allows some safe HTML tags" do
-      text = "*test*"
-      expect(helper.markdownify(text)).to include "<em>"
-    end
-
-    it "allows max h3 headings" do
-      text = "# Heading"
-      expect(helper.markdownify(text)).to include "<h3"
-    end
-
-    it "produces HTML-safe output" do
-      text = "# Heading"
-      expect(helper.markdownify(text).html_safe?).to be true
     end
   end
 end

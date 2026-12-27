@@ -16,8 +16,11 @@ nl:
         label:
       heading:
       information:
+      notifications:
       rules:
         help_html:
+        label:
+      show_release_notes:
         label:
       site_icon:
         help:
@@ -173,6 +176,8 @@ nl:
         ignored: De melding is genegeerd.
         resolved: De melding is gemarkeerd als opgelost.
     show:
+      release_notes:
+        title:
       stats:
       total_file_size:
     tag_settings:

@@ -53,7 +53,7 @@ services:
       - redis
 
   postgres:
-    image: postgres:15
+    image: postgres:18
     volumes:
       - db_data:/var/lib/postgresql/data
     environment:
@@ -64,7 +64,7 @@ services:
       - manyfold
 
   redis:
-    image: redis:7
+    image: redis:8
     restart: on-failure
     networks:
       - manyfold
