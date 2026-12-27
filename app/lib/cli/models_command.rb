@@ -64,15 +64,15 @@ module Cli
     end
 
     desc "rename_models", "mass rename model names" # If the used DB is postgres, all three options are case-sensitive
-    option :search_name, required: true, type: :string, aliases: :s # search name
-    option :old_name, required: true, type: :string, aliases: :o # old name
-    option :new_name, required: true, type: :string, aliases: :n # new name
+    option :name, required: true, type: :string, aliases: :n
+    option :replace, required: true, type: :string, aliases: :r
+    option :with, required: true, type: :string, aliases: :w
     def rename_models
       rename_counter = 0
-      models = Model.where("name LIKE ?", options[:search_name]) # rubocop:disable Pundit/UsePolicyScope
+      models = Model.where("name LIKE ?", options[:name]) # rubocop:disable Pundit/UsePolicyScope
       puts "Models found: #{models.count}"
       models.find_each do |model|
-        new_name = model.name.gsub(options[:old_name], options[:new_name])
+        new_name = model.name.gsub(options[:replace], options[:with])
         next if new_name == model.name
         model.update!(name: new_name)
         rename_counter += 1
