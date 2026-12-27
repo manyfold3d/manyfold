@@ -58,13 +58,14 @@ module Cli
       end
     end
 
-    desc "rename_models", "mass rename model names" # If the used DB is postgres, all three options are case-sensitive
+    desc "rename_models", "mass rename model names" # --replace is always case-sensitive
     option :name, required: true, type: :string, aliases: :n
     option :replace, required: true, type: :string, aliases: :r
     option :with, required: true, type: :string, aliases: :w
+    option :case_insensitive, required: false, type: :boolean, default: false, aliases: :c
     def rename_models
       rename_counter = 0
-      models = Model.where("name LIKE ?", options[:name]) # rubocop:disable Pundit/UsePolicyScope
+      models = find_models(options[:name], options[:case_insensitive])
       puts "Models found: #{models.count}"
       models.find_each do |model|
         new_name = model.name.gsub(options[:replace], options[:with])
