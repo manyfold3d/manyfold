@@ -1708,9 +1708,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@uppy/core@npm:^6.4.0":
-  version: 6.4.0
-  resolution: "@uppy/core@npm:6.4.0"
+"@uppy/core@npm:^6.5.0":
+  version: 6.5.0
+  resolution: "@uppy/core@npm:6.5.0"
   dependencies:
     "@transloadit/prettier-bytes": "npm:^2.0.0"
     classnames: "npm:^2.5.1"
@@ -1721,7 +1721,7 @@ __metadata:
     p-retry: "npm:^8.0.0"
     preact: "npm:^10.29.2"
     type-fest: "npm:^5.10.0"
-  checksum: 10/4334a6fd3ae24b5d05b5301aeae271731adbf49d9d31cce7e82827983c34b66fc21d8944e8eb2efe30abf4545306d4c4bc8f42f942003f92fc3c5c4d62286b25
+  checksum: 10/be747791f65c25d455ba6b2bf9741e938be97e4c957b5b59b91ea3bbffbd92ff7b5e0bf2d71283df205e0f47bd9512c211e9dd0260ee9bde7ff97a54c400b9c2
   languageName: node
   linkType: hard
 
@@ -1742,43 +1742,43 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@uppy/form@npm:^6.0.0":
-  version: 6.0.0
-  resolution: "@uppy/form@npm:6.0.0"
+"@uppy/form@npm:^6.0.1":
+  version: 6.0.1
+  resolution: "@uppy/form@npm:6.0.1"
   dependencies:
     get-form-data: "npm:^3.0.0"
   peerDependencies:
-    "@uppy/core": ^6.0.0
-  checksum: 10/18c9d068f02d3446f93d373dae87f0ca5b5450abbde71043fbcdd2260cb8f08eda4547ecc5cc744c7664a08e0d1246acdb8a9b682b9c6a1ae36afa54c483a4b3
+    "@uppy/core": ^6.5.0
+  checksum: 10/a39a5d2d5b22fa512239111cf81a50dec7808e656faba97e421d85ecbad6a102435a3fcf4b6d224a0ad49c9772a8aa503e2970ede64e3496c9dc4047282c33fd
   languageName: node
   linkType: hard
 
-"@uppy/locales@npm:^5.3.3":
-  version: 5.3.3
-  resolution: "@uppy/locales@npm:5.3.3"
+"@uppy/locales@npm:^5.3.4":
+  version: 5.3.4
+  resolution: "@uppy/locales@npm:5.3.4"
   dependencies:
-    "@uppy/core": "npm:^6.4.0"
-  checksum: 10/e8dfac3e6a017ba9bba84d77107d7b2b8464e1a81e3f238d8297244d7134a818cb5553c7d8c7abb67c6231370cede76b160fee0eac90e50ed2cc0f9258ae2ea2
+    "@uppy/core": "npm:^6.5.0"
+  checksum: 10/b009b906cf530d818b2c44b2a791755cbbbdbbddfa9946329ce3287d17114900b98e9b5301ff5eab25d6827d9655e2a220eac7277e31c25654b4e59f47ca87ba
   languageName: node
   linkType: hard
 
 "@uppy/thumbnail-generator@npm:^6.0.1":
-  version: 6.0.3
-  resolution: "@uppy/thumbnail-generator@npm:6.0.3"
+  version: 6.0.4
+  resolution: "@uppy/thumbnail-generator@npm:6.0.4"
   peerDependencies:
-    "@uppy/core": ^6.4.0
-  checksum: 10/1ac8830d84b443053f04b37b67105373a02d38404c2c6196a9550a41e9dc6c7b4096c69507da04ac278327e30e5811c65190f34684685bb775776645d4d96634
+    "@uppy/core": ^6.5.0
+  checksum: 10/1a0393eccf280e60fc53cbd1cee9156b33f9c2be7cf1e6c6b65c99dc0a0e6dc06899e2a9a2d7ea7fd8e3a4bc3b0cc92841a851ab4dc960649c24f34641bcbc5a
   languageName: node
   linkType: hard
 
-"@uppy/tus@npm:^6.0.2":
-  version: 6.0.2
-  resolution: "@uppy/tus@npm:6.0.2"
+"@uppy/tus@npm:^6.0.3":
+  version: 6.0.3
+  resolution: "@uppy/tus@npm:6.0.3"
   dependencies:
     tus-js-client: "npm:^4.3.1"
   peerDependencies:
-    "@uppy/core": ^6.4.0
-  checksum: 10/79e3a27a8122cdc81af0b524ba9e8b8245c2be8c5cf7102de467f43bfd60cae9823ff6fc71ac7b1869636b5aa018cbe1fb3607732016255c0bb8b8d2edc4d4bb
+    "@uppy/core": ^6.5.0
+  checksum: 10/9efa41749d83387e13f9c5038d0f421cc89e75416adf5c8b827227e858958de2a3dbe15f055880e74f1c8a42c847bdc5fcb628f716e458a3e056338fabd8a4f3
   languageName: node
   linkType: hard
 
@@ -4104,11 +4104,11 @@ __metadata:
     "@types/three": "npm:^0.187.0"
     "@types/webpack-env": "npm:^1.18.8"
     "@types/webxr": "npm:^0.5.24"
-    "@uppy/core": "npm:^6.4.0"
+    "@uppy/core": "npm:^6.5.0"
     "@uppy/dashboard": "npm:^6.0.3"
-    "@uppy/form": "npm:^6.0.0"
-    "@uppy/locales": "npm:^5.3.3"
-    "@uppy/tus": "npm:^6.0.2"
+    "@uppy/form": "npm:^6.0.1"
+    "@uppy/locales": "npm:^5.3.4"
+    "@uppy/tus": "npm:^6.0.3"
     altcha: "npm:^3.9.1"
     bootstrap: "npm:^5.3.9"
     bootstrap-icons: "npm:^1.13.2"
