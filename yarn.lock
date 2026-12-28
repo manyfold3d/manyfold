@@ -1843,12 +1843,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"altcha@npm:^3.9.1":
-  version: 3.9.1
-  resolution: "altcha@npm:3.9.1"
+"altcha@npm:^3.9.2":
+  version: 3.9.2
+  resolution: "altcha@npm:3.9.2"
   dependencies:
     hash-wasm: "npm:^4.13.0"
-  checksum: 10/06359d1e1aa6d290dc140ec230c0efc6fc0a24411cc5de9bf255f92fe0d53c5b1dbe953c050cde9d01dc2ac7d524e634ec033deeb8c8b837fa120f18148d2ab0
+  checksum: 10/07b266fdab65e7eeedaf84f384677e7ea01f100c9566e93b48c04b2371b5489d77bcba829b9bc680c0c1972350de288f732ae0315c99f869634e88dda3be0138
   languageName: node
   linkType: hard
 
@@ -4109,7 +4109,7 @@ __metadata:
     "@uppy/form": "npm:^6.0.1"
     "@uppy/locales": "npm:^5.3.4"
     "@uppy/tus": "npm:^6.0.3"
-    altcha: "npm:^3.9.1"
+    altcha: "npm:^3.9.2"
     bootstrap: "npm:^5.3.9"
     bootstrap-icons: "npm:^1.13.2"
     bootswatch: "npm:^5.3.8"
