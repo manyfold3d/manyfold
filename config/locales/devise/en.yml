@@ -129,6 +129,7 @@ en:
           show: Show as normal
       new:
         approval_help: All new accounts are manually reviewed by our moderators before use. We will send you a confirmation email when your account is ready.
+        captcha: Are you human?
         creators:
           name:
             help: This will be shown publicly, as the title of your Creator profile.

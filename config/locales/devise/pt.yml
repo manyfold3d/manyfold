@@ -129,6 +129,7 @@ pt:
           show:
       new:
         approval_help:
+        captcha:
         creators:
           name:
             help:

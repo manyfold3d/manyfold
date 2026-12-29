@@ -129,6 +129,7 @@ es:
           show: Mostrar como normal
       new:
         approval_help: Después de crear tu cuenta, será revisada manualmente por nuestros moderadores. Te avisaremos cuando se haya aprobado y puedas iniciar sesión.
+        captcha:
         creators:
           name:
             help: Esto se mostrará públicamente, como el título de su perfil de Creador.

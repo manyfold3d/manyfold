@@ -27,12 +27,10 @@
       <% end %>
       <%= password_input_row form, :password, autocomplete: "new-password" %>
       <%= password_input_row form, :password_confirmation, autocomplete: "new-password" %>
-      <div>
-        <%= form.submit translate(".sign_up"), class: "btn btn-primary" %>
-        <div class="float-end">
-          <%= AltchaWidget() %>
-        </div>
-      </div>
+      <div><%= t(".captcha") %></div>
+      <div><%= AltchaWidget() %></div>
+      <div></div>
+      <div><%= form.submit translate(".sign_up"), class: "btn btn-primary" %></div>
     </div>
   <% end %>
 

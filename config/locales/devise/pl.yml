@@ -129,6 +129,7 @@ pl:
           show: Pokaż jak zwykle
       new:
         approval_help: Po utworzeniu konta zostanie ono ręcznie sprawdzone przez naszych moderatorów. Powiadomimy Cię, gdy zostanie ono zatwierdzenie i będziesz mógł się zalogować.
+        captcha:
         creators:
           name:
             help:

@@ -129,6 +129,7 @@ cs:
           show: Zobrazit normálně
       new:
         approval_help: Po vytvoření účtu jej ručně zkontrolují naši moderátoři. Po dokončení schvalování Vám dáme vědět a budete se moci přihlásit.
+        captcha:
         creators:
           name:
             help:

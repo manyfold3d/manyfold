@@ -25,13 +25,10 @@
         <%= password_input_row form, :password, autocomplete: "new-password" %>
         <%= password_input_row form, :password_confirmation, autocomplete: "new-password" %>
       <% end %>
-
-      <div>
-        <%= form.submit translate("devise.registrations.new.sign_up"), class: "btn btn-primary" %>
-        <div class="float-end">
-          <%= AltchaWidget() %>
-        </div>
-      </div>
+      <div><%= t("devise.registrations.new.captcha") %></div>
+      <div><%= AltchaWidget() %></div>
+      <div></div>
+      <div><%= form.submit translate("devise.registrations.new.sign_up"), class: "btn btn-primary" %></div>
     </div>
   <% end %>
 </div>

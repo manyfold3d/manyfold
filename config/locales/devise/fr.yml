@@ -129,6 +129,7 @@ fr:
           show: Afficher comme les autres
       new:
         approval_help: Après la création de votre compte, celui-ci sera examiné manuellement par nos modérateurs. Nous vous informerons lorsque le processus d'approbation sera terminé et que vous pourrez vous connecter.
+        captcha:
         creators:
           name:
             help:
