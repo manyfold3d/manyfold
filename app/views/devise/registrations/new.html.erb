@@ -5,12 +5,12 @@
 
   <% if SiteSettings.rules.presence %>
     <h2><%= t(".rules") %></h2>
-    <div class="alert alert-warning">
-      <%= Markdownify(md: SiteSettings.rules) %>
-    </div>
     <p>
       <%= t(".rules_agree") %>
     </p>
+    <div class="alert alert-warning">
+      <%= Markdownify(md: SiteSettings.rules) %>
+    </div>
   <% end %>
 
   <h2><%= t(".details") %></h2>
