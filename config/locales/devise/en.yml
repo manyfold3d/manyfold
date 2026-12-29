@@ -128,7 +128,8 @@ en:
           mask: Blur in lists
           show: Show as normal
       new:
-        approval_help: After creating your account, it will be manually reviewed by our moderators. We'll let you know when approval is complete and you can sign in.
+        approval_help: All new accounts are manually reviewed by our moderators before use. We will send you a confirmation email when your account is ready.
+        captcha: Are you human?
         creators:
           name:
             help: This will be shown publicly, as the title of your Creator profile.
@@ -138,7 +139,7 @@ en:
             help_fedi: A short username for your creator profile, used in the URL and Fediverse handle.
         details: Your Details
         rules: Server Rules
-        rules_agree: By signing up for an account, you agree to abide by the rules above.
+        rules_agree: By signing up for an account, you agree to abide by the rules below.
         sign_up: Create account
         username:
           help: A short username for your personal account; if later you make a creator profile for publishing your models, it will need a different account name.

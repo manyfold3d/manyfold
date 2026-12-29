@@ -129,6 +129,7 @@ de:
           show: Ganz normal anzeigen
       new:
         approval_help: Nachdem du dein Konto erstellt hast, wird es manuell von unseren Moderatoren überprüft. Wir werden dich benachrichtigen, wenn die Prüfung abgeschlossen ist und dich anmelden kannst.
+        captcha:
         creators:
           name:
             help: Dies wird öffentlich als Titel deines Profils angezeigt.

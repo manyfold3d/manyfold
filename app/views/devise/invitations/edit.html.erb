@@ -1,14 +1,16 @@
 <div class="col-sm-8 offset-sm-2 col-md-6 offset-md-3">
   <%= PageTitle title: t("devise.registrations.new.sign_up") %>
 
+  <%= content_tag :div, t("devise.registrations.new.approval_help"), class: "alert alert-info" if SiteSettings.approve_signups %>
+
   <% if SiteSettings.rules.presence %>
     <h2><%= t("devise.registrations.new.rules") %></h2>
-    <div class="alert alert-warning">
-      <%= Markdownify(md: SiteSettings.rules) %>
-    </div>
     <p>
       <%= t("devise.registrations.new.rules_agree") %>
     </p>
+    <div class="alert alert-warning">
+      <%= Markdownify(md: SiteSettings.rules) %>
+    </div>
   <% end %>
 
   <h2><%= t("devise.registrations.new.details") %></h2>
@@ -23,14 +25,10 @@
         <%= password_input_row form, :password, autocomplete: "new-password" %>
         <%= password_input_row form, :password_confirmation, autocomplete: "new-password" %>
       <% end %>
-
-      <div>
-        <%= form.submit translate("devise.registrations.new.sign_up"), class: "btn btn-primary" %>
-        <div class="float-end">
-          <%= AltchaWidget() %>
-        </div>
-      </div>
+      <div><%= t("devise.registrations.new.captcha") %></div>
+      <div><%= AltchaWidget() %></div>
+      <div></div>
+      <div><%= form.submit translate("devise.registrations.new.sign_up"), class: "btn btn-primary" %></div>
     </div>
-    <%= content_tag :div, t("devise.registrations.new.approval_help"), class: "alert alert-info" if SiteSettings.approve_signups %>
   <% end %>
 </div>

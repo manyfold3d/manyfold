@@ -129,6 +129,7 @@ zh-CN:
           show: 正常显示
       new:
         approval_help: 创建账户后，我们将对您的账户进行人工审核。审批完成后，您会收到登录通知。
+        captcha:
         creators:
           name:
             help: 这将作为您的创作者简介的标题公开显示。

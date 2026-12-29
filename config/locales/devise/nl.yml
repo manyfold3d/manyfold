@@ -129,6 +129,7 @@ nl:
           show: Normaal weergeven
       new:
         approval_help: Na het aanmaken van je account wordt het handmatig beoordeeld door onze moderators. We laten je weten wanneer de goedkeuring voltooid is en je kunt inloggen.
+        captcha:
         creators:
           name:
             help:
