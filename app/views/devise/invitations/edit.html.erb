@@ -1,6 +1,8 @@
 <div class="col-sm-8 offset-sm-2 col-md-6 offset-md-3">
   <%= PageTitle title: t("devise.registrations.new.sign_up") %>
 
+  <%= content_tag :div, t("devise.registrations.new.approval_help"), class: "alert alert-info" if SiteSettings.approve_signups %>
+
   <% if SiteSettings.rules.presence %>
     <h2><%= t("devise.registrations.new.rules") %></h2>
     <div class="alert alert-warning">
@@ -31,6 +33,5 @@
         </div>
       </div>
     </div>
-    <%= content_tag :div, t("devise.registrations.new.approval_help"), class: "alert alert-info" if SiteSettings.approve_signups %>
   <% end %>
 </div>

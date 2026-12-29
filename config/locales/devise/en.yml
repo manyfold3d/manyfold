@@ -128,7 +128,7 @@ en:
           mask: Blur in lists
           show: Show as normal
       new:
-        approval_help: After creating your account, it will be manually reviewed by our moderators. We'll let you know when approval is complete and you can sign in.
+        approval_help: All new accounts are manually reviewed by our moderators before use. We will send you a confirmation email when your account is ready.
         creators:
           name:
             help: This will be shown publicly, as the title of your Creator profile.
