@@ -1266,6 +1266,7 @@ zh-CN:
     registrations:
       create:
         altcha_failed: ALTCHA 验证失败
+      wait_for_approval:
   views:
     groups:
       edit:

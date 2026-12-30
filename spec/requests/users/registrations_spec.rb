@@ -388,6 +388,11 @@ RSpec.describe "Users::Registrations" do
           expect { form_post }.to change(User, :count).by(1)
         end
 
+        it "redirects to welcome page" do
+          form_post
+          expect(response).to redirect_to("/welcome")
+        end
+
         it "sets a username derived from the creator username" do
           form_post
           expect(controller.current_user&.username).to eq "u;" + post_with_creator_options.dig(:user, :creators_attributes, "0", :slug)
@@ -423,9 +428,15 @@ RSpec.describe "Users::Registrations" do
           expect(User.last).not_to be_approved
         end
 
-        it "redirects to root" do
+        it "redirects to landing page" do
           post "/users", params: post_options
-          expect(response).to redirect_to("/")
+          expect(response).to redirect_to("/dashboard")
+        end
+
+        it "displays post-signup message to user" do
+          post "/users", params: post_options
+          follow_redirect!
+          expect(response.body).to include("approved")
         end
 
         it "does not sign in the user" do
