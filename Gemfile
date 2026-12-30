@@ -3,8 +3,22 @@ git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
 ruby file: ".ruby-version"
 
-# Bundle edge Rails instead: gem 'rails', github: 'rails/rails'
-gem "rails", "8.1.4.1"
+gem "actioncable", "8.1.4"
+gem "actionmailbox", "8.1.4"
+gem "actionmailer", "8.1.4"
+gem "actionpack", "8.1.4"
+gem "actiontext", "8.1.4"
+gem "actionview", "8.1.4"
+gem "activejob", "8.1.4"
+gem "activemodel", "8.1.4"
+gem "activerecord", "8.1.4"
+gem "activestorage", "8.1.4"
+gem "activesupport", "8.1.4"
+gem "mosscap_core", git: "https://codeberg.org/mosscap/mosscap_core", branch: "rename-to-mosscap"
+
+# Enable Mosscap / Rails compatibility for gem resolution
+eval_gemfile(".mosscap-compat/Gemfile")
+
 # Use Puma as the app server
 gem "puma", "~> 8.1"
 # Bundle and deliver assets

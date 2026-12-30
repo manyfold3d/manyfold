@@ -70,7 +70,7 @@ class SiteSettings < RailsSettings::Base
   field :release_notes_seen, type: :string, default: "0.0.1"
 
   def self.email_configured?
-    !Rails.env.production? || ENV.fetch("SMTP_SERVER", false)
+    !Mosscap.env.production? || ENV.fetch("SMTP_SERVER", false)
   end
 
   def self.max_file_upload_size
@@ -82,19 +82,19 @@ class SiteSettings < RailsSettings::Base
   end
 
   def self.demo_mode_enabled?
-    Rails.application.config.manyfold_features[:demo_mode]
+    Mosscap.application.config.manyfold_features[:demo_mode]
   end
 
   def self.multiuser_enabled?
-    Rails.application.config.manyfold_features[:multiuser]
+    Mosscap.application.config.manyfold_features[:multiuser]
   end
 
   def self.federation_enabled?
-    Rails.application.config.manyfold_features[:federation]
+    Mosscap.application.config.manyfold_features[:federation]
   end
 
   def self.oidc_enabled?
-    Rails.application.config.manyfold_features[:oidc]
+    Mosscap.application.config.manyfold_features[:oidc]
   end
 
   def self.social_enabled?

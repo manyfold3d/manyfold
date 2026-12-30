@@ -26,6 +26,7 @@ RUN yarn install
 
 COPY .ruby-version .
 COPY Gemfile* ./
+COPY .mosscap-compat ./.mosscap-compat
 RUN bundle install
 
 COPY . .
