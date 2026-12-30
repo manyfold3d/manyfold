@@ -1270,6 +1270,7 @@ es:
     registrations:
       create:
         altcha_failed: Error en la verificación ALTCHA
+      wait_for_approval:
   views:
     groups:
       edit:

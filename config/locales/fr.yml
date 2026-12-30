@@ -1268,6 +1268,7 @@ fr:
     registrations:
       create:
         altcha_failed:
+      wait_for_approval:
   views:
     groups:
       edit:

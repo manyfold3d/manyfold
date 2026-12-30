@@ -1224,6 +1224,7 @@ en:
     registrations:
       create:
         altcha_failed: ALTCHA verification failed
+      wait_for_approval: Thank you for signing up! We will review your details shortly, and will send you an email when your account is approved.
   views:
     groups:
       edit:
