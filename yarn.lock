@@ -2915,9 +2915,9 @@ __metadata:
   linkType: hard
 
 "fast-deep-equal@npm:^3.1.1, fast-deep-equal@npm:^3.1.3":
-  version: 3.1.3
-  resolution: "fast-deep-equal@npm:3.1.3"
-  checksum: 10/e21a9d8d84f53493b6aa15efc9cfd53dd5b714a1f23f67fb5dc8f574af80df889b3bce25dc081887c6d25457cce704e636395333abad896ccdec03abaf1f3f9d
+  version: 3.1.5
+  resolution: "fast-deep-equal@npm:3.1.5"
+  checksum: 10/ed46fb738cf2e25c2411d40f7ae93bee3c0062a76dd0b815d36ef3e833d26fe7b6f2339bd6b06ff8081a3a8dc232a41539c06455b6296e300f53cbc595b2853d
   languageName: node
   linkType: hard
 
