@@ -12,14 +12,14 @@
       <%= t ".users_v_creators" %>
     </div>
 
-    <% if SiteSettings.autocreate_creator_for_new_users %>
+    <% if @creator %>
       <div class="mb-3">
-        <p><%= t ".creator_handle_html", handle: current_user.creators.local.first.fedipub_actor.at_address %></p>
+        <p><%= t ".creator_handle_html", handle: @creator.fedipub_actor.at_address %></p>
         <div class="alert alert-info">
           <div class="row">
             <div class="col col-auto"><%= t(".creator_handle") %></div>
             <div class="col">
-              <%= CopyableText text: current_user.creators.local.first.fedipub_actor.at_address, label: t("general.copy_fediverse_handle", handle: current_user.creators.local.first.fedipub_actor.at_address) %>
+              <%= CopyableText text: @creator.fedipub_actor.at_address, label: t("general.copy_fediverse_handle", handle: @creator.fedipub_actor.at_address) %>
             </div>
           </div>
         </div>

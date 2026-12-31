@@ -7,6 +7,9 @@ class HomeController < ApplicationController
   end
 
   def welcome
+    if SiteSettings.autocreate_creator_for_new_users
+      @creator = current_user.creators.local.first
+    end
     skip_authorization
   end
 
