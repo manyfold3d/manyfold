@@ -32,7 +32,7 @@ es:
       success: "¡Modelo eliminado!"
     file:
       action_menu:
-        label:
+        label: Acciones de archivo
       delete: Eliminar fichero
       edit: Editar fichero
       open_button:
@@ -98,7 +98,7 @@ es:
       success: Escaneo de modelos iniciado
     show:
       action_menu:
-        label:
+        label: Acciones de modelo
       download_preparing: Se está preparando la descarga, por favor espere.
       download_requested: Descarga solicitada y estará lista en breve, por favor espere.
       files: Archivos
