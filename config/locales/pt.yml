@@ -4,20 +4,20 @@ pt:
     attributes:
       collection:
         ai_indexable:
-        caption:
+        caption: Legenda
         collection:
         cover:
         creator:
-          few:
-          many:
-          one:
-          other:
-          two:
-          zero:
+          few: Criadores
+          many: Criadores
+          one: Criador
+          other: Criadores
+          two: Criadores
+          zero: Criadores
         indexable:
-        name:
-        notes:
-        preview_model:
+        name: Nome
+        notes: Descrição
+        preview_model: Pré-visualizar modelo
       creator:
         ai_indexable:
         avatar:
@@ -25,7 +25,7 @@ pt:
         caption:
         indexable:
         name:
-        notes:
+        notes: Descrição
         slug:
       doorkeeper/access_token:
         active:
@@ -35,52 +35,52 @@ pt:
         scopes:
         token:
       doorkeeper/application:
-        confidential:
+        confidential: Confidencial
         created_at:
-        name:
+        name: Nome
         owner:
         redirect_uri:
         scopes:
         secret:
         uid:
       fasp_client_backfill_request:
-        category:
+        category: Categoria
         created_at:
         max_count:
       fasp_client_event_subscription:
-        category:
+        category: Categoria
         created_at:
         subscription_type:
       fasp_client_provider:
-        base_url:
+        base_url: URL
         contact_email: Email
         created_at:
         fediverse_account:
         fingerprint:
-        privacy_policy:
+        privacy_policy: Política de privacidade
         sign_in_url: Entrar
         status:
       fedipub/moderation/domain_block:
         created_at: Criado em
-        domain:
+        domain: Domínio
       fedipub/moderation/report:
         content:
         created_at:
         fedipub_actor:
         object:
       group:
-        description:
-        invitations:
+        description: Descrição
+        invitations: Convites
         memberships:
-        name:
+        name: Nome
         typed_id:
       library:
         caption:
         create_path_if_not_on_disk:
         default:
         icon:
-        name:
-        notes:
+        name: Nome
+        notes: Notas
         parse_metadata_from_path:
         path:
         path_template:
@@ -97,20 +97,20 @@ pt:
         url:
       list:
         list_items:
-        name:
+        name: Nome
       list_item:
         created_at:
       model:
         ai_indexable:
         caption:
-        creator:
+        creator: Criador
         entrypoint:
         entrypoint_fragment:
         indexable:
         library:
-        license:
-        name:
-        notes:
+        license: Licença
+        name: Nome
+        notes: Descrição
         path:
         preview_file:
         relationships:
@@ -118,29 +118,29 @@ pt:
       model_file:
         caption:
         digest:
-        dimensions:
+        dimensions: Dimensões
         filename:
-        notes:
+        notes: Notas
         presupported:
         previewable:
-        printed:
+        printed: Impresso
         relationships:
         size:
         y_up:
       print_host:
         credentials:
         endpoint:
-        name:
-        protocol:
+        name: Nome
+        protocol: Protocolo
       problem:
-        category:
+        category: Categoria
         ignored:
-        note:
+        note: Notas
         problematic_type:
         severity:
       user:
         approved:
-        auth_uid:
+        auth_uid: OIDC
         confirmation_sent_at: Confirmação enviada em
         confirmation_token: Código de confirmação
         confirmed_at: Confirmado em
@@ -786,7 +786,7 @@ pt:
     template:
       body: 'Por favor, verifique os seguintes campos:'
       header:
-        one: 1 erro impediu guardar este %{model}
+        one: "%{count} erro impediu %{model} de ser gravado:"
         other: "%{count} erros impediram guardar este %{model}"
     unacceptable_request:
     unavailable_session:
