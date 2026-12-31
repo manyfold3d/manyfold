@@ -14,5 +14,18 @@ RSpec.describe "Home" do
         expect(response).to have_http_status(:success)
       end
     end
+
+    describe "GET /welcome" do
+      it "shows welcome page" do
+        get "/welcome"
+        expect(response).to have_http_status(:success)
+      end
+
+      it "shows welcome page when federation is enabled" do
+        allow(SiteSettings).to receive(:federation_enabled?).and_return(true)
+        get "/welcome"
+        expect(response).to have_http_status(:success)
+      end
+    end
   end
 end
