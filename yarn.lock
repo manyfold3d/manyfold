@@ -6188,11 +6188,11 @@ __metadata:
   linkType: hard
 
 "ts-api-utils@npm:^2.5.0":
-  version: 2.5.0
-  resolution: "ts-api-utils@npm:2.5.0"
+  version: 2.5.1
+  resolution: "ts-api-utils@npm:2.5.1"
   peerDependencies:
     typescript: ">=4.8.4"
-  checksum: 10/d5f1936f5618c6ab6942a97b78802217540ced00e7501862ae1f578d9a3aa189fc06050e64cb8951d21f7088e5fd35f53d2bf0d0370a883861c7b05e993ebc44
+  checksum: 10/e807619d94830afc037f26433cffb71ad8fe94f42f6db7c9d311417edad547b0f7b8a7fb5183d3ce015f8bdc75f5c497f87afcb15518a9b6234b6383f838996c
   languageName: node
   linkType: hard
 
