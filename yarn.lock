@@ -3334,12 +3334,12 @@ __metadata:
   linkType: hard
 
 "https-proxy-agent@npm:^7.0.1":
-  version: 7.0.6
-  resolution: "https-proxy-agent@npm:7.0.6"
+  version: 7.0.7
+  resolution: "https-proxy-agent@npm:7.0.7"
   dependencies:
     agent-base: "npm:^7.1.2"
     debug: "npm:4"
-  checksum: 10/784b628cbd55b25542a9d85033bdfd03d4eda630fb8b3c9477959367f3be95dc476ed2ecbb9836c359c7c698027fc7b45723a302324433590f45d6c1706e8c13
+  checksum: 10/4122cce3817315d2343bd2f8d82ec081f948b6a81a54899ca5ccd18d5b2f82b59eb1fc2c00e4cf33a764e9f4781354d95ad2cdd8cbb46f5c9c314b9c7d1e3318
   languageName: node
   linkType: hard
 
