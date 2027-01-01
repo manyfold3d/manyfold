@@ -3111,7 +3111,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"generator-function@npm:^2.0.0":
+"generator-function@npm:^2.0.0, generator-function@npm:^2.0.1":
   version: 2.0.1
   resolution: "generator-function@npm:2.0.1"
   checksum: 10/eb7e7eb896c5433f3d40982b2ccacdb3dd990dd3499f14040e002b5d54572476513be8a2e6f9609f6e41ab29f2c4469307611ddbfc37ff4e46b765c326663805
@@ -3126,23 +3126,23 @@ __metadata:
   linkType: hard
 
 "get-intrinsic@npm:^1.2.4, get-intrinsic@npm:^1.2.5, get-intrinsic@npm:^1.2.6, get-intrinsic@npm:^1.2.7, get-intrinsic@npm:^1.3.0":
-  version: 1.3.1
-  resolution: "get-intrinsic@npm:1.3.1"
+  version: 1.3.2
+  resolution: "get-intrinsic@npm:1.3.2"
   dependencies:
     async-function: "npm:^1.0.0"
     async-generator-function: "npm:^1.0.0"
     call-bind-apply-helpers: "npm:^1.0.2"
     es-define-property: "npm:^1.0.1"
     es-errors: "npm:^1.3.0"
-    es-object-atoms: "npm:^1.1.1"
+    es-object-atoms: "npm:^1.1.2"
     function-bind: "npm:^1.1.2"
-    generator-function: "npm:^2.0.0"
+    generator-function: "npm:^2.0.1"
     get-proto: "npm:^1.0.1"
     gopd: "npm:^1.2.0"
     has-symbols: "npm:^1.1.0"
-    hasown: "npm:^2.0.2"
+    hasown: "npm:^2.0.4"
     math-intrinsics: "npm:^1.1.0"
-  checksum: 10/bb579dda84caa4a3a41611bdd483dade7f00f246f2a7992eb143c5861155290df3fdb48a8406efa3dfb0b434e2c8fafa4eebd469e409d0439247f85fc3fa2cc1
+  checksum: 10/f925ec8d361bba58b4d5fe6db1791ad3cc48b4fa4e169e461abf4ae3a87d3cc8034c29d93612f7fae2ce388defa81406e6e2f89de6ee95a21b073f552594e43a
   languageName: node
   linkType: hard
 
