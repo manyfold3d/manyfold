@@ -1270,7 +1270,7 @@ es:
     registrations:
       create:
         altcha_failed: Error en la verificación ALTCHA
-      wait_for_approval:
+      wait_for_approval: "¡Gracias por registrarte! Revisaremos tus datos en breve y te enviaremos un correo electrónico cuando se apruebe tu cuenta."
   views:
     groups:
       edit:
